@@ -1,29 +1,94 @@
 {
   "title": "CRUCIX Market Shock Radar",
   "subtitle": "World events → market transmission channels",
-  "generatedAt": "2026-11-28T04:55:24.256Z",
+  "generatedAt": "2026-11-29T03:54:56.213Z",
   "source": "http://localhost:3117/api/data",
   "disclaimer": "Experimental market-intelligence prototype. Not investment advice. No buy/sell recommendations.",
   "shockScore": {
-    "score": 15,
+    "score": 16,
     "maxScore": 20,
     "regime": "Shock mode",
     "interpretation": "Multiple high-scoring signals suggest broad market-risk transmission channels. Score is moderated because many signals are concentrated in one category.",
     "concentrationPenalty": 5,
-    "categoryBreadth": 1
+    "categoryBreadth": 2
   },
   "shockCounts": {
-    "Geopolitical Escalation": 15
+    "Geopolitical Escalation": 14,
+    "Energy Shock": 1
   },
-  "candidateCount": 136,
+  "candidateCount": 139,
   "itemCount": 15,
   "items": [
     {
-      "path": "root.news[16]",
+      "path": "root.news[34]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
-      "score": 20,
+      "score": 23,
       "confidence": "High",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Natural Gas",
+        "Inflation Expectations",
+        "Energy Equities",
+        "FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike",
+        "russia",
+        "ukraine",
+        "energy"
+      ],
+      "otherCategories": [
+        "Energy Shock",
+        "Supply Chain Disruption"
+      ],
+      "text": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, russia, ukraine. Signal: Russia and Ukraine strike energy infrastructure, as attacks kill 10 | Al Jazeera"
+    },
+    {
+      "path": "root.tg.urgent[12]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 19,
+      "confidence": "High",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Natural Gas",
+        "Inflation Expectations",
+        "Energy Equities",
+        "FX"
+      ],
+      "matchedKeywords": [
+        "nuclear",
+        "russia",
+        "china",
+        "fuel"
+      ],
+      "otherCategories": [
+        "Energy Shock"
+      ],
+      "text": "🇷🇺☢️🇨🇳 Russia, China lead new nuclear age as Rosatom closes the fuel cycle Russia's Rosatom has run a commercial reactor on fuel made from plutonium bred in that same reactor, a first step toward",
+      "explanation": "Geopolitical Escalation match based on keywords: nuclear, russia, china. Signal: 🇷🇺☢️🇨🇳 Russia, China lead new nuclear age as Rosatom closes the fuel cycle Russia's Rosatom has run a commercial reactor on fuel made from plutonium bred in that same reacto..."
+    },
+    {
+      "path": "root.tg.urgent[3]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 15,
+      "confidence": "Medium",
       "channels": [
         "Gold",
         "VIX",
@@ -33,78 +98,63 @@
       ],
       "matchedKeywords": [
         "war",
-        "attack",
-        "drone",
+        "military",
         "iran"
       ],
       "otherCategories": [],
-      "text": "Iran war Update: Italy says drone in deadly Kuwait attack was made in Iran | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war, attack, drone, iran. Signal: Iran war Update: Italy says drone in deadly Kuwait attack was made in Iran | Al Jazeera"
+      "text": "🛰 🇺🇸 🇮🇷 The Washington Post reports that Iran used SpaceX's Starlink satellite internet to support its military operations against U.S. forces early in the war, citing four people familiar with t",
+      "explanation": "Geopolitical Escalation match based on keywords: war, military, iran. Signal: 🛰 🇺🇸 🇮🇷 The Washington Post reports that Iran used SpaceX's Starlink satellite internet to support its military operations against U.S. forces early in the war, citing four..."
     },
     {
-      "path": "root.news[11]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 19,
-      "confidence": "High",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike",
-        "israel",
-        "gaza"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "Israel kills two MSF staff in targeted strike on Gaza clinic | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, israel, gaza. Signal: Israel kills two MSF staff in targeted strike on Gaza clinic | Al Jazeera"
-    },
-    {
-      "path": "root.news[40]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 19,
-      "confidence": "High",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike",
-        "israel",
-        "gaza"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "Israel kills four in Gaza as Hamas chief al-Hayya’s son survives strike | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, israel, gaza. Signal: Israel kills four in Gaza as Hamas chief al-Hayya’s son survives strike | Al Jazeera"
-    },
-    {
-      "path": "root.tg.urgent[12]",
+      "path": "root.tg.urgent[7]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
-      "score": 18,
-      "confidence": "High",
+      "score": 15,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "missile",
+        "attack",
+        "drone"
+      ],
+      "otherCategories": [],
+      "text": "🇷🇺⚡ Missile and drone attack threat in Russian regions: Smolensk Region, Kaluga Region, Moscow Region, Tver Region. @IntelSlava",
+      "explanation": "Geopolitical Escalation match based on keywords: missile, attack, drone. Signal: 🇷🇺⚡ Missile and drone attack threat in Russian regions: Smolensk Region, Kaluga Region, Moscow Region, Tver Region. @IntelSlava"
+    },
+    {
+      "path": "root.newsFeed[11]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 15,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "missile",
+        "attack",
+        "drone"
+      ],
+      "otherCategories": [],
+      "text": "⚡ Missile and drone attack threat in Russian regions: Smolensk Region, Kaluga Region, Moscow Region, | INTELSLAVA",
+      "explanation": "Geopolitical Escalation match based on keywords: missile, attack, drone. Signal: ⚡ Missile and drone attack threat in Russian regions: Smolensk Region, Kaluga Region, Moscow Region, | INTELSLAVA"
+    },
+    {
+      "path": "root.tg.urgent[5]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 14,
+      "confidence": "Medium",
       "channels": [
         "Gold",
         "VIX",
@@ -119,62 +169,17 @@
       "matchedKeywords": [
         "russia",
         "ukraine",
-        "oil",
         "energy"
       ],
       "otherCategories": [
         "Energy Shock"
       ],
-      "text": "Russia wants oil exports added to the Black Sea ceasefire talks, Ukraine Context reports. Kyiv will discuss it only within a full energy ceasefire that ends Russian strikes on its energy infrastructur",
-      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Russia wants oil exports added to the Black Sea ceasefire talks, Ukraine Context reports. Kyiv will discuss it only within a full energy ceasefire that ends Russian strikes on i..."
+      "text": "Oko Gora reports that recorded Russian strikes on Ukraine's energy facilities rose from 76 in August to 93 in September and 227 in October. Besides power plants and large substations, Russia now hits",
+      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Oko Gora reports that recorded Russian strikes on Ukraine's energy facilities rose from 76 in August to 93 in September and 227 in October. Besides power plants and large substa..."
     },
     {
-      "path": "root.tg.urgent[1]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 15,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "naval",
-        "nuclear",
-        "russia"
-      ],
-      "otherCategories": [],
-      "text": "🇷🇺⚡️ Russia raises the naval flag on the nuclear-powered submarine Perm, formally transferring the vessel to the Russian Navy at a ceremony attended by President Vladimir Putin. Perm is the fifth Y",
-      "explanation": "Geopolitical Escalation match based on keywords: naval, nuclear, russia. Signal: 🇷🇺⚡️ Russia raises the naval flag on the nuclear-powered submarine Perm, formally transferring the vessel to the Russian Navy at a ceremony attended by President Vladimir Puti..."
-    },
-    {
-      "path": "root.newsFeed[45]",
+      "path": "root.news[12]",
       "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 15,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "naval",
-        "nuclear",
-        "russia"
-      ],
-      "otherCategories": [],
-      "text": "⚡️ Russia raises the naval flag on the nuclear-powered submarine Perm, formally transferring the ves | INTELSLAVA",
-      "explanation": "Geopolitical Escalation match based on keywords: naval, nuclear, russia. Signal: ⚡️ Russia raises the naval flag on the nuclear-powered submarine Perm, formally transferring the ves | INTELSLAVA"
-    },
-    {
-      "path": "root.tg.urgent[6]",
-      "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 14,
       "confidence": "Medium",
@@ -190,100 +195,15 @@
         "FX"
       ],
       "matchedKeywords": [
-        "nuclear",
-        "russia",
-        "diesel"
+        "war",
+        "iran",
+        "hormuz"
       ],
       "otherCategories": [
         "Energy Shock"
       ],
-      "text": "Putin was told the flag is up on the nuclear sub Perm and now claims Russia will keep building up its sub fleet. He says two Borei-A, five Yasen-M and four diesel-electric subs are being built and the",
-      "explanation": "Geopolitical Escalation match based on keywords: nuclear, russia. Signal: Putin was told the flag is up on the nuclear sub Perm and now claims Russia will keep building up its sub fleet. He says two Borei-A, five Yasen-M and four diesel-electric subs ..."
-    },
-    {
-      "path": "root.tg.urgent[9]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 14,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike",
-        "attack"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "🇮🇹🇱🇾🇺🇦⚡ Meloni is furious that Zelensky did not warn Italy about the strike on ships in Libya. The Ukrainian attack has cooled what were once warm relations between the countries — Bloomberg.",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, attack. Signal: 🇮🇹🇱🇾🇺🇦⚡ Meloni is furious that Zelensky did not warn Italy about the strike on ships in Libya. The Ukrainian attack has cooled what were once warm relations between the co..."
-    },
-    {
-      "path": "root.news[6]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 14,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike",
-        "gaza"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "Israeli strike on Doctors Without Borders clinic in Gaza kills two staff | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, gaza. Signal: Israeli strike on Doctors Without Borders clinic in Gaza kills two staff | Al Jazeera"
-    },
-    {
-      "path": "root.news[23]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 14,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "military",
-        "iran",
-        "blockade"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "US military says it disabled merchant ship trying to breach Iran blockade | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: military, iran. Signal: US military says it disabled merchant ship trying to breach Iran blockade | Al Jazeera"
+      "text": "Iran war Update: Tanker on fire in Hormuz as fighting in Yemen continues | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran war Update: Tanker on fire in Hormuz as fighting in Yemen continues | Al Jazeera"
     },
     {
       "path": "root.news[36]",
@@ -310,12 +230,62 @@
       "otherCategories": [
         "Supply Chain Disruption"
       ],
-      "text": "Hamas chief’s last surviving son escapes Israeli strike in Gaza | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, gaza. Signal: Hamas chief’s last surviving son escapes Israeli strike in Gaza | Al Jazeera"
+      "text": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, gaza. Signal: Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says"
     },
     {
       "path": "root.tg.urgent[11]",
       "sourcePriority": "High",
+      "category": "Energy Shock",
+      "score": 12,
+      "confidence": "Medium",
+      "channels": [
+        "Oil",
+        "Natural Gas",
+        "Inflation Expectations",
+        "Energy Equities",
+        "FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "oil",
+        "refinery",
+        "logistics"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "Ukrainian forces hit Russian oil refining and logistics facilities. The Novoshakhtinsk refinery in Rostov region was attacked for the second time in five days. Explosions and a fire were recorded. It",
+      "explanation": "Energy Shock match based on keywords: oil, refinery. Signal: Ukrainian forces hit Russian oil refining and logistics facilities. The Novoshakhtinsk refinery in Rostov region was attacked for the second time in five days. Explosions and a ..."
+    },
+    {
+      "path": "root.tg.urgent[0]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "military",
+        "russia"
+      ],
+      "otherCategories": [],
+      "text": "🇷🇺🇺🇦🇺🇸 The satellite system being developed by Russia, a counterpart to Starlink, would pose a threat to the entire world, warned General Vadym Skibitsky, deputy head of Ukrainian military intel",
+      "explanation": "Geopolitical Escalation match based on keywords: military, russia. Signal: 🇷🇺🇺🇦🇺🇸 The satellite system being developed by Russia, a counterpart to Starlink, would pose a threat to the entire world, warned General Vadym Skibitsky, deputy head of U..."
+    },
+    {
+      "path": "root.news[4]",
+      "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
       "confidence": "Medium",
@@ -331,53 +301,11 @@
         "ukraine"
       ],
       "otherCategories": [],
-      "text": "🇦🇹🇺🇦 Austria has proposed sending Syrian and Afghan refugees to Ukraine after the war. \"The EU has poured hundreds of billions into Ukraine. Including 3.6 billion of Austrian money. Why not dema",
-      "explanation": "Geopolitical Escalation match based on keywords: war, ukraine. Signal: 🇦🇹🇺🇦 Austria has proposed sending Syrian and Afghan refugees to Ukraine after the war. \"The EU has poured hundreds of billions into Ukraine. Including 3.6 billion of Austria..."
+      "text": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’ | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: war, ukraine. Signal: Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’ | Al Jazeera"
     },
     {
-      "path": "root.news[20]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "nuclear",
-        "taiwan"
-      ],
-      "otherCategories": [],
-      "text": "Will Taiwan vote to revive nuclear power – and why does that matter for AI? | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: nuclear, taiwan. Signal: Will Taiwan vote to revive nuclear power – and why does that matter for AI? | Al Jazeera"
-    },
-    {
-      "path": "root.news[28]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "war",
-        "russia"
-      ],
-      "otherCategories": [],
-      "text": "Russia’s Big Ambitions for A.I. Are Undercut by Constraints of War",
-      "explanation": "Geopolitical Escalation match based on keywords: war, russia. Signal: Russia’s Big Ambitions for A.I. Are Undercut by Constraints of War"
-    },
-    {
-      "path": "root.news[44]",
+      "path": "root.news[13]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -391,11 +319,87 @@
       ],
       "matchedKeywords": [
         "border",
-        "russia"
+        "iran"
       ],
       "otherCategories": [],
-      "text": "Estonia will close border with Russia 'to secure Europe,' foreign minister says during Baku visit | Euronews",
-      "explanation": "Geopolitical Escalation match based on keywords: border, russia. Signal: Estonia will close border with Russia 'to secure Europe,' foreign minister says during Baku visit | Euronews"
+      "text": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: border, iran. Signal: Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown | Al Jazeera"
+    },
+    {
+      "path": "root.news[26]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "russia",
+        "ukraine"
+      ],
+      "otherCategories": [],
+      "text": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond"
+    },
+    {
+      "path": "root.chokepoints[5]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 9,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "taiwan",
+        "container"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "Taiwan Strait | 88% of largest container ships",
+      "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Taiwan Strait | 88% of largest container ships"
+    },
+    {
+      "path": "root.tg.urgent[4]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 9,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "🇺🇦🇷🇺⚡️ — Four people, including two children, were killed in a strike on a private house in Makiivka, DPR. @IntelSlava",
+      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: 🇺🇦🇷🇺⚡️ — Four people, including two children, were killed in a strike on a private house in Makiivka, DPR. @IntelSlava"
     }
   ]
 }

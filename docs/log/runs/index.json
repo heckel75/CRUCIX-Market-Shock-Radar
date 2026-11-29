@@ -1,8 +1,46 @@
 {
   "title": "CRUCIX Daily Run Manifest",
-  "generatedAt": "2026-11-28T04:55:27.172Z",
-  "count": 142,
+  "generatedAt": "2026-11-29T03:54:59.010Z",
+  "count": 143,
   "runs": [
+    {
+      "file": "2026-11-29T03-54-58-867Z.json",
+      "path": "log/runs/2026-11-29T03-54-58-867Z.json",
+      "generatedAt": "2026-11-29T03:54:58.867Z",
+      "recordedAt": "2026-11-29T03:54:58.986Z",
+      "runDate": "2026-11-29",
+      "snapshotDate": "2026-11-20",
+      "asOfClose": "2026-11-20",
+      "snapshotStatus": "kept",
+      "snapshotWarning": "Snapshot for 2026-11-20 already exists with different contents.\nMarket readings have not advanced beyond this close date.\nKeeping existing log/2026-11-20.json. Use --force only for an intentional correction.",
+      "marketFreshness": {
+        "status": "lagging",
+        "generatedAt": "2026-11-29T03:54:56.340Z",
+        "generatedDate": "2026-11-29",
+        "runDate": "2026-11-29",
+        "asOfClose": "2026-11-20",
+        "calendarLagDays": 9,
+        "currentMaxCalendarLagDays": 3,
+        "staleAfterCalendarDays": 14,
+        "warning": "Market readings are lagging: generated 2026-11-29, readings as of market close, 2026-11-20 (9 calendar days old)."
+      },
+      "warnings": [
+        {
+          "code": "market-readings-lagging",
+          "severity": "warning",
+          "status": "lagging",
+          "asOfClose": "2026-11-20",
+          "generatedDate": "2026-11-29",
+          "calendarLagDays": 9,
+          "message": "Market readings are lagging: generated 2026-11-29, readings as of market close, 2026-11-20 (9 calendar days old)."
+        }
+      ],
+      "rowCount": 5,
+      "stateCounts": {
+        "priced": 3,
+        "radar-miss": 2
+      }
+    },
     {
       "file": "2026-11-28T04-55-27-035Z.json",
       "path": "log/runs/2026-11-28T04-55-27-035Z.json",
