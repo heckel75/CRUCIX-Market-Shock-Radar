@@ -1,6 +1,6 @@
 {
   "title": "CRUCIX Market Shock Divergence",
-  "generatedAt": "2026-11-29T03:54:58.867Z",
+  "generatedAt": "2026-11-30T04:28:31.245Z",
   "date": "2026-11-20",
   "asOfClose": "2026-11-20",
   "framing": "readings as of market close, 2026-11-20",
@@ -9,22 +9,22 @@
     "market": "dashboard/public/market-readings.json"
   },
   "marketReadings": {
-    "generatedAt": "2026-11-29T03:54:56.340Z",
-    "generatedDate": "2026-11-29",
+    "generatedAt": "2026-11-30T04:28:28.623Z",
+    "generatedDate": "2026-11-30",
     "asOfClose": "2026-11-20",
-    "calendarLagDays": 9,
+    "calendarLagDays": 10,
     "freshnessStatus": "lagging"
   },
   "marketFreshness": {
     "status": "lagging",
-    "generatedAt": "2026-11-29T03:54:56.340Z",
-    "generatedDate": "2026-11-29",
-    "runDate": "2026-11-29",
+    "generatedAt": "2026-11-30T04:28:28.623Z",
+    "generatedDate": "2026-11-30",
+    "runDate": "2026-11-30",
     "asOfClose": "2026-11-20",
-    "calendarLagDays": 9,
+    "calendarLagDays": 10,
     "currentMaxCalendarLagDays": 3,
     "staleAfterCalendarDays": 14,
-    "warning": "Market readings are lagging: generated 2026-11-29, readings as of market close, 2026-11-20 (9 calendar days old)."
+    "warning": "Market readings are lagging: generated 2026-11-30, readings as of market close, 2026-11-20 (10 calendar days old)."
   },
   "warnings": [
     {
@@ -32,9 +32,9 @@
       "severity": "warning",
       "status": "lagging",
       "asOfClose": "2026-11-20",
-      "generatedDate": "2026-11-29",
-      "calendarLagDays": 9,
-      "message": "Market readings are lagging: generated 2026-11-29, readings as of market close, 2026-11-20 (9 calendar days old)."
+      "generatedDate": "2026-11-30",
+      "calendarLagDays": 10,
+      "message": "Market readings are lagging: generated 2026-11-30, readings as of market close, 2026-11-20 (10 calendar days old)."
     }
   ],
   "thresholds": {
@@ -54,38 +54,37 @@
     "marketVolatilitySignal": "retired as a signal channel; volatility remains on the market side through VIX where applicable"
   },
   "stateCounts": {
-    "priced": 3,
-    "radar-miss": 2
+    "priced": 1,
+    "radar-miss": 4
   },
   "rows": [
     {
       "channel": "conflict-escalation",
       "channel_label": "Conflict escalation",
       "signal_category": "Geopolitical Escalation",
-      "signal_score": 1,
-      "signal_score_pct": 100,
-      "signal_raw_score": 23,
+      "signal_score": 0.75,
+      "signal_score_pct": 75,
+      "signal_raw_score": 15,
       "signal_score_max": 20,
       "signal_elevated": true,
       "signal_count": 14,
       "signal_primary_count": 14,
       "signal_secondary_count": 0,
       "top_signal": {
-        "path": "root.news[34]",
+        "path": "root.news[29]",
         "category": "Geopolitical Escalation",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": true,
-        "rawScore": 23,
-        "confidence": "High",
+        "rawScore": 15,
+        "confidence": "Medium",
         "sourcePriority": "Medium",
         "matchedKeywords": [
-          "strike",
-          "russia",
-          "ukraine",
-          "energy"
+          "war",
+          "iran",
+          "gaza"
         ],
-        "text": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 | Al Jazeera",
-        "explanation": "Geopolitical Escalation match based on keywords: strike, russia, ukraine. Signal: Russia and Ukraine strike energy infrastructure, as attacks kill 10 | Al Jazeera"
+        "text": "Iran war Update: Tehran says no progress in US talks; ISF to enter Gaza | Al Jazeera",
+        "explanation": "Geopolitical Escalation match based on keywords: war, iran, gaza. Signal: Iran war Update: Tehran says no progress in US talks; ISF to enter Gaza | Al Jazeera"
       },
       "market_z": 5.381,
       "abs_market_z": 5.381,
@@ -96,7 +95,7 @@
       "driver_as_of": "2026-11-20",
       "market_as_of": "2026-11-20",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 9,
+      "market_calendar_lag_days": 10,
       "state": "priced"
     },
     {
@@ -121,37 +120,35 @@
       "driver_as_of": "2026-11-20",
       "market_as_of": "2026-11-20",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 9,
+      "market_calendar_lag_days": 10,
       "state": "radar-miss"
     },
     {
       "channel": "energy-disruption",
       "channel_label": "Energy disruption",
       "signal_category": "Energy Shock",
-      "signal_score": 1,
-      "signal_score_pct": 100,
-      "signal_raw_score": 23,
+      "signal_score": 0.45,
+      "signal_score_pct": 45,
+      "signal_raw_score": 9,
       "signal_score_max": 20,
-      "signal_elevated": true,
-      "signal_count": 5,
+      "signal_elevated": false,
+      "signal_count": 2,
       "signal_primary_count": 1,
-      "signal_secondary_count": 4,
+      "signal_secondary_count": 1,
       "top_signal": {
-        "path": "root.news[34]",
+        "path": "root.news[6]",
         "category": "Energy Shock",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": false,
-        "rawScore": 23,
-        "confidence": "High",
+        "rawScore": 9,
+        "confidence": "Medium",
         "sourcePriority": "Medium",
         "matchedKeywords": [
-          "strike",
-          "russia",
-          "ukraine",
-          "energy"
+          "iran",
+          "hormuz"
         ],
-        "text": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 | Al Jazeera",
-        "explanation": "Geopolitical Escalation match based on keywords: strike, russia, ukraine. Signal: Russia and Ukraine strike energy infrastructure, as attacks kill 10 | Al Jazeera"
+        "text": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says | Al Jazeera",
+        "explanation": "Geopolitical Escalation match based on keywords: iran. Signal: Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says | Al Jazeera"
       },
       "market_z": -2.171,
       "abs_market_z": 2.171,
@@ -162,8 +159,8 @@
       "driver_as_of": "2026-11-20",
       "market_as_of": "2026-11-20",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 9,
-      "state": "priced"
+      "market_calendar_lag_days": 10,
+      "state": "radar-miss"
     },
     {
       "channel": "credit-stress",
@@ -187,37 +184,35 @@
       "driver_as_of": "2026-11-20",
       "market_as_of": "2026-11-20",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 9,
+      "market_calendar_lag_days": 10,
       "state": "radar-miss"
     },
     {
       "channel": "supply-chain",
       "channel_label": "Supply chain",
       "signal_category": "Supply Chain Disruption",
-      "signal_score": 1,
-      "signal_score_pct": 100,
-      "signal_raw_score": 23,
+      "signal_score": 0.45,
+      "signal_score_pct": 45,
+      "signal_raw_score": 9,
       "signal_score_max": 20,
-      "signal_elevated": true,
+      "signal_elevated": false,
       "signal_count": 5,
       "signal_primary_count": 0,
       "signal_secondary_count": 5,
       "top_signal": {
-        "path": "root.news[34]",
+        "path": "root.chokepoints[5]",
         "category": "Supply Chain Disruption",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": false,
-        "rawScore": 23,
-        "confidence": "High",
-        "sourcePriority": "Medium",
+        "rawScore": 9,
+        "confidence": "Medium",
+        "sourcePriority": "High",
         "matchedKeywords": [
-          "strike",
-          "russia",
-          "ukraine",
-          "energy"
+          "taiwan",
+          "container"
         ],
-        "text": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 | Al Jazeera",
-        "explanation": "Geopolitical Escalation match based on keywords: strike, russia, ukraine. Signal: Russia and Ukraine strike energy infrastructure, as attacks kill 10 | Al Jazeera"
+        "text": "Taiwan Strait | 88% of largest container ships",
+        "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Taiwan Strait | 88% of largest container ships"
       },
       "market_z": -3.396,
       "abs_market_z": 3.396,
@@ -228,8 +223,8 @@
       "driver_as_of": "2026-11-20",
       "market_as_of": "2026-11-20",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 9,
-      "state": "priced"
+      "market_calendar_lag_days": 10,
+      "state": "radar-miss"
     }
   ],
   "signalOnly": [
