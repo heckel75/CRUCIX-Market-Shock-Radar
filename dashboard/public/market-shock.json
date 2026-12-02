@@ -1,7 +1,7 @@
 {
   "title": "CRUCIX Market Shock Radar",
   "subtitle": "World events → market transmission channels",
-  "generatedAt": "2026-12-01T12:07:22.926Z",
+  "generatedAt": "2026-12-02T18:27:05.130Z",
   "source": "http://localhost:3117/api/data",
   "disclaimer": "Experimental market-intelligence prototype. Not investment advice. No buy/sell recommendations.",
   "shockScore": {
@@ -16,14 +16,14 @@
     "Geopolitical Escalation": 14,
     "Energy Shock": 1
   },
-  "candidateCount": 134,
+  "candidateCount": 133,
   "itemCount": 15,
   "items": [
     {
-      "path": "root.tg.urgent[12]",
+      "path": "root.tg.urgent[3]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
-      "score": 23,
+      "score": 19,
       "confidence": "High",
       "channels": [
         "Gold",
@@ -31,10 +31,6 @@
         "Oil",
         "Defense Equities",
         "Safe-haven FX",
-        "Natural Gas",
-        "Inflation Expectations",
-        "Energy Equities",
-        "FX",
         "Industrials",
         "Semiconductors",
         "Shipping",
@@ -43,76 +39,61 @@
       ],
       "matchedKeywords": [
         "strike",
-        "drone",
-        "naval",
-        "hormuz"
-      ],
-      "otherCategories": [
-        "Energy Shock",
-        "Supply Chain Disruption"
-      ],
-      "text": "Reportedly a strike on a naval drone laying mines in the Strait of Hormuz.",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, drone, naval. Signal: Reportedly a strike on a naval drone laying mines in the Strait of Hormuz."
-    },
-    {
-      "path": "root.tg.urgent[2]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 14,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
         "missile",
-        "ukraine",
-        "shortage"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "🇺🇦🇷🇺⚡️ — Ukraine is experiencing a critical shortage of Patriot air defense missiles, with only a limited number of interceptors reportedly remaining to counter Russian ballistic missile attacks.",
-      "explanation": "Geopolitical Escalation match based on keywords: missile, ukraine. Signal: 🇺🇦🇷🇺⚡️ — Ukraine is experiencing a critical shortage of Patriot air defense missiles, with only a limited number of interceptors reportedly remaining to counter Russian ball..."
-    },
-    {
-      "path": "root.tg.urgent[5]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 14,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike",
         "iran"
       ],
       "otherCategories": [
         "Supply Chain Disruption"
       ],
-      "text": "🇮🇱🇮🇷🇺🇸⚡️ — Channel 12 journalist Daphna Liel seemingly accidentally forwarded private messages regarding an Israeli strike against Iran to the Knesset Spokesperson's Office WhatsApp channel. Th",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, iran. Signal: 🇮🇱🇮🇷🇺🇸⚡️ — Channel 12 journalist Daphna Liel seemingly accidentally forwarded private messages regarding an Israeli strike against Iran to the Knesset Spokesperson's Offic..."
+      "text": "🇺🇸❌🇮🇷 - Preliminary reports from locals of a U.S. strike on a missile launcher in Sirik, Hormozgan Province, Iran. The launcher was reportedly used to launch a missile 30 minutes ago.",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, missile, iran. Signal: 🇺🇸❌🇮🇷 - Preliminary reports from locals of a U.S. strike on a missile launcher in Sirik, Hormozgan Province, Iran. The launcher was reportedly used to launch a missile 30 mi..."
     },
     {
-      "path": "root.tg.urgent[7]",
+      "path": "root.tg.urgent[5]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 15,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "missile",
+        "iran",
+        "russia"
+      ],
+      "otherCategories": [],
+      "text": "🇷🇺🇮🇷⚡️ — The Wall Street Journal reports that Russia is helping Iran develop intercontinental ballistic missile (ICBM) technology that could eventually put the entire U.S. and Europe within Tehran",
+      "explanation": "Geopolitical Escalation match based on keywords: missile, iran, russia. Signal: 🇷🇺🇮🇷⚡️ — The Wall Street Journal reports that Russia is helping Iran develop intercontinental ballistic missile (ICBM) technology that could eventually put the entire U.S. a..."
+    },
+    {
+      "path": "root.news[30]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 15,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "attack",
+        "drone",
+        "russia"
+      ],
+      "otherCategories": [],
+      "text": "Russia unleashes deadly drone attack on central Kyiv, damaging German embassy | France 24",
+      "explanation": "Geopolitical Escalation match based on keywords: attack, drone, russia. Signal: Russia unleashes deadly drone attack on central Kyiv, damaging German embassy | France 24"
+    },
+    {
+      "path": "root.tg.urgent[1]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -125,15 +106,36 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "border",
-        "russia"
+        "war",
+        "ukraine"
       ],
       "otherCategories": [],
-      "text": "🇪🇪🇷🇺⚡️ — Estonia has officially closed its land border with Russia, according to Russian media reports. All five border crossing points for vehicles ceased operations in the evening of November 3",
-      "explanation": "Geopolitical Escalation match based on keywords: border, russia. Signal: 🇪🇪🇷🇺⚡️ — Estonia has officially closed its land border with Russia, according to Russian media reports. All five border crossing points for vehicles ceased operations in the..."
+      "text": "🇬🇧🇺🇦🇪🇺⚡ The British, it seems, consider Ukraine lost. For now, only the insurance companies. The Ukrainian authorities are creating a state fund for war risk insurance, as London insurance comp",
+      "explanation": "Geopolitical Escalation match based on keywords: war, ukraine. Signal: 🇬🇧🇺🇦🇪🇺⚡ The British, it seems, consider Ukraine lost. For now, only the insurance companies. The Ukrainian authorities are creating a state fund for war risk insurance, as..."
     },
     {
-      "path": "root.news[6]",
+      "path": "root.tg.urgent[9]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "russia",
+        "ukraine"
+      ],
+      "otherCategories": [],
+      "text": "Democratic Senator Chris Van Hollen has accused the Trump administration of siding with Russia by holding up the delivery of Patriot missiles to Ukraine.",
+      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Democratic Senator Chris Van Hollen has accused the Trump administration of siding with Russia by holding up the delivery of Patriot missiles to Ukraine."
+    },
+    {
+      "path": "root.news[4]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -143,25 +145,18 @@
         "VIX",
         "Oil",
         "Defense Equities",
-        "Safe-haven FX",
-        "High Yield Credit",
-        "Banks",
-        "Treasuries",
-        "Dollar Funding",
-        "Equities"
+        "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "attack",
-        "bank"
+        "drone",
+        "ukraine"
       ],
-      "otherCategories": [
-        "Credit Stress"
-      ],
-      "text": "Israeli Extremists Attack 2 Palestinian Churches in West Bank",
-      "explanation": "Geopolitical Escalation match based on keywords: attack. Signal: Israeli Extremists Attack 2 Palestinian Churches in West Bank"
+      "otherCategories": [],
+      "text": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+      "explanation": "Geopolitical Escalation match based on keywords: drone, ukraine. Signal: German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says"
     },
     {
-      "path": "root.news[16]",
+      "path": "root.news[11]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -178,71 +173,8 @@
         "ukraine"
       ],
       "otherCategories": [],
-      "text": "Our reporters look back at the war in Ukraine – FRANCE 24's 20th anniversary | France 24",
-      "explanation": "Geopolitical Escalation match based on keywords: war, ukraine. Signal: Our reporters look back at the war in Ukraine – FRANCE 24's 20th anniversary | France 24"
-    },
-    {
-      "path": "root.news[17]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "iran",
-        "israel"
-      ],
-      "otherCategories": [],
-      "text": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
-      "explanation": "Geopolitical Escalation match based on keywords: iran, israel. Signal: Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?"
-    },
-    {
-      "path": "root.news[25]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "war",
-        "ukraine"
-      ],
-      "otherCategories": [],
-      "text": "20 years of France 24: Covering the Maidan Revolution and the war in Ukraine | France 24",
-      "explanation": "Geopolitical Escalation match based on keywords: war, ukraine. Signal: 20 years of France 24: Covering the Maidan Revolution and the war in Ukraine | France 24"
-    },
-    {
-      "path": "root.news[28]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "israel",
-        "gaza"
-      ],
-      "otherCategories": [],
-      "text": "Palestine weekly: Israel kills Gaza officials; settlers run amok | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: israel, gaza. Signal: Palestine weekly: Israel kills Gaza officials; settlers run amok | Al Jazeera"
+      "text": "Rubio warns Ukraine war risks spreading into other countries",
+      "explanation": "Geopolitical Escalation match based on keywords: war, ukraine. Signal: Rubio warns Ukraine war risks spreading into other countries"
     },
     {
       "path": "root.news[40]",
@@ -258,15 +190,15 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "border",
-        "russia"
+        "war",
+        "china"
       ],
       "otherCategories": [],
-      "text": "Families say farewell as Estonia shuts its border with Russia | France 24",
-      "explanation": "Geopolitical Escalation match based on keywords: border, russia. Signal: Families say farewell as Estonia shuts its border with Russia | France 24"
+      "text": "As US, China deploy weapons into orbit, Is a space war on the horizon? | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: war, china. Signal: As US, China deploy weapons into orbit, Is a space war on the horizon? | Al Jazeera"
     },
     {
-      "path": "root.news[44]",
+      "path": "root.news[43]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -279,12 +211,12 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "border",
-        "russia"
+        "attack",
+        "drone"
       ],
       "otherCategories": [],
-      "text": "Why is Estonia closing all border crossings with Russia? | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: border, russia. Signal: Why is Estonia closing all border crossings with Russia? | Al Jazeera"
+      "text": "'People are extremely scared': Deadly Russian drone attack hits central Kyiv | France 24",
+      "explanation": "Geopolitical Escalation match based on keywords: attack, drone. Signal: 'People are extremely scared': Deadly Russian drone attack hits central Kyiv | France 24"
     },
     {
       "path": "root.chokepoints[5]",
@@ -315,6 +247,60 @@
       "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Taiwan Strait | 88% of largest container ships"
     },
     {
+      "path": "root.news[17]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 9,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Natural Gas",
+        "Inflation Expectations",
+        "Energy Equities",
+        "FX"
+      ],
+      "matchedKeywords": [
+        "iran",
+        "hormuz"
+      ],
+      "otherCategories": [
+        "Energy Shock"
+      ],
+      "text": "Heavy rain turns the sea red on Iran's Hormuz Island | Euronews",
+      "explanation": "Geopolitical Escalation match based on keywords: iran. Signal: Heavy rain turns the sea red on Iran's Hormuz Island | Euronews"
+    },
+    {
+      "path": "root.news[22]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 9,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "Russian strike kills six at Kharkiv bus station, Zelensky demands sanctions | France 24",
+      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: Russian strike kills six at Kharkiv bus station, Zelensky demands sanctions | France 24"
+    },
+    {
       "path": "root.chokepoints[0]",
       "sourcePriority": "High",
       "category": "Energy Shock",
@@ -336,27 +322,34 @@
       "explanation": "Energy Shock match based on keywords: oil, hormuz. Signal: Strait of Hormuz | 20% of world oil"
     },
     {
-      "path": "root.tg.urgent[0]",
+      "path": "root.tg.urgent[12]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
-      "score": 5,
-      "confidence": "Low",
+      "score": 8,
+      "confidence": "Medium",
       "channels": [
         "Gold",
         "VIX",
         "Oil",
         "Defense Equities",
-        "Safe-haven FX"
+        "Safe-haven FX",
+        "Equities",
+        "Credit",
+        "FX",
+        "Rates"
       ],
       "matchedKeywords": [
-        "missile"
+        "drone",
+        "crash"
       ],
-      "otherCategories": [],
-      "text": "🇷🇺🇺🇦⚡️ — In Kiev, all bridges across the Dnipro River have been closed due to the threat of missile strikes. Ukrainian monitoring channels report that a total of 30-40 Х-101 cruise missiles were",
-      "explanation": "Geopolitical Escalation match based on keywords: missile. Signal: 🇷🇺🇺🇦⚡️ — In Kiev, all bridges across the Dnipro River have been closed due to the threat of missile strikes. Ukrainian monitoring channels report that a total of 30-40 Х-101..."
+      "otherCategories": [
+        "Market Volatility Signal"
+      ],
+      "text": "🇷🇺🇺🇦⚡️ — Burning cars in Kyiv after the crash of a downed \"Geran-5\" drone. @Intelslava 💧Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "explanation": "Geopolitical Escalation match based on keywords: drone. Signal: 🇷🇺🇺🇦⚡️ — Burning cars in Kyiv after the crash of a downed \"Geran-5\" drone. @Intelslava 💧Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom"
     },
     {
-      "path": "root.tg.urgent[1]",
+      "path": "root.tg.urgent[4]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 5,
@@ -369,11 +362,11 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "airstrike"
+        "ukraine"
       ],
       "otherCategories": [],
-      "text": "🇷🇺🇺🇦⚡️ — The aftermath of yesterday's airstrike on Sloviansk. @IntelSlava",
-      "explanation": "Geopolitical Escalation match based on keywords: airstrike. Signal: 🇷🇺🇺🇦⚡️ — The aftermath of yesterday's airstrike on Sloviansk. @IntelSlava"
+      "text": "🇺🇦⚡ The Prosecutor General’s Office of Ukraine: none of Fire Point’s public promises have been fulfilled. Despite a year of announcements, serial production of FP-7 missiles “by the hundreds per mon",
+      "explanation": "Geopolitical Escalation match based on keywords: ukraine. Signal: 🇺🇦⚡ The Prosecutor General’s Office of Ukraine: none of Fire Point’s public promises have been fulfilled. Despite a year of announcements, serial production of FP-7 missiles “..."
     }
   ]
 }
