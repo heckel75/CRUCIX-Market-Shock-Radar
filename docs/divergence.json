@@ -1,6 +1,6 @@
 {
   "title": "CRUCIX Market Shock Divergence",
-  "generatedAt": "2026-12-03T22:16:21.102Z",
+  "generatedAt": "2026-12-04T11:39:37.855Z",
   "date": "2026-11-27",
   "asOfClose": "2026-11-27",
   "framing": "readings as of market close, 2026-11-27",
@@ -9,22 +9,22 @@
     "market": "dashboard/public/market-readings.json"
   },
   "marketReadings": {
-    "generatedAt": "2026-12-03T22:16:17.074Z",
-    "generatedDate": "2026-12-03",
+    "generatedAt": "2026-12-04T11:39:34.812Z",
+    "generatedDate": "2026-12-04",
     "asOfClose": "2026-11-27",
-    "calendarLagDays": 6,
+    "calendarLagDays": 7,
     "freshnessStatus": "lagging"
   },
   "marketFreshness": {
     "status": "lagging",
-    "generatedAt": "2026-12-03T22:16:17.074Z",
-    "generatedDate": "2026-12-03",
-    "runDate": "2026-12-03",
+    "generatedAt": "2026-12-04T11:39:34.812Z",
+    "generatedDate": "2026-12-04",
+    "runDate": "2026-12-04",
     "asOfClose": "2026-11-27",
-    "calendarLagDays": 6,
+    "calendarLagDays": 7,
     "currentMaxCalendarLagDays": 3,
     "staleAfterCalendarDays": 14,
-    "warning": "Market readings are lagging: generated 2026-12-03, readings as of market close, 2026-11-27 (6 calendar days old)."
+    "warning": "Market readings are lagging: generated 2026-12-04, readings as of market close, 2026-11-27 (7 calendar days old)."
   },
   "warnings": [
     {
@@ -32,9 +32,9 @@
       "severity": "warning",
       "status": "lagging",
       "asOfClose": "2026-11-27",
-      "generatedDate": "2026-12-03",
-      "calendarLagDays": 6,
-      "message": "Market readings are lagging: generated 2026-12-03, readings as of market close, 2026-11-27 (6 calendar days old)."
+      "generatedDate": "2026-12-04",
+      "calendarLagDays": 7,
+      "message": "Market readings are lagging: generated 2026-12-04, readings as of market close, 2026-11-27 (7 calendar days old)."
     }
   ],
   "thresholds": {
@@ -55,8 +55,8 @@
   },
   "stateCounts": {
     "priced": 1,
-    "calm": 2,
-    "radar-claim": 2
+    "calm": 3,
+    "radar-claim": 1
   },
   "rows": [
     {
@@ -65,29 +65,28 @@
       "signal_category": "Geopolitical Escalation",
       "signal_score": 1,
       "signal_score_pct": 100,
-      "signal_raw_score": 26,
+      "signal_raw_score": 20,
       "signal_score_max": 20,
       "signal_elevated": true,
       "signal_count": 15,
-      "signal_primary_count": 14,
-      "signal_secondary_count": 1,
+      "signal_primary_count": 15,
+      "signal_secondary_count": 0,
       "top_signal": {
-        "path": "root.tg.urgent[7]",
+        "path": "root.tg.urgent[0]",
         "category": "Geopolitical Escalation",
-        "primaryCategory": "Energy Shock",
-        "isPrimary": false,
-        "rawScore": 26,
+        "primaryCategory": "Geopolitical Escalation",
+        "isPrimary": true,
+        "rawScore": 20,
         "confidence": "High",
         "sourcePriority": "High",
         "matchedKeywords": [
-          "oil",
-          "crude",
-          "refinery",
-          "strike",
-          "russia"
+          "military",
+          "iran",
+          "russia",
+          "china"
         ],
-        "text": "Ukrainian drones reportedly hit Russia’s Taneko oil refinery in Nizhnekamsk again - the seventh strike on the plant and the fifth this year. Processing up to 16 million tons of crude annually, the fac",
-        "explanation": "Energy Shock match based on keywords: oil, crude, refinery. Signal: Ukrainian drones reportedly hit Russia’s Taneko oil refinery in Nizhnekamsk again - the seventh strike on the plant and the fifth this year. Processing up to 16 million tons of ..."
+        "text": "🇨🇳🇷🇺🇮🇷🇰🇵 The budding China-Russia-Iran-North Korea informal alliance — CRINK China, Russia, Iran and North Korea are swapping military technology tested in two wars, and the exchange is sprea",
+        "explanation": "Geopolitical Escalation match based on keywords: military, iran, russia, china. Signal: 🇨🇳🇷🇺🇮🇷🇰🇵 The budding China-Russia-Iran-North Korea informal alliance — CRINK China, Russia, Iran and North Korea are swapping military technology tested in two wars, and..."
       },
       "market_z": -1.564,
       "abs_market_z": 1.564,
@@ -98,7 +97,7 @@
       "driver_as_of": "2026-11-27",
       "market_as_of": "2026-11-27",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 6,
+      "market_calendar_lag_days": 7,
       "state": "priced"
     },
     {
@@ -123,38 +122,35 @@
       "driver_as_of": "2026-11-27",
       "market_as_of": "2026-11-27",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 6,
+      "market_calendar_lag_days": 7,
       "state": "calm"
     },
     {
       "channel": "energy-disruption",
       "channel_label": "Energy disruption",
       "signal_category": "Energy Shock",
-      "signal_score": 1,
-      "signal_score_pct": 100,
-      "signal_raw_score": 26,
+      "signal_score": 0.45,
+      "signal_score_pct": 45,
+      "signal_raw_score": 9,
       "signal_score_max": 20,
-      "signal_elevated": true,
-      "signal_count": 3,
-      "signal_primary_count": 1,
-      "signal_secondary_count": 2,
+      "signal_elevated": false,
+      "signal_count": 1,
+      "signal_primary_count": 0,
+      "signal_secondary_count": 1,
       "top_signal": {
-        "path": "root.tg.urgent[7]",
+        "path": "root.news[33]",
         "category": "Energy Shock",
-        "primaryCategory": "Energy Shock",
-        "isPrimary": true,
-        "rawScore": 26,
-        "confidence": "High",
-        "sourcePriority": "High",
+        "primaryCategory": "Geopolitical Escalation",
+        "isPrimary": false,
+        "rawScore": 9,
+        "confidence": "Medium",
+        "sourcePriority": "Medium",
         "matchedKeywords": [
-          "oil",
-          "crude",
-          "refinery",
-          "strike",
-          "russia"
+          "russia",
+          "crude"
         ],
-        "text": "Ukrainian drones reportedly hit Russia’s Taneko oil refinery in Nizhnekamsk again - the seventh strike on the plant and the fifth this year. Processing up to 16 million tons of crude annually, the fac",
-        "explanation": "Energy Shock match based on keywords: oil, crude, refinery. Signal: Ukrainian drones reportedly hit Russia’s Taneko oil refinery in Nizhnekamsk again - the seventh strike on the plant and the fifth this year. Processing up to 16 million tons of ..."
+        "text": "France and Britain row with Russia over 'crude forgery' of Macron-Burnham call | Euronews",
+        "explanation": "Geopolitical Escalation match based on keywords: russia. Signal: France and Britain row with Russia over 'crude forgery' of Macron-Burnham call | Euronews"
       },
       "market_z": -0.595,
       "abs_market_z": 0.595,
@@ -165,8 +161,8 @@
       "driver_as_of": "2026-11-27",
       "market_as_of": "2026-11-27",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 6,
-      "state": "radar-claim"
+      "market_calendar_lag_days": 7,
+      "state": "calm"
     },
     {
       "channel": "credit-stress",
@@ -190,38 +186,35 @@
       "driver_as_of": "2026-11-27",
       "market_as_of": "2026-11-27",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 6,
+      "market_calendar_lag_days": 7,
       "state": "calm"
     },
     {
       "channel": "supply-chain",
       "channel_label": "Supply chain",
       "signal_category": "Supply Chain Disruption",
-      "signal_score": 1,
-      "signal_score_pct": 100,
-      "signal_raw_score": 26,
+      "signal_score": 0.7,
+      "signal_score_pct": 70,
+      "signal_raw_score": 14,
       "signal_score_max": 20,
       "signal_elevated": true,
-      "signal_count": 7,
+      "signal_count": 5,
       "signal_primary_count": 0,
-      "signal_secondary_count": 7,
+      "signal_secondary_count": 5,
       "top_signal": {
-        "path": "root.tg.urgent[7]",
+        "path": "root.tg.urgent[8]",
         "category": "Supply Chain Disruption",
-        "primaryCategory": "Energy Shock",
+        "primaryCategory": "Geopolitical Escalation",
         "isPrimary": false,
-        "rawScore": 26,
-        "confidence": "High",
+        "rawScore": 14,
+        "confidence": "Medium",
         "sourcePriority": "High",
         "matchedKeywords": [
-          "oil",
-          "crude",
-          "refinery",
           "strike",
-          "russia"
+          "missile"
         ],
-        "text": "Ukrainian drones reportedly hit Russia’s Taneko oil refinery in Nizhnekamsk again - the seventh strike on the plant and the fifth this year. Processing up to 16 million tons of crude annually, the fac",
-        "explanation": "Energy Shock match based on keywords: oil, crude, refinery. Signal: Ukrainian drones reportedly hit Russia’s Taneko oil refinery in Nizhnekamsk again - the seventh strike on the plant and the fifth this year. Processing up to 16 million tons of ..."
+        "text": "🇸🇦🇸🇾❌🇾🇪🇾🇪 - The [Saudi] Joint Forces announces targeting and destroying the Ballistic Missile TEL in Yemen's Hujjah, which was used to strike Saudi Arabia's Asir and kill the Syrian Navy top c",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, missile. Signal: 🇸🇦🇸🇾❌🇾🇪🇾🇪 - The [Saudi] Joint Forces announces targeting and destroying the Ballistic Missile TEL in Yemen's Hujjah, which was used to strike Saudi Arabia's Asir and kil..."
       },
       "market_z": 1.098,
       "abs_market_z": 1.098,
@@ -232,7 +225,7 @@
       "driver_as_of": "2026-11-27",
       "market_as_of": "2026-11-27",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 6,
+      "market_calendar_lag_days": 7,
       "state": "radar-claim"
     }
   ],
