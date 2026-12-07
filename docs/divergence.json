@@ -1,6 +1,6 @@
 {
   "title": "CRUCIX Market Shock Divergence",
-  "generatedAt": "2026-12-06T04:15:17.312Z",
+  "generatedAt": "2026-12-07T04:31:38.834Z",
   "date": "2026-11-27",
   "asOfClose": "2026-11-27",
   "framing": "readings as of market close, 2026-11-27",
@@ -9,22 +9,22 @@
     "market": "dashboard/public/market-readings.json"
   },
   "marketReadings": {
-    "generatedAt": "2026-12-06T04:15:14.747Z",
-    "generatedDate": "2026-12-06",
+    "generatedAt": "2026-12-07T04:31:36.154Z",
+    "generatedDate": "2026-12-07",
     "asOfClose": "2026-11-27",
-    "calendarLagDays": 9,
+    "calendarLagDays": 10,
     "freshnessStatus": "lagging"
   },
   "marketFreshness": {
     "status": "lagging",
-    "generatedAt": "2026-12-06T04:15:14.747Z",
-    "generatedDate": "2026-12-06",
-    "runDate": "2026-12-06",
+    "generatedAt": "2026-12-07T04:31:36.154Z",
+    "generatedDate": "2026-12-07",
+    "runDate": "2026-12-07",
     "asOfClose": "2026-11-27",
-    "calendarLagDays": 9,
+    "calendarLagDays": 10,
     "currentMaxCalendarLagDays": 3,
     "staleAfterCalendarDays": 14,
-    "warning": "Market readings are lagging: generated 2026-12-06, readings as of market close, 2026-11-27 (9 calendar days old)."
+    "warning": "Market readings are lagging: generated 2026-12-07, readings as of market close, 2026-11-27 (10 calendar days old)."
   },
   "warnings": [
     {
@@ -32,9 +32,9 @@
       "severity": "warning",
       "status": "lagging",
       "asOfClose": "2026-11-27",
-      "generatedDate": "2026-12-06",
-      "calendarLagDays": 9,
-      "message": "Market readings are lagging: generated 2026-12-06, readings as of market close, 2026-11-27 (9 calendar days old)."
+      "generatedDate": "2026-12-07",
+      "calendarLagDays": 10,
+      "message": "Market readings are lagging: generated 2026-12-07, readings as of market close, 2026-11-27 (10 calendar days old)."
     }
   ],
   "thresholds": {
@@ -63,28 +63,29 @@
       "channel": "conflict-escalation",
       "channel_label": "Conflict escalation",
       "signal_category": "Geopolitical Escalation",
-      "signal_score": 0.7,
-      "signal_score_pct": 70,
-      "signal_raw_score": 14,
+      "signal_score": 0.75,
+      "signal_score_pct": 75,
+      "signal_raw_score": 15,
       "signal_score_max": 20,
       "signal_elevated": true,
       "signal_count": 14,
-      "signal_primary_count": 13,
-      "signal_secondary_count": 1,
+      "signal_primary_count": 14,
+      "signal_secondary_count": 0,
       "top_signal": {
-        "path": "root.tg.urgent[5]",
+        "path": "root.tg.urgent[10]",
         "category": "Geopolitical Escalation",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": true,
-        "rawScore": 14,
+        "rawScore": 15,
         "confidence": "Medium",
         "sourcePriority": "High",
         "matchedKeywords": [
-          "strike",
-          "ukraine"
+          "attack",
+          "drone",
+          "russia"
         ],
-        "text": "Ukraine's Defense Forces destroyed three Kinzhal-carrying MiG-31I jets at the Savasleyka airfield in the November 25 strike, satellite images confirm. One Su-34 was also destroyed and another damaged.",
-        "explanation": "Geopolitical Escalation match based on keywords: strike, ukraine. Signal: Ukraine's Defense Forces destroyed three Kinzhal-carrying MiG-31I jets at the Savasleyka airfield in the November 25 strike, satellite images confirm. One Su-34 was also destroy..."
+        "text": "Right now central Russia is under a massive Ukrainian drone attack. Four airports are closed. If our translations help you stay informed, consider supporting the project. It keeps WarTranslated indep",
+        "explanation": "Geopolitical Escalation match based on keywords: attack, drone, russia. Signal: Right now central Russia is under a massive Ukrainian drone attack. Four airports are closed. If our translations help you stay informed, consider supporting the project. It kee..."
       },
       "market_z": -1.564,
       "abs_market_z": 1.564,
@@ -95,7 +96,7 @@
       "driver_as_of": "2026-11-27",
       "market_as_of": "2026-11-27",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 9,
+      "market_calendar_lag_days": 10,
       "state": "priced"
     },
     {
@@ -120,7 +121,7 @@
       "driver_as_of": "2026-11-27",
       "market_as_of": "2026-11-27",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 9,
+      "market_calendar_lag_days": 10,
       "state": "calm"
     },
     {
@@ -132,11 +133,11 @@
       "signal_raw_score": 14,
       "signal_score_max": 20,
       "signal_elevated": true,
-      "signal_count": 5,
-      "signal_primary_count": 2,
-      "signal_secondary_count": 3,
+      "signal_count": 3,
+      "signal_primary_count": 1,
+      "signal_secondary_count": 2,
       "top_signal": {
-        "path": "root.news[17]",
+        "path": "root.news[21]",
         "category": "Energy Shock",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": false,
@@ -148,8 +149,8 @@
           "iran",
           "hormuz"
         ],
-        "text": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war? | Al Jazeera",
-        "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: As F-16 downed near Hormuz, how many US aircraft impacted in Iran war? | Al Jazeera"
+        "text": "Iran war Update: US says F-16 downed near Hormuz hit by another US aircraft | Al Jazeera",
+        "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran war Update: US says F-16 downed near Hormuz hit by another US aircraft | Al Jazeera"
       },
       "market_z": -0.595,
       "abs_market_z": 0.595,
@@ -160,7 +161,7 @@
       "driver_as_of": "2026-11-27",
       "market_as_of": "2026-11-27",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 9,
+      "market_calendar_lag_days": 10,
       "state": "radar-claim"
     },
     {
@@ -185,7 +186,7 @@
       "driver_as_of": "2026-11-27",
       "market_as_of": "2026-11-27",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 9,
+      "market_calendar_lag_days": 10,
       "state": "calm"
     },
     {
@@ -197,23 +198,23 @@
       "signal_raw_score": 14,
       "signal_score_max": 20,
       "signal_elevated": true,
-      "signal_count": 5,
+      "signal_count": 2,
       "signal_primary_count": 0,
-      "signal_secondary_count": 5,
+      "signal_secondary_count": 2,
       "top_signal": {
-        "path": "root.tg.urgent[5]",
+        "path": "root.news[19]",
         "category": "Supply Chain Disruption",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": false,
         "rawScore": 14,
         "confidence": "Medium",
-        "sourcePriority": "High",
+        "sourcePriority": "Medium",
         "matchedKeywords": [
           "strike",
-          "ukraine"
+          "military"
         ],
-        "text": "Ukraine's Defense Forces destroyed three Kinzhal-carrying MiG-31I jets at the Savasleyka airfield in the November 25 strike, satellite images confirm. One Su-34 was also destroyed and another damaged.",
-        "explanation": "Geopolitical Escalation match based on keywords: strike, ukraine. Signal: Ukraine's Defense Forces destroyed three Kinzhal-carrying MiG-31I jets at the Savasleyka airfield in the November 25 strike, satellite images confirm. One Su-34 was also destroy..."
+        "text": "US military launches another boat strike in Caribbean Sea, killing two | Al Jazeera",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, military. Signal: US military launches another boat strike in Caribbean Sea, killing two | Al Jazeera"
       },
       "market_z": 1.098,
       "abs_market_z": 1.098,
@@ -224,7 +225,7 @@
       "driver_as_of": "2026-11-27",
       "market_as_of": "2026-11-27",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 9,
+      "market_calendar_lag_days": 10,
       "state": "radar-claim"
     }
   ],

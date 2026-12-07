@@ -1,7 +1,7 @@
 {
   "title": "CRUCIX Market Shock Radar",
   "subtitle": "World events → market transmission channels",
-  "generatedAt": "2026-12-06T04:15:14.633Z",
+  "generatedAt": "2026-12-07T04:31:36.031Z",
   "source": "http://localhost:3117/api/data",
   "disclaimer": "Experimental market-intelligence prototype. Not investment advice. No buy/sell recommendations.",
   "shockScore": {
@@ -13,15 +13,37 @@
     "categoryBreadth": 2
   },
   "shockCounts": {
-    "Geopolitical Escalation": 13,
-    "Energy Shock": 2
+    "Geopolitical Escalation": 14,
+    "Energy Shock": 1
   },
-  "candidateCount": 138,
+  "candidateCount": 135,
   "itemCount": 15,
   "items": [
     {
-      "path": "root.tg.urgent[5]",
+      "path": "root.tg.urgent[10]",
       "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 15,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "attack",
+        "drone",
+        "russia"
+      ],
+      "otherCategories": [],
+      "text": "Right now central Russia is under a massive Ukrainian drone attack. Four airports are closed. If our translations help you stay informed, consider supporting the project. It keeps WarTranslated indep",
+      "explanation": "Geopolitical Escalation match based on keywords: attack, drone, russia. Signal: Right now central Russia is under a massive Ukrainian drone attack. Four airports are closed. If our translations help you stay informed, consider supporting the project. It kee..."
+    },
+    {
+      "path": "root.news[19]",
+      "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 14,
       "confidence": "Medium",
@@ -39,44 +61,16 @@
       ],
       "matchedKeywords": [
         "strike",
-        "ukraine"
+        "military"
       ],
       "otherCategories": [
         "Supply Chain Disruption"
       ],
-      "text": "Ukraine's Defense Forces destroyed three Kinzhal-carrying MiG-31I jets at the Savasleyka airfield in the November 25 strike, satellite images confirm. One Su-34 was also destroyed and another damaged.",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, ukraine. Signal: Ukraine's Defense Forces destroyed three Kinzhal-carrying MiG-31I jets at the Savasleyka airfield in the November 25 strike, satellite images confirm. One Su-34 was also destroy..."
+      "text": "US military launches another boat strike in Caribbean Sea, killing two | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, military. Signal: US military launches another boat strike in Caribbean Sea, killing two | Al Jazeera"
     },
     {
-      "path": "root.tg.urgent[6]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 14,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike",
-        "drone"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "Zelensky showed video of a Russian strike on people near a Christmas tree in Zaporizhzhia. He says a drone hit Mytsiv Square, wounding five people. Among them are a two-year-old girl and her brother,",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: Zelensky showed video of a Russian strike on people near a Christmas tree in Zaporizhzhia. He says a drone hit Mytsiv Square, wounding five people. Among them are a two-year-old..."
-    },
-    {
-      "path": "root.news[17]",
+      "path": "root.news[21]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 14,
@@ -100,72 +94,11 @@
       "otherCategories": [
         "Energy Shock"
       ],
-      "text": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war? | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: As F-16 downed near Hormuz, how many US aircraft impacted in Iran war? | Al Jazeera"
+      "text": "Iran war Update: US says F-16 downed near Hormuz hit by another US aircraft | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran war Update: US says F-16 downed near Hormuz hit by another US aircraft | Al Jazeera"
     },
     {
-      "path": "root.tg.urgent[12]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 13,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Natural Gas",
-        "Inflation Expectations",
-        "Energy Equities",
-        "FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike",
-        "energy"
-      ],
-      "otherCategories": [
-        "Energy Shock",
-        "Supply Chain Disruption"
-      ],
-      "text": "🇷🇺🇺🇦⚡️ — A strike on an energy facility in Pryluky, Chernihiv region, has left parts of the city without electricity. Emergency heating centres have been set up for residents. @IntelSlava",
-      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: 🇷🇺🇺🇦⚡️ — A strike on an energy facility in Pryluky, Chernihiv region, has left parts of the city without electricity. Emergency heating centres have been set up for resident..."
-    },
-    {
-      "path": "root.news[13]",
-      "sourcePriority": "Medium",
-      "category": "Energy Shock",
-      "score": 13,
-      "confidence": "Medium",
-      "channels": [
-        "Oil",
-        "Natural Gas",
-        "Inflation Expectations",
-        "Energy Equities",
-        "FX",
-        "Gold",
-        "VIX",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "oil",
-        "hormuz",
-        "iran"
-      ],
-      "otherCategories": [
-        "Geopolitical Escalation"
-      ],
-      "text": "Five oil tankers catch fire in Strait of Hormuz, Iran says | Al Jazeera",
-      "explanation": "Energy Shock match based on keywords: oil, hormuz. Signal: Five oil tankers catch fire in Strait of Hormuz, Iran says | Al Jazeera"
-    },
-    {
-      "path": "root.tg.urgent[1]",
+      "path": "root.tg.urgent[7]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -178,16 +111,16 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "military",
-        "drone"
+        "russia",
+        "ukraine"
       ],
       "otherCategories": [],
-      "text": "🇷🇺🇺🇦⚡️ — Footage shows the moment a Russian jet-powered drone struck a service center in Rivne. Several cars parked nearby caught fire following the impact. According to the regional military adm",
-      "explanation": "Geopolitical Escalation match based on keywords: military, drone. Signal: 🇷🇺🇺🇦⚡️ — Footage shows the moment a Russian jet-powered drone struck a service center in Rivne. Several cars parked nearby caught fire following the impact. According to the..."
+      "text": "Russian-occupied territory of Ukraine shrank by 88 square kilometers in November, the Finnish OSINT group Black Bird Group says. It was the fourth month of 2026 in which Russia's army recorded net ter",
+      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Russian-occupied territory of Ukraine shrank by 88 square kilometers in November, the Finnish OSINT group Black Bird Group says. It was the fourth month of 2026 in which Russia'..."
     },
     {
-      "path": "root.news[11]",
-      "sourcePriority": "Medium",
+      "path": "root.tg.urgent[9]",
+      "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 10,
       "confidence": "Medium",
@@ -200,14 +133,14 @@
       ],
       "matchedKeywords": [
         "war",
-        "iran"
+        "russia"
       ],
       "otherCategories": [],
-      "text": "Iran war Update: IRGC says five tankers on fire; Hezbollah protests in Beirut | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran war Update: IRGC says five tankers on fire; Hezbollah protests in Beirut | Al Jazeera"
+      "text": "Putin claims Russia \"not only survived\" the past 25 years but \"grew stronger\", which he links to \"thousands of sanctions\" and a war that \"the real aggressors\" wage against it \"with other people's hand",
+      "explanation": "Geopolitical Escalation match based on keywords: war, russia. Signal: Putin claims Russia \"not only survived\" the past 25 years but \"grew stronger\", which he links to \"thousands of sanctions\" and a war that \"the real aggressors\" wage against it \"w..."
     },
     {
-      "path": "root.news[24]",
+      "path": "root.news[26]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -220,15 +153,15 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "war",
-        "iran"
+        "russia",
+        "ukraine"
       ],
       "otherCategories": [],
-      "text": "Iran’s national identity in the face of the US-Israeli War | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran’s national identity in the face of the US-Israeli War | Al Jazeera"
+      "text": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia"
     },
     {
-      "path": "root.news[37]",
+      "path": "root.news[49]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -241,12 +174,12 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "war",
+        "attack",
         "iran"
       ],
       "otherCategories": [],
-      "text": "War has made Iran 'stronger', foreign minister claims in defiant speech at Doha Forum | Euronews",
-      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: War has made Iran 'stronger', foreign minister claims in defiant speech at Doha Forum | Euronews"
+      "text": "A skyscraper in Saudi Arabia&apos;s capital is hit in attack claimed by Iran-backed Houthis",
+      "explanation": "Geopolitical Escalation match based on keywords: attack, iran. Signal: A skyscraper in Saudi Arabia&apos;s capital is hit in attack claimed by Iran-backed Houthis"
     },
     {
       "path": "root.chokepoints[5]",
@@ -277,35 +210,7 @@
       "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Taiwan Strait | 88% of largest container ships"
     },
     {
-      "path": "root.tg.urgent[8]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 9,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "drone",
-        "factory"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "🇷🇺🇺🇦⚡️ — On the evening of December 5, a Geran-5 jet-powered drone struck the British American Tobacco cigarette factory in Pryluky, Chernihiv Oblast, sparking a large fire at the site. This mark",
-      "explanation": "Geopolitical Escalation match based on keywords: drone. Signal: 🇷🇺🇺🇦⚡️ — On the evening of December 5, a Geran-5 jet-powered drone struck the British American Tobacco cigarette factory in Pryluky, Chernihiv Oblast, sparking a large fire ..."
-    },
-    {
-      "path": "root.news[39]",
+      "path": "root.news[18]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 9,
@@ -322,14 +227,14 @@
         "FX"
       ],
       "matchedKeywords": [
-        "iran",
+        "military",
         "hormuz"
       ],
       "otherCategories": [
         "Energy Shock"
       ],
-      "text": "U.S. F-16 fighter jet goes down over the Strait of Hormuz, Iran says | Africa News",
-      "explanation": "Geopolitical Escalation match based on keywords: iran. Signal: U.S. F-16 fighter jet goes down over the Strait of Hormuz, Iran says | Africa News"
+      "text": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "explanation": "Geopolitical Escalation match based on keywords: military. Signal: Fighter jet downed near Hormuz was 'friendly fire' incident, US military says"
     },
     {
       "path": "root.chokepoints[0]",
@@ -353,7 +258,7 @@
       "explanation": "Energy Shock match based on keywords: oil, hormuz. Signal: Strait of Hormuz | 20% of world oil"
     },
     {
-      "path": "root.tg.urgent[2]",
+      "path": "root.tg.urgent[0]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 5,
@@ -369,11 +274,11 @@
         "russia"
       ],
       "otherCategories": [],
-      "text": "Bloomberg reports that Russia suffered record losses in November. According to a Western government's estimate, almost 70,000 occupiers were killed or seriously wounded, the most since the start of th",
-      "explanation": "Geopolitical Escalation match based on keywords: russia. Signal: Bloomberg reports that Russia suffered record losses in November. According to a Western government's estimate, almost 70,000 occupiers were killed or seriously wounded, the mos..."
+      "text": "Zelensky says Russia dropped seven glide bombs on residential buildings in Zaporizhzhia over the past day, and drones hit a children's library, a railway and the Dnipro hydropower plant. So far 29 pe",
+      "explanation": "Geopolitical Escalation match based on keywords: russia. Signal: Zelensky says Russia dropped seven glide bombs on residential buildings in Zaporizhzhia over the past day, and drones hit a children's library, a railway and the Dnipro hydropow..."
     },
     {
-      "path": "root.tg.urgent[10]",
+      "path": "root.tg.urgent[2]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 5,
@@ -389,8 +294,68 @@
         "ukraine"
       ],
       "otherCategories": [],
-      "text": "NATO Secretary General Rutte admitted that allies have no consensus on Poland’s idea of shooting down Russian missiles over Ukraine. Asked whether Poland could act alone, he did not answer. Article 5",
-      "explanation": "Geopolitical Escalation match based on keywords: ukraine. Signal: NATO Secretary General Rutte admitted that allies have no consensus on Poland’s idea of shooting down Russian missiles over Ukraine. Asked whether Poland could act alone, he did..."
+      "text": "🇪🇺🇺🇦🇷🇺⚡️ — The European Union is working on a mechanism for lifting the anti-Russian sanctions as part of the Ukraine crisis settlement talks but so far EU countries have not enrolled the United",
+      "explanation": "Geopolitical Escalation match based on keywords: ukraine. Signal: 🇪🇺🇺🇦🇷🇺⚡️ — The European Union is working on a mechanism for lifting the anti-Russian sanctions as part of the Ukraine crisis settlement talks but so far EU countries have ..."
+    },
+    {
+      "path": "root.tg.urgent[4]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 5,
+      "confidence": "Low",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "iran"
+      ],
+      "otherCategories": [],
+      "text": "A new variant of Iran's jet-powered Shahed-238 loitering munition has been unveiled. The most noticeable difference from earlier versions is the redesigned air intake. The protruding intake has been",
+      "explanation": "Geopolitical Escalation match based on keywords: iran. Signal: A new variant of Iran's jet-powered Shahed-238 loitering munition has been unveiled. The most noticeable difference from earlier versions is the redesigned air intake. The protr..."
+    },
+    {
+      "path": "root.tg.urgent[5]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 5,
+      "confidence": "Low",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "ukraine"
+      ],
+      "otherCategories": [],
+      "text": "‼️🔥⚠️ Heavy artilery bombardment over Kharkov, Ukraine early morning 02.28.22. t.me/ukraine_frontline",
+      "explanation": "Geopolitical Escalation match based on keywords: ukraine. Signal: ‼️🔥⚠️ Heavy artilery bombardment over Kharkov, Ukraine early morning 02.28.22. t.me/ukraine_frontline"
+    },
+    {
+      "path": "root.tg.urgent[8]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 5,
+      "confidence": "Low",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "missile"
+      ],
+      "otherCategories": [],
+      "text": "A Ukrainian F-16AM shoots down a Russian cruise missile. The person filming says it is already the fifth one.",
+      "explanation": "Geopolitical Escalation match based on keywords: missile. Signal: A Ukrainian F-16AM shoots down a Russian cruise missile. The person filming says it is already the fifth one."
     }
   ]
 }
