@@ -1,6 +1,6 @@
 {
   "title": "CRUCIX Market Shock Divergence",
-  "generatedAt": "2026-12-08T08:31:08.315Z",
+  "generatedAt": "2026-12-09T07:52:55.967Z",
   "date": "2026-12-01",
   "asOfClose": "2026-12-01",
   "framing": "readings as of market close, 2026-12-01",
@@ -9,22 +9,22 @@
     "market": "dashboard/public/market-readings.json"
   },
   "marketReadings": {
-    "generatedAt": "2026-12-08T08:31:05.130Z",
-    "generatedDate": "2026-12-08",
+    "generatedAt": "2026-12-09T07:52:53.656Z",
+    "generatedDate": "2026-12-09",
     "asOfClose": "2026-12-01",
-    "calendarLagDays": 7,
+    "calendarLagDays": 8,
     "freshnessStatus": "lagging"
   },
   "marketFreshness": {
     "status": "lagging",
-    "generatedAt": "2026-12-08T08:31:05.130Z",
-    "generatedDate": "2026-12-08",
-    "runDate": "2026-12-08",
+    "generatedAt": "2026-12-09T07:52:53.656Z",
+    "generatedDate": "2026-12-09",
+    "runDate": "2026-12-09",
     "asOfClose": "2026-12-01",
-    "calendarLagDays": 7,
+    "calendarLagDays": 8,
     "currentMaxCalendarLagDays": 3,
     "staleAfterCalendarDays": 14,
-    "warning": "Market readings are lagging: generated 2026-12-08, readings as of market close, 2026-12-01 (7 calendar days old)."
+    "warning": "Market readings are lagging: generated 2026-12-09, readings as of market close, 2026-12-01 (8 calendar days old)."
   },
   "warnings": [
     {
@@ -32,9 +32,9 @@
       "severity": "warning",
       "status": "lagging",
       "asOfClose": "2026-12-01",
-      "generatedDate": "2026-12-08",
-      "calendarLagDays": 7,
-      "message": "Market readings are lagging: generated 2026-12-08, readings as of market close, 2026-12-01 (7 calendar days old)."
+      "generatedDate": "2026-12-09",
+      "calendarLagDays": 8,
+      "message": "Market readings are lagging: generated 2026-12-09, readings as of market close, 2026-12-01 (8 calendar days old)."
     }
   ],
   "thresholds": {
@@ -54,7 +54,7 @@
     "marketVolatilitySignal": "retired as a signal channel; volatility remains on the market side through VIX where applicable"
   },
   "stateCounts": {
-    "radar-miss": 2,
+    "priced": 2,
     "calm": 2,
     "radar-claim": 1
   },
@@ -63,31 +63,33 @@
       "channel": "conflict-escalation",
       "channel_label": "Conflict escalation",
       "signal_category": "Geopolitical Escalation",
-      "signal_score": 0.5,
-      "signal_score_pct": 50,
-      "signal_raw_score": 10,
+      "signal_score": 1,
+      "signal_score_pct": 100,
+      "signal_raw_score": 24,
       "signal_score_max": 20,
-      "signal_elevated": false,
-      "signal_count": 12,
-      "signal_primary_count": 12,
+      "signal_elevated": true,
+      "signal_count": 15,
+      "signal_primary_count": 15,
       "signal_secondary_count": 0,
       "top_signal": {
         "path": "root.tg.urgent[0]",
         "category": "Geopolitical Escalation",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": true,
-        "rawScore": 10,
-        "confidence": "Medium",
+        "rawScore": 24,
+        "confidence": "High",
         "sourcePriority": "High",
         "matchedKeywords": [
-          "invasion",
+          "strike",
+          "missile",
+          "russia",
           "ukraine"
         ],
-        "text": "\"Around 700,000 Russian soldiers have been killed since the start of the full-scale invasion of Ukraine.\" - NATO Secretary General Rutte. According to his estimate, the total number of killed and sev",
-        "explanation": "Geopolitical Escalation match based on keywords: invasion, ukraine. Signal: \"Around 700,000 Russian soldiers have been killed since the start of the full-scale invasion of Ukraine.\" - NATO Secretary General Rutte. According to his estimate, the total nu..."
+        "text": "Fire Point confirmed the strike on five aircraft at the \"Savasleyka\" airbase in Russia. On November 25, the Defense Forces of Ukraine attacked the airfield, from which \"Kinzhal\" missile carriers take",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, missile, russia, ukraine. Signal: Fire Point confirmed the strike on five aircraft at the \"Savasleyka\" airbase in Russia. On November 25, the Defense Forces of Ukraine attacked the airfield, from which \"Kinzhal\"..."
       },
-      "market_z": -2.327,
-      "abs_market_z": 2.327,
+      "market_z": -2.38,
+      "abs_market_z": 2.38,
       "market_moving": true,
       "driver_instrument": "VIXCLS",
       "driver_instrument_id": "vix",
@@ -95,36 +97,22 @@
       "driver_as_of": "2026-12-01",
       "market_as_of": "2026-12-01",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
-      "state": "radar-miss"
+      "market_calendar_lag_days": 8,
+      "state": "priced"
     },
     {
       "channel": "sanctions-policy",
       "channel_label": "Sanctions / policy",
       "signal_category": "Sanctions / Policy Shock",
-      "signal_score": 0.4,
-      "signal_score_pct": 40,
-      "signal_raw_score": 8,
+      "signal_score": 0,
+      "signal_score_pct": 0,
+      "signal_raw_score": 0,
       "signal_score_max": 20,
       "signal_elevated": false,
-      "signal_count": 1,
+      "signal_count": 0,
       "signal_primary_count": 0,
-      "signal_secondary_count": 1,
-      "top_signal": {
-        "path": "root.news[30]",
-        "category": "Sanctions / Policy Shock",
-        "primaryCategory": "Energy Shock",
-        "isPrimary": false,
-        "rawScore": 8,
-        "confidence": "Medium",
-        "sourcePriority": "Medium",
-        "matchedKeywords": [
-          "oil",
-          "ban"
-        ],
-        "text": "Exclusive: Russian oil reached EU after ban, earning €500mn, study says | Euronews",
-        "explanation": "Energy Shock match based on keywords: oil. Signal: Exclusive: Russian oil reached EU after ban, earning €500mn, study says | Euronews"
-      },
+      "signal_secondary_count": 0,
+      "top_signal": null,
       "market_z": 1.217,
       "abs_market_z": 1.217,
       "market_moving": false,
@@ -134,36 +122,37 @@
       "driver_as_of": "2026-12-01",
       "market_as_of": "2026-12-01",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "calm"
     },
     {
       "channel": "energy-disruption",
       "channel_label": "Energy disruption",
       "signal_category": "Energy Shock",
-      "signal_score": 0.6,
-      "signal_score_pct": 60,
-      "signal_raw_score": 12,
+      "signal_score": 1,
+      "signal_score_pct": 100,
+      "signal_raw_score": 23,
       "signal_score_max": 20,
       "signal_elevated": true,
-      "signal_count": 3,
-      "signal_primary_count": 3,
-      "signal_secondary_count": 0,
+      "signal_count": 2,
+      "signal_primary_count": 0,
+      "signal_secondary_count": 2,
       "top_signal": {
-        "path": "root.news[5]",
+        "path": "root.tg.urgent[5]",
         "category": "Energy Shock",
-        "primaryCategory": "Energy Shock",
-        "isPrimary": true,
-        "rawScore": 12,
-        "confidence": "Medium",
-        "sourcePriority": "Medium",
+        "primaryCategory": "Geopolitical Escalation",
+        "isPrimary": false,
+        "rawScore": 23,
+        "confidence": "High",
+        "sourcePriority": "High",
         "matchedKeywords": [
-          "lng",
-          "hormuz",
-          "energy"
+          "strike",
+          "russia",
+          "ukraine",
+          "fuel"
         ],
-        "text": "QatarEnergy turns to US LNG as Hormuz crisis puts pressure on global energy markets | Euronews",
-        "explanation": "Energy Shock match based on keywords: lng, hormuz, energy. Signal: QatarEnergy turns to US LNG as Hormuz crisis puts pressure on global energy markets | Euronews"
+        "text": "On December 1, the Defense Forces of Ukraine struck the Morozov Plant near St. Petersburg, which produces fuel for the \"Iskander\" missiles that Russia uses to strike Ukrainian cities. The facility als",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, russia, ukraine. Signal: On December 1, the Defense Forces of Ukraine struck the Morozov Plant near St. Petersburg, which produces fuel for the \"Iskander\" missiles that Russia uses to strike Ukrainian c..."
       },
       "market_z": 1.271,
       "abs_market_z": 1.271,
@@ -174,7 +163,7 @@
       "driver_as_of": "2026-12-01",
       "market_as_of": "2026-12-01",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "radar-claim"
     },
     {
@@ -199,35 +188,37 @@
       "driver_as_of": "2026-12-01",
       "market_as_of": "2026-12-01",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "calm"
     },
     {
       "channel": "supply-chain",
       "channel_label": "Supply chain",
       "signal_category": "Supply Chain Disruption",
-      "signal_score": 0.45,
-      "signal_score_pct": 45,
-      "signal_raw_score": 9,
+      "signal_score": 1,
+      "signal_score_pct": 100,
+      "signal_raw_score": 24,
       "signal_score_max": 20,
-      "signal_elevated": false,
-      "signal_count": 4,
+      "signal_elevated": true,
+      "signal_count": 9,
       "signal_primary_count": 0,
-      "signal_secondary_count": 4,
+      "signal_secondary_count": 9,
       "top_signal": {
-        "path": "root.chokepoints[5]",
+        "path": "root.tg.urgent[0]",
         "category": "Supply Chain Disruption",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": false,
-        "rawScore": 9,
-        "confidence": "Medium",
+        "rawScore": 24,
+        "confidence": "High",
         "sourcePriority": "High",
         "matchedKeywords": [
-          "taiwan",
-          "container"
+          "strike",
+          "missile",
+          "russia",
+          "ukraine"
         ],
-        "text": "Taiwan Strait | 88% of largest container ships",
-        "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Taiwan Strait | 88% of largest container ships"
+        "text": "Fire Point confirmed the strike on five aircraft at the \"Savasleyka\" airbase in Russia. On November 25, the Defense Forces of Ukraine attacked the airfield, from which \"Kinzhal\" missile carriers take",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, missile, russia, ukraine. Signal: Fire Point confirmed the strike on five aircraft at the \"Savasleyka\" airbase in Russia. On November 25, the Defense Forces of Ukraine attacked the airfield, from which \"Kinzhal\"..."
       },
       "market_z": 1.952,
       "abs_market_z": 1.952,
@@ -238,8 +229,8 @@
       "driver_as_of": "2026-12-01",
       "market_as_of": "2026-12-01",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
-      "state": "radar-miss"
+      "market_calendar_lag_days": 8,
+      "state": "priced"
     }
   ],
   "signalOnly": [
