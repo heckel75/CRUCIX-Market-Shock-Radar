@@ -1,0 +1,274 @@
+{
+  "title": "CRUCIX Market Shock Divergence",
+  "generatedAt": "2026-12-10T11:31:00.752Z",
+  "date": "2026-12-04",
+  "asOfClose": "2026-12-04",
+  "framing": "readings as of market close, 2026-12-04",
+  "sourceFiles": {
+    "signal": "dashboard/public/market-shock.json",
+    "market": "dashboard/public/market-readings.json"
+  },
+  "marketReadings": {
+    "generatedAt": "2026-12-10T11:30:57.967Z",
+    "generatedDate": "2026-12-10",
+    "asOfClose": "2026-12-04",
+    "calendarLagDays": 6,
+    "freshnessStatus": "lagging"
+  },
+  "marketFreshness": {
+    "status": "lagging",
+    "generatedAt": "2026-12-10T11:30:57.967Z",
+    "generatedDate": "2026-12-10",
+    "runDate": "2026-12-10",
+    "asOfClose": "2026-12-04",
+    "calendarLagDays": 6,
+    "currentMaxCalendarLagDays": 3,
+    "staleAfterCalendarDays": 14,
+    "warning": "Market readings are lagging: generated 2026-12-10, readings as of market close, 2026-12-04 (6 calendar days old)."
+  },
+  "warnings": [
+    {
+      "code": "market-readings-lagging",
+      "severity": "warning",
+      "status": "lagging",
+      "asOfClose": "2026-12-04",
+      "generatedDate": "2026-12-10",
+      "calendarLagDays": 6,
+      "message": "Market readings are lagging: generated 2026-12-10, readings as of market close, 2026-12-04 (6 calendar days old)."
+    }
+  ],
+  "thresholds": {
+    "frozenAsOf": "2026-06-11",
+    "signalScoreMax": 20,
+    "signalElevatedThreshold": 0.6,
+    "marketMovingAbsZThreshold": 1.5
+  },
+  "methodology": {
+    "signalSide": "For each divergence channel, use the highest Phase-1 signal item score mapped to that channel, including primary and secondary matched categories, then normalize by the Phase-1 item score ceiling.",
+    "marketSide": "Use the market-reading channel z-score from dashboard/public/market-readings.json: max absolute z-score among the channel instruments, with the driver instrument named.",
+    "classification": "radar-claim = elevated signal and quiet market; priced = elevated signal and moving market; radar-miss = quiet signal and moving market; calm = quiet signal and quiet market."
+  },
+  "decisions": {
+    "macroInflationShock": "signal-only for v2",
+    "weatherClimateShock": "signal-only for v2",
+    "marketVolatilitySignal": "retired as a signal channel; volatility remains on the market side through VIX where applicable"
+  },
+  "stateCounts": {
+    "radar-claim": 1,
+    "calm": 3,
+    "radar-miss": 1
+  },
+  "rows": [
+    {
+      "channel": "conflict-escalation",
+      "channel_label": "Conflict escalation",
+      "signal_category": "Geopolitical Escalation",
+      "signal_score": 0.75,
+      "signal_score_pct": 75,
+      "signal_raw_score": 15,
+      "signal_score_max": 20,
+      "signal_elevated": true,
+      "signal_count": 14,
+      "signal_primary_count": 14,
+      "signal_secondary_count": 0,
+      "top_signal": {
+        "path": "root.news[8]",
+        "category": "Geopolitical Escalation",
+        "primaryCategory": "Geopolitical Escalation",
+        "isPrimary": true,
+        "rawScore": 15,
+        "confidence": "Medium",
+        "sourcePriority": "Medium",
+        "matchedKeywords": [
+          "war",
+          "russia",
+          "ukraine"
+        ],
+        "text": "Russia's war in Ukraine may spill into Libya again, UN envoy tells Euronews | Euronews",
+        "explanation": "Geopolitical Escalation match based on keywords: war, russia, ukraine. Signal: Russia's war in Ukraine may spill into Libya again, UN envoy tells Euronews | Euronews"
+      },
+      "market_z": 1.117,
+      "abs_market_z": 1.117,
+      "market_moving": false,
+      "driver_instrument": "ITA",
+      "driver_instrument_id": "defense-equities",
+      "driver_instrument_label": "Defense equities ETF",
+      "driver_as_of": "2026-12-04",
+      "market_as_of": "2026-12-04",
+      "market_freshness_status": "lagging",
+      "market_calendar_lag_days": 6,
+      "state": "radar-claim"
+    },
+    {
+      "channel": "sanctions-policy",
+      "channel_label": "Sanctions / policy",
+      "signal_category": "Sanctions / Policy Shock",
+      "signal_score": 0,
+      "signal_score_pct": 0,
+      "signal_raw_score": 0,
+      "signal_score_max": 20,
+      "signal_elevated": false,
+      "signal_count": 0,
+      "signal_primary_count": 0,
+      "signal_secondary_count": 0,
+      "top_signal": null,
+      "market_z": 0.687,
+      "abs_market_z": 0.687,
+      "market_moving": false,
+      "driver_instrument": "DTWEXBGS",
+      "driver_instrument_id": "broad-usd",
+      "driver_instrument_label": "Broad U.S. dollar index",
+      "driver_as_of": "2026-12-04",
+      "market_as_of": "2026-12-04",
+      "market_freshness_status": "lagging",
+      "market_calendar_lag_days": 6,
+      "state": "calm"
+    },
+    {
+      "channel": "energy-disruption",
+      "channel_label": "Energy disruption",
+      "signal_category": "Energy Shock",
+      "signal_score": 0.4,
+      "signal_score_pct": 40,
+      "signal_raw_score": 8,
+      "signal_score_max": 20,
+      "signal_elevated": false,
+      "signal_count": 1,
+      "signal_primary_count": 1,
+      "signal_secondary_count": 0,
+      "top_signal": {
+        "path": "root.chokepoints[0]",
+        "category": "Energy Shock",
+        "primaryCategory": "Energy Shock",
+        "isPrimary": true,
+        "rawScore": 8,
+        "confidence": "Medium",
+        "sourcePriority": "High",
+        "matchedKeywords": [
+          "oil",
+          "hormuz"
+        ],
+        "text": "Strait of Hormuz | 20% of world oil",
+        "explanation": "Energy Shock match based on keywords: oil, hormuz. Signal: Strait of Hormuz | 20% of world oil"
+      },
+      "market_z": -0.918,
+      "abs_market_z": 0.918,
+      "market_moving": false,
+      "driver_instrument": "T10YIE",
+      "driver_instrument_id": "inflation-expectations",
+      "driver_instrument_label": "10-year breakeven inflation rate",
+      "driver_as_of": "2026-12-04",
+      "market_as_of": "2026-12-04",
+      "market_freshness_status": "lagging",
+      "market_calendar_lag_days": 6,
+      "state": "calm"
+    },
+    {
+      "channel": "credit-stress",
+      "channel_label": "Credit stress",
+      "signal_category": "Credit Stress",
+      "signal_score": 0,
+      "signal_score_pct": 0,
+      "signal_raw_score": 0,
+      "signal_score_max": 20,
+      "signal_elevated": false,
+      "signal_count": 0,
+      "signal_primary_count": 0,
+      "signal_secondary_count": 0,
+      "top_signal": null,
+      "market_z": -1.842,
+      "abs_market_z": 1.842,
+      "market_moving": true,
+      "driver_instrument": "KBE",
+      "driver_instrument_id": "banks",
+      "driver_instrument_label": "Bank equities ETF",
+      "driver_as_of": "2026-12-04",
+      "market_as_of": "2026-12-04",
+      "market_freshness_status": "lagging",
+      "market_calendar_lag_days": 6,
+      "state": "radar-miss"
+    },
+    {
+      "channel": "supply-chain",
+      "channel_label": "Supply chain",
+      "signal_category": "Supply Chain Disruption",
+      "signal_score": 0.45,
+      "signal_score_pct": 45,
+      "signal_raw_score": 9,
+      "signal_score_max": 20,
+      "signal_elevated": false,
+      "signal_count": 1,
+      "signal_primary_count": 0,
+      "signal_secondary_count": 1,
+      "top_signal": {
+        "path": "root.chokepoints[5]",
+        "category": "Supply Chain Disruption",
+        "primaryCategory": "Geopolitical Escalation",
+        "isPrimary": false,
+        "rawScore": 9,
+        "confidence": "Medium",
+        "sourcePriority": "High",
+        "matchedKeywords": [
+          "taiwan",
+          "container"
+        ],
+        "text": "Taiwan Strait | 88% of largest container ships",
+        "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Taiwan Strait | 88% of largest container ships"
+      },
+      "market_z": 1.198,
+      "abs_market_z": 1.198,
+      "market_moving": false,
+      "driver_instrument": "XLI",
+      "driver_instrument_id": "industrials",
+      "driver_instrument_label": "Industrials equities ETF",
+      "driver_as_of": "2026-12-04",
+      "market_as_of": "2026-12-04",
+      "market_freshness_status": "lagging",
+      "market_calendar_lag_days": 6,
+      "state": "calm"
+    }
+  ],
+  "signalOnly": [
+    {
+      "signal_category": "Macro / Inflation Shock",
+      "display_mode": "signal-only-v2",
+      "signal_score": 0,
+      "signal_score_pct": 0,
+      "signal_raw_score": 0,
+      "signal_score_max": 20,
+      "signal_elevated": false,
+      "signal_count": 0,
+      "signal_primary_count": 0,
+      "signal_secondary_count": 0,
+      "top_signal": null
+    },
+    {
+      "signal_category": "Weather / Climate Shock",
+      "display_mode": "signal-only-v2",
+      "signal_score": 0,
+      "signal_score_pct": 0,
+      "signal_raw_score": 0,
+      "signal_score_max": 20,
+      "signal_elevated": false,
+      "signal_count": 0,
+      "signal_primary_count": 0,
+      "signal_secondary_count": 0,
+      "top_signal": null
+    }
+  ],
+  "retiredSignals": [
+    {
+      "signal_category": "Market Volatility Signal",
+      "display_mode": "retired-signal-channel",
+      "reason": "Retired as a signal channel because VIX belongs on the market side of the board.",
+      "signal_score": 0,
+      "signal_score_pct": 0,
+      "signal_raw_score": 0,
+      "signal_score_max": 20,
+      "signal_count": 0,
+      "signal_primary_count": 0,
+      "signal_secondary_count": 0,
+      "top_signal": null
+    }
+  ]
+}

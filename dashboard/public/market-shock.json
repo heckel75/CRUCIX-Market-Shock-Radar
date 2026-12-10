@@ -1,7 +1,7 @@
 {
   "title": "CRUCIX Market Shock Radar",
   "subtitle": "World events → market transmission channels",
-  "generatedAt": "2026-12-09T07:52:53.536Z",
+  "generatedAt": "2026-12-10T11:30:57.818Z",
   "source": "http://localhost:3117/api/data",
   "disclaimer": "Experimental market-intelligence prototype. Not investment advice. No buy/sell recommendations.",
   "shockScore": {
@@ -10,82 +10,82 @@
     "regime": "Shock mode",
     "interpretation": "Multiple high-scoring signals suggest broad market-risk transmission channels. Score is moderated because many signals are concentrated in one category.",
     "concentrationPenalty": 5,
-    "categoryBreadth": 1
+    "categoryBreadth": 2
   },
   "shockCounts": {
-    "Geopolitical Escalation": 15
+    "Geopolitical Escalation": 14,
+    "Energy Shock": 1
   },
-  "candidateCount": 130,
+  "candidateCount": 137,
   "itemCount": 15,
   "items": [
+    {
+      "path": "root.news[8]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 15,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "war",
+        "russia",
+        "ukraine"
+      ],
+      "otherCategories": [],
+      "text": "Russia's war in Ukraine may spill into Libya again, UN envoy tells Euronews | Euronews",
+      "explanation": "Geopolitical Escalation match based on keywords: war, russia, ukraine. Signal: Russia's war in Ukraine may spill into Libya again, UN envoy tells Euronews | Euronews"
+    },
     {
       "path": "root.tg.urgent[0]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
-      "score": 24,
-      "confidence": "High",
+      "score": 10,
+      "confidence": "Medium",
       "channels": [
         "Gold",
         "VIX",
         "Oil",
         "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
+        "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "strike",
-        "missile",
+        "nuclear",
+        "russia"
+      ],
+      "otherCategories": [],
+      "text": "🇷🇺🇺🇸⚡️ — President Vladimir Putin: “Russia has around 650 launchers for nuclear missiles, while the U.S. has 800. That is parity.” @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sp",
+      "explanation": "Geopolitical Escalation match based on keywords: nuclear, russia. Signal: 🇷🇺🇺🇸⚡️ — President Vladimir Putin: “Russia has around 650 launchers for nuclear missiles, while the U.S. has 800. That is parity.” @IntelSlava 💧 Rainbet.com the #1 Non-KYC ..."
+    },
+    {
+      "path": "root.news[24]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
         "russia",
         "ukraine"
       ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "Fire Point confirmed the strike on five aircraft at the \"Savasleyka\" airbase in Russia. On November 25, the Defense Forces of Ukraine attacked the airfield, from which \"Kinzhal\" missile carriers take",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, missile, russia, ukraine. Signal: Fire Point confirmed the strike on five aircraft at the \"Savasleyka\" airbase in Russia. On November 25, the Defense Forces of Ukraine attacked the airfield, from which \"Kinzhal\"..."
+      "otherCategories": [],
+      "text": "Russia strikes another mall in Ukraine | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Russia strikes another mall in Ukraine | Al Jazeera"
     },
     {
-      "path": "root.tg.urgent[5]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 23,
-      "confidence": "High",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Natural Gas",
-        "Inflation Expectations",
-        "Energy Equities",
-        "FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike",
-        "russia",
-        "ukraine",
-        "fuel"
-      ],
-      "otherCategories": [
-        "Energy Shock",
-        "Supply Chain Disruption"
-      ],
-      "text": "On December 1, the Defense Forces of Ukraine struck the Morozov Plant near St. Petersburg, which produces fuel for the \"Iskander\" missiles that Russia uses to strike Ukrainian cities. The facility als",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, russia, ukraine. Signal: On December 1, the Defense Forces of Ukraine struck the Morozov Plant near St. Petersburg, which produces fuel for the \"Iskander\" missiles that Russia uses to strike Ukrainian c..."
-    },
-    {
-      "path": "root.tg.urgent[1]",
-      "sourcePriority": "High",
+      "path": "root.news[30]",
+      "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
       "confidence": "Medium",
@@ -98,35 +98,14 @@
       ],
       "matchedKeywords": [
         "war",
-        "russia"
-      ],
-      "otherCategories": [],
-      "text": "🇷🇺⚔️🇪🇪🇱🇻🇱🇹 Would Russia overrun the Baltic states in days? Two war games give opposite answers Two war games published ten months apart disagree on how long the Baltic states would survive a",
-      "explanation": "Geopolitical Escalation match based on keywords: war, russia. Signal: 🇷🇺⚔️🇪🇪🇱🇻🇱🇹 Would Russia overrun the Baltic states in days? Two war games give opposite answers Two war games published ten months apart disagree on how long the Baltic s..."
-    },
-    {
-      "path": "root.tg.urgent[10]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "drone",
         "ukraine"
       ],
       "otherCategories": [],
-      "text": "🇷🇺🇺🇦⚡️ — A Russian Geran drone struck the Security Service of Ukraine (SBU) building in Kirovohrad Oblast. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
-      "explanation": "Geopolitical Escalation match based on keywords: drone, ukraine. Signal: 🇷🇺🇺🇦⚡️ — A Russian Geran drone struck the Security Service of Ukraine (SBU) building in Kirovohrad Oblast. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbo..."
+      "text": "As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference",
+      "explanation": "Geopolitical Escalation match based on keywords: war, ukraine. Signal: As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference"
     },
     {
-      "path": "root.news[23]",
+      "path": "root.news[49]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -140,14 +119,14 @@
       ],
       "matchedKeywords": [
         "attack",
-        "ukraine"
+        "drone"
       ],
       "otherCategories": [],
-      "text": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-      "explanation": "Geopolitical Escalation match based on keywords: attack, ukraine. Signal: Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine"
+      "text": "Colombia’s President Says He Was Targeted in a Drone Attack | Colombia",
+      "explanation": "Geopolitical Escalation match based on keywords: attack, drone. Signal: Colombia’s President Says He Was Targeted in a Drone Attack | Colombia"
     },
     {
-      "path": "root.news[27]",
+      "path": "root.newsFeed[24]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -160,33 +139,12 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "war",
-        "china"
+        "nuclear",
+        "russia"
       ],
       "otherCategories": [],
-      "text": "EU set to unveil ‘kill switch’ in case of trade war with China | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war, china. Signal: EU set to unveil ‘kill switch’ in case of trade war with China | Al Jazeera"
-    },
-    {
-      "path": "root.news[36]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "missile",
-        "attack"
-      ],
-      "otherCategories": [],
-      "text": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13 | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: missile, attack. Signal: Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13 | Al Jazeera"
+      "text": "⚡️ — President Vladimir Putin: “Russia has around 650 launchers for nuclear missiles, while the U.S | INTELSLAVA",
+      "explanation": "Geopolitical Escalation match based on keywords: nuclear, russia. Signal: ⚡️ — President Vladimir Putin: “Russia has around 650 launchers for nuclear missiles, while the U.S | INTELSLAVA"
     },
     {
       "path": "root.chokepoints[5]",
@@ -217,196 +175,165 @@
       "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Taiwan Strait | 88% of largest container ships"
     },
     {
-      "path": "root.tg.urgent[4]",
+      "path": "root.chokepoints[0]",
       "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 9,
+      "category": "Energy Shock",
+      "score": 8,
       "confidence": "Medium",
       "channels": [
-        "Gold",
-        "VIX",
         "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "military",
-        "port"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "🇾🇪 🇸🇦 🇾🇪 Following Saudi strikes on key Houthi military and critical infrastructure across Houthi-controlled territory in Yemen specifically Ras Isa Port, Hodeidah, and the capital Sanaa, the Ho",
-      "explanation": "Geopolitical Escalation match based on keywords: military. Signal: 🇾🇪 🇸🇦 🇾🇪 Following Saudi strikes on key Houthi military and critical infrastructure across Houthi-controlled territory in Yemen specifically Ras Isa Port, Hodeidah, and th..."
-    },
-    {
-      "path": "root.tg.urgent[8]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 9,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "🇷🇺🇺🇦⚡️ — Russian forces used Gerbera UAVs to strike two temporary deployment sites of the Ukrainian Armed Forces’ 54th Mechanized Brigade near Cherevkivka and Bylbasivka in Donetsk Oblast. @Intel",
-      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: 🇷🇺🇺🇦⚡️ — Russian forces used Gerbera UAVs to strike two temporary deployment sites of the Ukrainian Armed Forces’ 54th Mechanized Brigade near Cherevkivka and Bylbasivka in ..."
-    },
-    {
-      "path": "root.news[12]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 9,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "Hezbollah calls for nationwide strike as Lebanon protests escalate | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: Hezbollah calls for nationwide strike as Lebanon protests escalate | Al Jazeera"
-    },
-    {
-      "path": "root.news[26]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 9,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
         "Natural Gas",
         "Inflation Expectations",
         "Energy Equities",
         "FX"
       ],
       "matchedKeywords": [
-        "iran",
-        "gas"
+        "oil",
+        "hormuz"
       ],
-      "otherCategories": [
-        "Energy Shock"
-      ],
-      "text": "Iran declares public shutdown over flu outbreak and gas shortages",
-      "explanation": "Geopolitical Escalation match based on keywords: iran. Signal: Iran declares public shutdown over flu outbreak and gas shortages"
+      "otherCategories": [],
+      "text": "Strait of Hormuz | 20% of world oil",
+      "explanation": "Energy Shock match based on keywords: oil, hormuz. Signal: Strait of Hormuz | 20% of world oil"
     },
     {
-      "path": "root.news[29]",
-      "sourcePriority": "Medium",
+      "path": "root.tg.urgent[1]",
+      "sourcePriority": "High",
       "category": "Geopolitical Escalation",
-      "score": 9,
-      "confidence": "Medium",
+      "score": 5,
+      "confidence": "Low",
       "channels": [
         "Gold",
         "VIX",
         "Oil",
         "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
+        "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "strike"
+        "nuclear"
       ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "Houthi strike on Saudi Arabia's Kingdom Tower causes damage and injures 13 | Euronews",
-      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: Houthi strike on Saudi Arabia's Kingdom Tower causes damage and injures 13 | Euronews"
+      "otherCategories": [],
+      "text": "🇷🇺🇪🇺⚡️ — President Vladimir Putin: “The Russian Federation has an arsenal of tactical nuclear weapons that is many times larger than the arsenal of all NATO countries combined.” @IntelSlava 💧",
+      "explanation": "Geopolitical Escalation match based on keywords: nuclear. Signal: 🇷🇺🇪🇺⚡️ — President Vladimir Putin: “The Russian Federation has an arsenal of tactical nuclear weapons that is many times larger than the arsenal of all NATO countries combin..."
     },
     {
-      "path": "root.news[46]",
-      "sourcePriority": "Medium",
+      "path": "root.tg.urgent[3]",
+      "sourcePriority": "High",
       "category": "Geopolitical Escalation",
-      "score": 9,
-      "confidence": "Medium",
+      "score": 5,
+      "confidence": "Low",
       "channels": [
         "Gold",
         "VIX",
         "Oil",
         "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
+        "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "china",
-        "chips"
+        "drone"
       ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-      "explanation": "Geopolitical Escalation match based on keywords: china. Signal: U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China"
+      "otherCategories": [],
+      "text": "The drone that flew into Moldovan territory today is a jet-powered \"Geran-4\". Earlier today, Moldova's Ministry of Defense reported that two drones entered Moldovan airspace, and one soon disappeared",
+      "explanation": "Geopolitical Escalation match based on keywords: drone. Signal: The drone that flew into Moldovan territory today is a jet-powered \"Geran-4\". Earlier today, Moldova's Ministry of Defense reported that two drones entered Moldovan airspace, an..."
     },
     {
-      "path": "root.news[49]",
-      "sourcePriority": "Medium",
+      "path": "root.tg.urgent[4]",
+      "sourcePriority": "High",
       "category": "Geopolitical Escalation",
-      "score": 9,
-      "confidence": "Medium",
+      "score": 5,
+      "confidence": "Low",
       "channels": [
         "Gold",
         "VIX",
         "Oil",
         "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
+        "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "china",
-        "chips"
+        "ukraine"
       ],
-      "otherCategories": [
-        "Supply Chain Disruption"
+      "otherCategories": [],
+      "text": "Zelenskyy announced that Ukraine has reached an agreement with its partners on additional missiles to respond more effectively to Russian strikes. He also added that a decision to further strengthen a",
+      "explanation": "Geopolitical Escalation match based on keywords: ukraine. Signal: Zelenskyy announced that Ukraine has reached an agreement with its partners on additional missiles to respond more effectively to Russian strikes. He also added that a decision ..."
+    },
+    {
+      "path": "root.tg.urgent[5]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 5,
+      "confidence": "Low",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
       ],
-      "text": "US indicts Chinese man for diverting Nvidia chips to China on behalf of Megaspeed | France 24",
-      "explanation": "Geopolitical Escalation match based on keywords: china. Signal: US indicts Chinese man for diverting Nvidia chips to China on behalf of Megaspeed | France 24"
+      "matchedKeywords": [
+        "nuclear"
+      ],
+      "otherCategories": [],
+      "text": "🇷🇺⚡️ — President Vladimir Putin: “Any nuclear weapon poses an enormous danger to humanity.” @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "explanation": "Geopolitical Escalation match based on keywords: nuclear. Signal: 🇷🇺⚡️ — President Vladimir Putin: “Any nuclear weapon poses an enormous danger to humanity.” @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom"
+    },
+    {
+      "path": "root.tg.urgent[6]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 5,
+      "confidence": "Low",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "nuclear"
+      ],
+      "otherCategories": [],
+      "text": "🇷🇺🇺🇸🇬🇧⚡️ — President Vladimir Putin: “The United States can run the British nuclear forces directly.” @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "explanation": "Geopolitical Escalation match based on keywords: nuclear. Signal: 🇷🇺🇺🇸🇬🇧⚡️ — President Vladimir Putin: “The United States can run the British nuclear forces directly.” @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook ..."
+    },
+    {
+      "path": "root.tg.urgent[7]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 5,
+      "confidence": "Low",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "nuclear"
+      ],
+      "otherCategories": [],
+      "text": "🇷🇺🇫🇷🇺🇸⚡️ — President Vladimir Putin: “Only dabblers can say that a French nuclear shield can replace the American one. They may have a shield, but it hardly has a lot of nuclear weapons behind",
+      "explanation": "Geopolitical Escalation match based on keywords: nuclear. Signal: 🇷🇺🇫🇷🇺🇸⚡️ — President Vladimir Putin: “Only dabblers can say that a French nuclear shield can replace the American one. They may have a shield, but it hardly has a lot of n..."
+    },
+    {
+      "path": "root.tg.urgent[8]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 5,
+      "confidence": "Low",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "nuclear"
+      ],
+      "otherCategories": [],
+      "text": "🇷🇺🇺🇸🇯🇵⚡️ — President Vladimir Putin: “In 1945, the Americans dropped two nuclear bombs on Hiroshima and Nagasaki. They stood at about 20 kilotons. Russian tactical nuclear weapons, if we take",
+      "explanation": "Geopolitical Escalation match based on keywords: nuclear. Signal: 🇷🇺🇺🇸🇯🇵⚡️ — President Vladimir Putin: “In 1945, the Americans dropped two nuclear bombs on Hiroshima and Nagasaki. They stood at about 20 kilotons. Russian tactical nuclear..."
     }
   ]
 }
