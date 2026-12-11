@@ -1,6 +1,6 @@
 {
   "title": "CRUCIX Market Shock Divergence",
-  "generatedAt": "2026-12-10T11:31:00.752Z",
+  "generatedAt": "2026-12-11T12:17:07.612Z",
   "date": "2026-12-04",
   "asOfClose": "2026-12-04",
   "framing": "readings as of market close, 2026-12-04",
@@ -9,22 +9,22 @@
     "market": "dashboard/public/market-readings.json"
   },
   "marketReadings": {
-    "generatedAt": "2026-12-10T11:30:57.967Z",
-    "generatedDate": "2026-12-10",
+    "generatedAt": "2026-12-11T12:17:05.413Z",
+    "generatedDate": "2026-12-11",
     "asOfClose": "2026-12-04",
-    "calendarLagDays": 6,
+    "calendarLagDays": 7,
     "freshnessStatus": "lagging"
   },
   "marketFreshness": {
     "status": "lagging",
-    "generatedAt": "2026-12-10T11:30:57.967Z",
-    "generatedDate": "2026-12-10",
-    "runDate": "2026-12-10",
+    "generatedAt": "2026-12-11T12:17:05.413Z",
+    "generatedDate": "2026-12-11",
+    "runDate": "2026-12-11",
     "asOfClose": "2026-12-04",
-    "calendarLagDays": 6,
+    "calendarLagDays": 7,
     "currentMaxCalendarLagDays": 3,
     "staleAfterCalendarDays": 14,
-    "warning": "Market readings are lagging: generated 2026-12-10, readings as of market close, 2026-12-04 (6 calendar days old)."
+    "warning": "Market readings are lagging: generated 2026-12-11, readings as of market close, 2026-12-04 (7 calendar days old)."
   },
   "warnings": [
     {
@@ -32,9 +32,9 @@
       "severity": "warning",
       "status": "lagging",
       "asOfClose": "2026-12-04",
-      "generatedDate": "2026-12-10",
-      "calendarLagDays": 6,
-      "message": "Market readings are lagging: generated 2026-12-10, readings as of market close, 2026-12-04 (6 calendar days old)."
+      "generatedDate": "2026-12-11",
+      "calendarLagDays": 7,
+      "message": "Market readings are lagging: generated 2026-12-11, readings as of market close, 2026-12-04 (7 calendar days old)."
     }
   ],
   "thresholds": {
@@ -54,8 +54,7 @@
     "marketVolatilitySignal": "retired as a signal channel; volatility remains on the market side through VIX where applicable"
   },
   "stateCounts": {
-    "radar-claim": 1,
-    "calm": 3,
+    "radar-claim": 4,
     "radar-miss": 1
   },
   "rows": [
@@ -63,29 +62,28 @@
       "channel": "conflict-escalation",
       "channel_label": "Conflict escalation",
       "signal_category": "Geopolitical Escalation",
-      "signal_score": 0.75,
-      "signal_score_pct": 75,
-      "signal_raw_score": 15,
+      "signal_score": 0.7,
+      "signal_score_pct": 70,
+      "signal_raw_score": 14,
       "signal_score_max": 20,
       "signal_elevated": true,
       "signal_count": 14,
       "signal_primary_count": 14,
       "signal_secondary_count": 0,
       "top_signal": {
-        "path": "root.news[8]",
+        "path": "root.tg.urgent[1]",
         "category": "Geopolitical Escalation",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": true,
-        "rawScore": 15,
+        "rawScore": 14,
         "confidence": "Medium",
-        "sourcePriority": "Medium",
+        "sourcePriority": "High",
         "matchedKeywords": [
-          "war",
-          "russia",
-          "ukraine"
+          "strike",
+          "drone"
         ],
-        "text": "Russia's war in Ukraine may spill into Libya again, UN envoy tells Euronews | Euronews",
-        "explanation": "Geopolitical Escalation match based on keywords: war, russia, ukraine. Signal: Russia's war in Ukraine may spill into Libya again, UN envoy tells Euronews | Euronews"
+        "text": "🇷🇺🇺🇦⚡️ — The aftermath of a drone strike in Odesa, just a few minutes ago. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: 🇷🇺🇺🇦⚡️ — The aftermath of a drone strike in Odesa, just a few minutes ago. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom"
       },
       "market_z": 1.117,
       "abs_market_z": 1.117,
@@ -96,22 +94,37 @@
       "driver_as_of": "2026-12-04",
       "market_as_of": "2026-12-04",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 6,
+      "market_calendar_lag_days": 7,
       "state": "radar-claim"
     },
     {
       "channel": "sanctions-policy",
       "channel_label": "Sanctions / policy",
       "signal_category": "Sanctions / Policy Shock",
-      "signal_score": 0,
-      "signal_score_pct": 0,
-      "signal_raw_score": 0,
+      "signal_score": 0.65,
+      "signal_score_pct": 65,
+      "signal_raw_score": 13,
       "signal_score_max": 20,
-      "signal_elevated": false,
-      "signal_count": 0,
+      "signal_elevated": true,
+      "signal_count": 2,
       "signal_primary_count": 0,
-      "signal_secondary_count": 0,
-      "top_signal": null,
+      "signal_secondary_count": 2,
+      "top_signal": {
+        "path": "root.news[20]",
+        "category": "Sanctions / Policy Shock",
+        "primaryCategory": "Geopolitical Escalation",
+        "isPrimary": false,
+        "rawScore": 13,
+        "confidence": "Medium",
+        "sourcePriority": "Medium",
+        "matchedKeywords": [
+          "iran",
+          "hormuz",
+          "ban"
+        ],
+        "text": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know | Al Jazeera",
+        "explanation": "Geopolitical Escalation match based on keywords: iran. Signal: Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know | Al Jazeera"
+      },
       "market_z": 0.687,
       "abs_market_z": 0.687,
       "market_moving": false,
@@ -121,35 +134,36 @@
       "driver_as_of": "2026-12-04",
       "market_as_of": "2026-12-04",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 6,
-      "state": "calm"
+      "market_calendar_lag_days": 7,
+      "state": "radar-claim"
     },
     {
       "channel": "energy-disruption",
       "channel_label": "Energy disruption",
       "signal_category": "Energy Shock",
-      "signal_score": 0.4,
-      "signal_score_pct": 40,
-      "signal_raw_score": 8,
+      "signal_score": 0.65,
+      "signal_score_pct": 65,
+      "signal_raw_score": 13,
       "signal_score_max": 20,
-      "signal_elevated": false,
-      "signal_count": 1,
+      "signal_elevated": true,
+      "signal_count": 2,
       "signal_primary_count": 1,
-      "signal_secondary_count": 0,
+      "signal_secondary_count": 1,
       "top_signal": {
-        "path": "root.chokepoints[0]",
+        "path": "root.news[20]",
         "category": "Energy Shock",
-        "primaryCategory": "Energy Shock",
-        "isPrimary": true,
-        "rawScore": 8,
+        "primaryCategory": "Geopolitical Escalation",
+        "isPrimary": false,
+        "rawScore": 13,
         "confidence": "Medium",
-        "sourcePriority": "High",
+        "sourcePriority": "Medium",
         "matchedKeywords": [
-          "oil",
-          "hormuz"
+          "iran",
+          "hormuz",
+          "ban"
         ],
-        "text": "Strait of Hormuz | 20% of world oil",
-        "explanation": "Energy Shock match based on keywords: oil, hormuz. Signal: Strait of Hormuz | 20% of world oil"
+        "text": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know | Al Jazeera",
+        "explanation": "Geopolitical Escalation match based on keywords: iran. Signal: Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know | Al Jazeera"
       },
       "market_z": -0.918,
       "abs_market_z": 0.918,
@@ -160,8 +174,8 @@
       "driver_as_of": "2026-12-04",
       "market_as_of": "2026-12-04",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 6,
-      "state": "calm"
+      "market_calendar_lag_days": 7,
+      "state": "radar-claim"
     },
     {
       "channel": "credit-stress",
@@ -185,35 +199,35 @@
       "driver_as_of": "2026-12-04",
       "market_as_of": "2026-12-04",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 6,
+      "market_calendar_lag_days": 7,
       "state": "radar-miss"
     },
     {
       "channel": "supply-chain",
       "channel_label": "Supply chain",
       "signal_category": "Supply Chain Disruption",
-      "signal_score": 0.45,
-      "signal_score_pct": 45,
-      "signal_raw_score": 9,
+      "signal_score": 0.7,
+      "signal_score_pct": 70,
+      "signal_raw_score": 14,
       "signal_score_max": 20,
-      "signal_elevated": false,
-      "signal_count": 1,
+      "signal_elevated": true,
+      "signal_count": 6,
       "signal_primary_count": 0,
-      "signal_secondary_count": 1,
+      "signal_secondary_count": 6,
       "top_signal": {
-        "path": "root.chokepoints[5]",
+        "path": "root.tg.urgent[1]",
         "category": "Supply Chain Disruption",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": false,
-        "rawScore": 9,
+        "rawScore": 14,
         "confidence": "Medium",
         "sourcePriority": "High",
         "matchedKeywords": [
-          "taiwan",
-          "container"
+          "strike",
+          "drone"
         ],
-        "text": "Taiwan Strait | 88% of largest container ships",
-        "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Taiwan Strait | 88% of largest container ships"
+        "text": "🇷🇺🇺🇦⚡️ — The aftermath of a drone strike in Odesa, just a few minutes ago. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: 🇷🇺🇺🇦⚡️ — The aftermath of a drone strike in Odesa, just a few minutes ago. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom"
       },
       "market_z": 1.198,
       "abs_market_z": 1.198,
@@ -224,8 +238,8 @@
       "driver_as_of": "2026-12-04",
       "market_as_of": "2026-12-04",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 6,
-      "state": "calm"
+      "market_calendar_lag_days": 7,
+      "state": "radar-claim"
     }
   ],
   "signalOnly": [
@@ -261,14 +275,28 @@
       "signal_category": "Market Volatility Signal",
       "display_mode": "retired-signal-channel",
       "reason": "Retired as a signal channel because VIX belongs on the market side of the board.",
-      "signal_score": 0,
-      "signal_score_pct": 0,
-      "signal_raw_score": 0,
+      "signal_score": 0.4,
+      "signal_score_pct": 40,
+      "signal_raw_score": 8,
       "signal_score_max": 20,
-      "signal_count": 0,
+      "signal_count": 1,
       "signal_primary_count": 0,
-      "signal_secondary_count": 0,
-      "top_signal": null
+      "signal_secondary_count": 1,
+      "top_signal": {
+        "path": "root.news[45]",
+        "category": "Market Volatility Signal",
+        "primaryCategory": "Geopolitical Escalation",
+        "isPrimary": false,
+        "rawScore": 8,
+        "confidence": "Medium",
+        "sourcePriority": "Medium",
+        "matchedKeywords": [
+          "israel",
+          "rally"
+        ],
+        "text": "Israel: Hundreds rally against potential Eisenkot-led Israeli government | Africa News",
+        "explanation": "Geopolitical Escalation match based on keywords: israel. Signal: Israel: Hundreds rally against potential Eisenkot-led Israeli government | Africa News"
+      }
     }
   ]
 }
