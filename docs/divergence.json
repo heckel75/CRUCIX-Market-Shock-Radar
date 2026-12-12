@@ -1,6 +1,6 @@
 {
   "title": "CRUCIX Market Shock Divergence",
-  "generatedAt": "2026-12-11T12:17:07.612Z",
+  "generatedAt": "2026-12-12T12:26:42.131Z",
   "date": "2026-12-04",
   "asOfClose": "2026-12-04",
   "framing": "readings as of market close, 2026-12-04",
@@ -9,22 +9,22 @@
     "market": "dashboard/public/market-readings.json"
   },
   "marketReadings": {
-    "generatedAt": "2026-12-11T12:17:05.413Z",
-    "generatedDate": "2026-12-11",
+    "generatedAt": "2026-12-12T12:26:39.520Z",
+    "generatedDate": "2026-12-12",
     "asOfClose": "2026-12-04",
-    "calendarLagDays": 7,
+    "calendarLagDays": 8,
     "freshnessStatus": "lagging"
   },
   "marketFreshness": {
     "status": "lagging",
-    "generatedAt": "2026-12-11T12:17:05.413Z",
-    "generatedDate": "2026-12-11",
-    "runDate": "2026-12-11",
+    "generatedAt": "2026-12-12T12:26:39.520Z",
+    "generatedDate": "2026-12-12",
+    "runDate": "2026-12-12",
     "asOfClose": "2026-12-04",
-    "calendarLagDays": 7,
+    "calendarLagDays": 8,
     "currentMaxCalendarLagDays": 3,
     "staleAfterCalendarDays": 14,
-    "warning": "Market readings are lagging: generated 2026-12-11, readings as of market close, 2026-12-04 (7 calendar days old)."
+    "warning": "Market readings are lagging: generated 2026-12-12, readings as of market close, 2026-12-04 (8 calendar days old)."
   },
   "warnings": [
     {
@@ -32,9 +32,9 @@
       "severity": "warning",
       "status": "lagging",
       "asOfClose": "2026-12-04",
-      "generatedDate": "2026-12-11",
-      "calendarLagDays": 7,
-      "message": "Market readings are lagging: generated 2026-12-11, readings as of market close, 2026-12-04 (7 calendar days old)."
+      "generatedDate": "2026-12-12",
+      "calendarLagDays": 8,
+      "message": "Market readings are lagging: generated 2026-12-12, readings as of market close, 2026-12-04 (8 calendar days old)."
     }
   ],
   "thresholds": {
@@ -54,7 +54,8 @@
     "marketVolatilitySignal": "retired as a signal channel; volatility remains on the market side through VIX where applicable"
   },
   "stateCounts": {
-    "radar-claim": 4,
+    "radar-claim": 3,
+    "calm": 1,
     "radar-miss": 1
   },
   "rows": [
@@ -71,19 +72,19 @@
       "signal_primary_count": 14,
       "signal_secondary_count": 0,
       "top_signal": {
-        "path": "root.tg.urgent[1]",
+        "path": "root.news[11]",
         "category": "Geopolitical Escalation",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": true,
         "rawScore": 14,
         "confidence": "Medium",
-        "sourcePriority": "High",
+        "sourcePriority": "Medium",
         "matchedKeywords": [
           "strike",
-          "drone"
+          "gaza"
         ],
-        "text": "🇷🇺🇺🇦⚡️ — The aftermath of a drone strike in Odesa, just a few minutes ago. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
-        "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: 🇷🇺🇺🇦⚡️ — The aftermath of a drone strike in Odesa, just a few minutes ago. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom"
+        "text": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, gaza. Signal: Gaza doctors save baby delivered from mother killed in Israeli air strike"
       },
       "market_z": 1.117,
       "abs_market_z": 1.117,
@@ -94,37 +95,22 @@
       "driver_as_of": "2026-12-04",
       "market_as_of": "2026-12-04",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "radar-claim"
     },
     {
       "channel": "sanctions-policy",
       "channel_label": "Sanctions / policy",
       "signal_category": "Sanctions / Policy Shock",
-      "signal_score": 0.65,
-      "signal_score_pct": 65,
-      "signal_raw_score": 13,
+      "signal_score": 0,
+      "signal_score_pct": 0,
+      "signal_raw_score": 0,
       "signal_score_max": 20,
-      "signal_elevated": true,
-      "signal_count": 2,
+      "signal_elevated": false,
+      "signal_count": 0,
       "signal_primary_count": 0,
-      "signal_secondary_count": 2,
-      "top_signal": {
-        "path": "root.news[20]",
-        "category": "Sanctions / Policy Shock",
-        "primaryCategory": "Geopolitical Escalation",
-        "isPrimary": false,
-        "rawScore": 13,
-        "confidence": "Medium",
-        "sourcePriority": "Medium",
-        "matchedKeywords": [
-          "iran",
-          "hormuz",
-          "ban"
-        ],
-        "text": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know | Al Jazeera",
-        "explanation": "Geopolitical Escalation match based on keywords: iran. Signal: Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know | Al Jazeera"
-      },
+      "signal_secondary_count": 0,
+      "top_signal": null,
       "market_z": 0.687,
       "abs_market_z": 0.687,
       "market_moving": false,
@@ -134,16 +120,16 @@
       "driver_as_of": "2026-12-04",
       "market_as_of": "2026-12-04",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
-      "state": "radar-claim"
+      "market_calendar_lag_days": 8,
+      "state": "calm"
     },
     {
       "channel": "energy-disruption",
       "channel_label": "Energy disruption",
       "signal_category": "Energy Shock",
-      "signal_score": 0.65,
-      "signal_score_pct": 65,
-      "signal_raw_score": 13,
+      "signal_score": 0.7,
+      "signal_score_pct": 70,
+      "signal_raw_score": 14,
       "signal_score_max": 20,
       "signal_elevated": true,
       "signal_count": 2,
@@ -154,16 +140,16 @@
         "category": "Energy Shock",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": false,
-        "rawScore": 13,
+        "rawScore": 14,
         "confidence": "Medium",
         "sourcePriority": "Medium",
         "matchedKeywords": [
+          "war",
           "iran",
-          "hormuz",
-          "ban"
+          "energy"
         ],
-        "text": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know | Al Jazeera",
-        "explanation": "Geopolitical Escalation match based on keywords: iran. Signal: Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know | Al Jazeera"
+        "text": "Iran War Could Usher in a New Energy World Order | NYT Americas",
+        "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran War Could Usher in a New Energy World Order | NYT Americas"
       },
       "market_z": -0.918,
       "abs_market_z": 0.918,
@@ -174,7 +160,7 @@
       "driver_as_of": "2026-12-04",
       "market_as_of": "2026-12-04",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "radar-claim"
     },
     {
@@ -199,7 +185,7 @@
       "driver_as_of": "2026-12-04",
       "market_as_of": "2026-12-04",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "radar-miss"
     },
     {
@@ -211,23 +197,23 @@
       "signal_raw_score": 14,
       "signal_score_max": 20,
       "signal_elevated": true,
-      "signal_count": 6,
+      "signal_count": 4,
       "signal_primary_count": 0,
-      "signal_secondary_count": 6,
+      "signal_secondary_count": 4,
       "top_signal": {
-        "path": "root.tg.urgent[1]",
+        "path": "root.news[11]",
         "category": "Supply Chain Disruption",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": false,
         "rawScore": 14,
         "confidence": "Medium",
-        "sourcePriority": "High",
+        "sourcePriority": "Medium",
         "matchedKeywords": [
           "strike",
-          "drone"
+          "gaza"
         ],
-        "text": "🇷🇺🇺🇦⚡️ — The aftermath of a drone strike in Odesa, just a few minutes ago. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
-        "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: 🇷🇺🇺🇦⚡️ — The aftermath of a drone strike in Odesa, just a few minutes ago. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom"
+        "text": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, gaza. Signal: Gaza doctors save baby delivered from mother killed in Israeli air strike"
       },
       "market_z": 1.198,
       "abs_market_z": 1.198,
@@ -238,7 +224,7 @@
       "driver_as_of": "2026-12-04",
       "market_as_of": "2026-12-04",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "radar-claim"
     }
   ],
@@ -275,28 +261,14 @@
       "signal_category": "Market Volatility Signal",
       "display_mode": "retired-signal-channel",
       "reason": "Retired as a signal channel because VIX belongs on the market side of the board.",
-      "signal_score": 0.4,
-      "signal_score_pct": 40,
-      "signal_raw_score": 8,
+      "signal_score": 0,
+      "signal_score_pct": 0,
+      "signal_raw_score": 0,
       "signal_score_max": 20,
-      "signal_count": 1,
+      "signal_count": 0,
       "signal_primary_count": 0,
-      "signal_secondary_count": 1,
-      "top_signal": {
-        "path": "root.news[45]",
-        "category": "Market Volatility Signal",
-        "primaryCategory": "Geopolitical Escalation",
-        "isPrimary": false,
-        "rawScore": 8,
-        "confidence": "Medium",
-        "sourcePriority": "Medium",
-        "matchedKeywords": [
-          "israel",
-          "rally"
-        ],
-        "text": "Israel: Hundreds rally against potential Eisenkot-led Israeli government | Africa News",
-        "explanation": "Geopolitical Escalation match based on keywords: israel. Signal: Israel: Hundreds rally against potential Eisenkot-led Israeli government | Africa News"
-      }
+      "signal_secondary_count": 0,
+      "top_signal": null
     }
   ]
 }
