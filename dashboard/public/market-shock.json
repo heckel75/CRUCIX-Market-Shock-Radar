@@ -1,11 +1,11 @@
 {
   "title": "CRUCIX Market Shock Radar",
   "subtitle": "World events → market transmission channels",
-  "generatedAt": "2026-12-12T12:26:39.404Z",
+  "generatedAt": "2026-12-13T10:13:40.609Z",
   "source": "http://localhost:3117/api/data",
   "disclaimer": "Experimental market-intelligence prototype. Not investment advice. No buy/sell recommendations.",
   "shockScore": {
-    "score": 15,
+    "score": 16,
     "maxScore": 20,
     "regime": "Shock mode",
     "interpretation": "Multiple high-scoring signals suggest broad market-risk transmission channels. Score is moderated because many signals are concentrated in one category.",
@@ -16,12 +16,107 @@
     "Geopolitical Escalation": 14,
     "Energy Shock": 1
   },
-  "candidateCount": 134,
+  "candidateCount": 136,
   "itemCount": 15,
   "items": [
     {
-      "path": "root.news[11]",
+      "path": "root.tg.urgent[0]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 19,
+      "confidence": "High",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike",
+        "russia",
+        "ukraine"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "Ukrainian President Volodymyr Zelensky says that over the past week Russia launched about 1,740 strike drones, almost 1,500 aerial bombs and more than 80 missiles of various types at Ukraine. Zelensk",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, russia, ukraine. Signal: Ukrainian President Volodymyr Zelensky says that over the past week Russia launched about 1,740 strike drones, almost 1,500 aerial bombs and more than 80 missiles of various typ..."
+    },
+    {
+      "path": "root.tg.urgent[8]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 15,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "missile",
+        "border",
+        "russia"
+      ],
+      "otherCategories": [],
+      "text": "🇺🇦🇷🇺⚡️ — Missile danger in Russia's border and central regions. Reports of danger have now also come from the Moscow region. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook",
+      "explanation": "Geopolitical Escalation match based on keywords: missile, border, russia. Signal: 🇺🇦🇷🇺⚡️ — Missile danger in Russia's border and central regions. Reports of danger have now also come from the Moscow region. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto..."
+    },
+    {
+      "path": "root.tg.urgent[9]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 15,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "war",
+        "russia",
+        "ukraine"
+      ],
+      "otherCategories": [],
+      "text": "Zelensky says partners welcome Russia on the international stage while it tries to cause a blackout in Ukraine during the frosts. Zelensky says Ukraine never wanted this war and responded positively",
+      "explanation": "Geopolitical Escalation match based on keywords: war, russia, ukraine. Signal: Zelensky says partners welcome Russia on the international stage while it tries to cause a blackout in Ukraine during the frosts. Zelensky says Ukraine never wanted this war and..."
+    },
+    {
+      "path": "root.newsFeed[46]",
       "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 15,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "missile",
+        "border",
+        "russia"
+      ],
+      "otherCategories": [],
+      "text": "⚡️ — Missile danger in Russia's border and central regions. Reports of danger have now also come fro | INTELSLAVA",
+      "explanation": "Geopolitical Escalation match based on keywords: missile, border, russia. Signal: ⚡️ — Missile danger in Russia's border and central regions. Reports of danger have now also come fro | INTELSLAVA"
+    },
+    {
+      "path": "root.tg.urgent[2]",
+      "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 14,
       "confidence": "Medium",
@@ -39,44 +134,16 @@
       ],
       "matchedKeywords": [
         "strike",
-        "gaza"
+        "drone"
       ],
       "otherCategories": [
         "Supply Chain Disruption"
       ],
-      "text": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, gaza. Signal: Gaza doctors save baby delivered from mother killed in Israeli air strike"
+      "text": "🇺🇦❌🇷🇺 — Footage shows a Ukrainian drone strike targeting a truck near Mariupol, more than 100 km from the front line. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbe",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: 🇺🇦❌🇷🇺 — Footage shows a Ukrainian drone strike targeting a truck near Mariupol, more than 100 km from the front line. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino..."
     },
     {
-      "path": "root.news[20]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 14,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Natural Gas",
-        "Inflation Expectations",
-        "Energy Equities",
-        "FX"
-      ],
-      "matchedKeywords": [
-        "war",
-        "iran",
-        "energy"
-      ],
-      "otherCategories": [
-        "Energy Shock"
-      ],
-      "text": "Iran War Could Usher in a New Energy World Order | NYT Americas",
-      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran War Could Usher in a New Energy World Order | NYT Americas"
-    },
-    {
-      "path": "root.tg.urgent[2]",
+      "path": "root.tg.urgent[1]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -89,16 +156,37 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "attack",
+        "missile",
+        "ukraine"
+      ],
+      "otherCategories": [],
+      "text": "🇺🇦🇷🇺⚡️ — Footage shows a Russian Kh-101 cruise missile being intercepted by a man-portable air-defense system (MANPADS) over Ukraine's Kherson region yesterday morning. @IntelSlava 💧Rainbet.com",
+      "explanation": "Geopolitical Escalation match based on keywords: missile, ukraine. Signal: 🇺🇦🇷🇺⚡️ — Footage shows a Russian Kh-101 cruise missile being intercepted by a man-portable air-defense system (MANPADS) over Ukraine's Kherson region yesterday morning. @Int..."
+    },
+    {
+      "path": "root.tg.urgent[7]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "drone",
         "iran"
       ],
       "otherCategories": [],
-      "text": "🇮🇷🇺🇸⚡️ — The IRGC announced that its electronic warfare units brought down three U.S. Red Dragon one-way attack (OWA) drones over southern Iran. The Red Dragon, unveiled by AeroVironment in 2025,",
-      "explanation": "Geopolitical Escalation match based on keywords: attack, iran. Signal: 🇮🇷🇺🇸⚡️ — The IRGC announced that its electronic warfare units brought down three U.S. Red Dragon one-way attack (OWA) drones over southern Iran. The Red Dragon, unveiled by ..."
+      "text": "🇮🇷🇺🇸⚡️ — The Iranian Revolutionary Guard Corps (IRGC) has announced the downing of another U.S. Air Force (USAF) MQ-9A Reaper drone in Bushehr province, southwestern Iran, bringing the total to 59",
+      "explanation": "Geopolitical Escalation match based on keywords: drone, iran. Signal: 🇮🇷🇺🇸⚡️ — The Iranian Revolutionary Guard Corps (IRGC) has announced the downing of another U.S. Air Force (USAF) MQ-9A Reaper drone in Bushehr province, southwestern Iran, b..."
     },
     {
-      "path": "root.tg.urgent[6]",
-      "sourcePriority": "High",
+      "path": "root.news[12]",
+      "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
       "confidence": "Medium",
@@ -111,35 +199,14 @@
       ],
       "matchedKeywords": [
         "war",
-        "russia"
-      ],
-      "otherCategories": [],
-      "text": "🇬🇧🇷🇺⚡️ — NATO has approximately 1000 days to prepare for a potential war with Russia, according to the UK's Minister of Defence. @Intelslava",
-      "explanation": "Geopolitical Escalation match based on keywords: war, russia. Signal: 🇬🇧🇷🇺⚡️ — NATO has approximately 1000 days to prepare for a potential war with Russia, according to the UK's Minister of Defence. @Intelslava"
-    },
-    {
-      "path": "root.news[4]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "russia",
         "ukraine"
       ],
       "otherCategories": [],
-      "text": "Russia, Ukraine agree holiday ceasefire: Will it hold? | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Russia, Ukraine agree holiday ceasefire: Will it hold? | Al Jazeera"
+      "text": "Trump confident Putin will 'stop' escalating Ukraine war | Euronews",
+      "explanation": "Geopolitical Escalation match based on keywords: war, ukraine. Signal: Trump confident Putin will 'stop' escalating Ukraine war | Euronews"
     },
     {
-      "path": "root.news[35]",
+      "path": "root.news[43]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -152,33 +219,12 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "attack",
-        "gaza"
-      ],
-      "otherCategories": [],
-      "text": "Palestinian basketball player Musa killed in Israeli attack on Gaza | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: attack, gaza. Signal: Palestinian basketball player Musa killed in Israeli attack on Gaza | Al Jazeera"
-    },
-    {
-      "path": "root.news[42]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "russia",
+        "war",
         "ukraine"
       ],
       "otherCategories": [],
-      "text": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires"
+      "text": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks | France 24",
+      "explanation": "Geopolitical Escalation match based on keywords: war, ukraine. Signal: Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks | France 24"
     },
     {
       "path": "root.chokepoints[5]",
@@ -209,61 +255,6 @@
       "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Taiwan Strait | 88% of largest container ships"
     },
     {
-      "path": "root.news[10]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 9,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says",
-      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says"
-    },
-    {
-      "path": "root.news[24]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 9,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "russia",
-        "shipping"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "EU agrees 22nd sanctions package against Russia, targeting athletes and shipping | France 24",
-      "explanation": "Geopolitical Escalation match based on keywords: russia. Signal: EU agrees 22nd sanctions package against Russia, targeting athletes and shipping | France 24"
-    },
-    {
       "path": "root.chokepoints[0]",
       "sourcePriority": "High",
       "category": "Energy Shock",
@@ -285,26 +276,6 @@
       "explanation": "Energy Shock match based on keywords: oil, hormuz. Signal: Strait of Hormuz | 20% of world oil"
     },
     {
-      "path": "root.tg.urgent[1]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 5,
-      "confidence": "Low",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "airstrike"
-      ],
-      "otherCategories": [],
-      "text": "🇷🇺🇺🇦⚡️ — Objective assessment of yesterday's airstrike on the Kherson Thermal Power Plant in Kherson. @Intelslava",
-      "explanation": "Geopolitical Escalation match based on keywords: airstrike. Signal: 🇷🇺🇺🇦⚡️ — Objective assessment of yesterday's airstrike on the Kherson Thermal Power Plant in Kherson. @Intelslava"
-    },
-    {
       "path": "root.tg.urgent[4]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
@@ -318,34 +289,14 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "war"
+        "iran"
       ],
       "otherCategories": [],
-      "text": "Trump raised his voice during the call with Zelensky and again accused him of not wanting to end the war, Axios reports. A source familiar with the call described it as \"difficult\". Trump cited Elon M",
-      "explanation": "Geopolitical Escalation match based on keywords: war. Signal: Trump raised his voice during the call with Zelensky and again accused him of not wanting to end the war, Axios reports. A source familiar with the call described it as \"difficu..."
+      "text": "🇹🇷🇺🇸🇮🇷🇮🇶⚡️ — Erdoğan foiled a US-Israeli operation to overthrow the regime in Iran. An investigation published in the Financial Times reveals that Turkey thwarted an operation devised by the",
+      "explanation": "Geopolitical Escalation match based on keywords: iran. Signal: 🇹🇷🇺🇸🇮🇷🇮🇶⚡️ — Erdoğan foiled a US-Israeli operation to overthrow the regime in Iran. An investigation published in the Financial Times reveals that Turkey thwarted an ope..."
     },
     {
-      "path": "root.tg.urgent[8]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 5,
-      "confidence": "Low",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "ukraine"
-      ],
-      "otherCategories": [],
-      "text": "Brigadier General Serhii Sirchenko, Deputy Commander of the Operational Command North and former commander of the 11th Army Corps, was killed in a car explosion in Kyiv, according to RBC-Ukraine sourc",
-      "explanation": "Geopolitical Escalation match based on keywords: ukraine. Signal: Brigadier General Serhii Sirchenko, Deputy Commander of the Operational Command North and former commander of the 11th Army Corps, was killed in a car explosion in Kyiv, accordi..."
-    },
-    {
-      "path": "root.tg.urgent[12]",
+      "path": "root.tg.urgent[10]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 5,
@@ -363,6 +314,46 @@
       "otherCategories": [],
       "text": "‼️🔥⚠️ Heavy artilery bombardment over Kharkov, Ukraine early morning 02.28.22. t.me/ukraine_frontline",
       "explanation": "Geopolitical Escalation match based on keywords: ukraine. Signal: ‼️🔥⚠️ Heavy artilery bombardment over Kharkov, Ukraine early morning 02.28.22. t.me/ukraine_frontline"
+    },
+    {
+      "path": "root.tg.urgent[13]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 5,
+      "confidence": "Low",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "drone"
+      ],
+      "otherCategories": [],
+      "text": "Ukrainian drones are attacking occupied Crimea right now. Drone activity is being seen near the Crimean Bridge in particular.",
+      "explanation": "Geopolitical Escalation match based on keywords: drone. Signal: Ukrainian drones are attacking occupied Crimea right now. Drone activity is being seen near the Crimean Bridge in particular."
+    },
+    {
+      "path": "root.tg.urgent[14]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 5,
+      "confidence": "Low",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "russia"
+      ],
+      "otherCategories": [],
+      "text": "Asked whether Zelensky will join the G20 summit by Zoom, Trump replied that Zelensky is not a G20 member, while Russia is. Trump also says Putin will join the summit online via Zoom. About 15 countri",
+      "explanation": "Geopolitical Escalation match based on keywords: russia. Signal: Asked whether Zelensky will join the G20 summit by Zoom, Trump replied that Zelensky is not a G20 member, while Russia is. Trump also says Putin will join the summit online via ..."
     }
   ]
 }

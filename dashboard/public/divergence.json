@@ -1,6 +1,6 @@
 {
   "title": "CRUCIX Market Shock Divergence",
-  "generatedAt": "2026-12-12T12:26:42.131Z",
+  "generatedAt": "2026-12-13T10:13:43.034Z",
   "date": "2026-12-04",
   "asOfClose": "2026-12-04",
   "framing": "readings as of market close, 2026-12-04",
@@ -9,22 +9,22 @@
     "market": "dashboard/public/market-readings.json"
   },
   "marketReadings": {
-    "generatedAt": "2026-12-12T12:26:39.520Z",
-    "generatedDate": "2026-12-12",
+    "generatedAt": "2026-12-13T10:13:40.754Z",
+    "generatedDate": "2026-12-13",
     "asOfClose": "2026-12-04",
-    "calendarLagDays": 8,
+    "calendarLagDays": 9,
     "freshnessStatus": "lagging"
   },
   "marketFreshness": {
     "status": "lagging",
-    "generatedAt": "2026-12-12T12:26:39.520Z",
-    "generatedDate": "2026-12-12",
-    "runDate": "2026-12-12",
+    "generatedAt": "2026-12-13T10:13:40.754Z",
+    "generatedDate": "2026-12-13",
+    "runDate": "2026-12-13",
     "asOfClose": "2026-12-04",
-    "calendarLagDays": 8,
+    "calendarLagDays": 9,
     "currentMaxCalendarLagDays": 3,
     "staleAfterCalendarDays": 14,
-    "warning": "Market readings are lagging: generated 2026-12-12, readings as of market close, 2026-12-04 (8 calendar days old)."
+    "warning": "Market readings are lagging: generated 2026-12-13, readings as of market close, 2026-12-04 (9 calendar days old)."
   },
   "warnings": [
     {
@@ -32,9 +32,9 @@
       "severity": "warning",
       "status": "lagging",
       "asOfClose": "2026-12-04",
-      "generatedDate": "2026-12-12",
-      "calendarLagDays": 8,
-      "message": "Market readings are lagging: generated 2026-12-12, readings as of market close, 2026-12-04 (8 calendar days old)."
+      "generatedDate": "2026-12-13",
+      "calendarLagDays": 9,
+      "message": "Market readings are lagging: generated 2026-12-13, readings as of market close, 2026-12-04 (9 calendar days old)."
     }
   ],
   "thresholds": {
@@ -54,8 +54,8 @@
     "marketVolatilitySignal": "retired as a signal channel; volatility remains on the market side through VIX where applicable"
   },
   "stateCounts": {
-    "radar-claim": 3,
-    "calm": 1,
+    "radar-claim": 2,
+    "calm": 2,
     "radar-miss": 1
   },
   "rows": [
@@ -63,28 +63,29 @@
       "channel": "conflict-escalation",
       "channel_label": "Conflict escalation",
       "signal_category": "Geopolitical Escalation",
-      "signal_score": 0.7,
-      "signal_score_pct": 70,
-      "signal_raw_score": 14,
+      "signal_score": 0.95,
+      "signal_score_pct": 95,
+      "signal_raw_score": 19,
       "signal_score_max": 20,
       "signal_elevated": true,
       "signal_count": 14,
       "signal_primary_count": 14,
       "signal_secondary_count": 0,
       "top_signal": {
-        "path": "root.news[11]",
+        "path": "root.tg.urgent[0]",
         "category": "Geopolitical Escalation",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": true,
-        "rawScore": 14,
-        "confidence": "Medium",
-        "sourcePriority": "Medium",
+        "rawScore": 19,
+        "confidence": "High",
+        "sourcePriority": "High",
         "matchedKeywords": [
           "strike",
-          "gaza"
+          "russia",
+          "ukraine"
         ],
-        "text": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-        "explanation": "Geopolitical Escalation match based on keywords: strike, gaza. Signal: Gaza doctors save baby delivered from mother killed in Israeli air strike"
+        "text": "Ukrainian President Volodymyr Zelensky says that over the past week Russia launched about 1,740 strike drones, almost 1,500 aerial bombs and more than 80 missiles of various types at Ukraine. Zelensk",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, russia, ukraine. Signal: Ukrainian President Volodymyr Zelensky says that over the past week Russia launched about 1,740 strike drones, almost 1,500 aerial bombs and more than 80 missiles of various typ..."
       },
       "market_z": 1.117,
       "abs_market_z": 1.117,
@@ -95,7 +96,7 @@
       "driver_as_of": "2026-12-04",
       "market_as_of": "2026-12-04",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 8,
+      "market_calendar_lag_days": 9,
       "state": "radar-claim"
     },
     {
@@ -120,36 +121,35 @@
       "driver_as_of": "2026-12-04",
       "market_as_of": "2026-12-04",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 8,
+      "market_calendar_lag_days": 9,
       "state": "calm"
     },
     {
       "channel": "energy-disruption",
       "channel_label": "Energy disruption",
       "signal_category": "Energy Shock",
-      "signal_score": 0.7,
-      "signal_score_pct": 70,
-      "signal_raw_score": 14,
+      "signal_score": 0.4,
+      "signal_score_pct": 40,
+      "signal_raw_score": 8,
       "signal_score_max": 20,
-      "signal_elevated": true,
-      "signal_count": 2,
+      "signal_elevated": false,
+      "signal_count": 1,
       "signal_primary_count": 1,
-      "signal_secondary_count": 1,
+      "signal_secondary_count": 0,
       "top_signal": {
-        "path": "root.news[20]",
+        "path": "root.chokepoints[0]",
         "category": "Energy Shock",
-        "primaryCategory": "Geopolitical Escalation",
-        "isPrimary": false,
-        "rawScore": 14,
+        "primaryCategory": "Energy Shock",
+        "isPrimary": true,
+        "rawScore": 8,
         "confidence": "Medium",
-        "sourcePriority": "Medium",
+        "sourcePriority": "High",
         "matchedKeywords": [
-          "war",
-          "iran",
-          "energy"
+          "oil",
+          "hormuz"
         ],
-        "text": "Iran War Could Usher in a New Energy World Order | NYT Americas",
-        "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran War Could Usher in a New Energy World Order | NYT Americas"
+        "text": "Strait of Hormuz | 20% of world oil",
+        "explanation": "Energy Shock match based on keywords: oil, hormuz. Signal: Strait of Hormuz | 20% of world oil"
       },
       "market_z": -0.918,
       "abs_market_z": 0.918,
@@ -160,8 +160,8 @@
       "driver_as_of": "2026-12-04",
       "market_as_of": "2026-12-04",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 8,
-      "state": "radar-claim"
+      "market_calendar_lag_days": 9,
+      "state": "calm"
     },
     {
       "channel": "credit-stress",
@@ -185,35 +185,36 @@
       "driver_as_of": "2026-12-04",
       "market_as_of": "2026-12-04",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 8,
+      "market_calendar_lag_days": 9,
       "state": "radar-miss"
     },
     {
       "channel": "supply-chain",
       "channel_label": "Supply chain",
       "signal_category": "Supply Chain Disruption",
-      "signal_score": 0.7,
-      "signal_score_pct": 70,
-      "signal_raw_score": 14,
+      "signal_score": 0.95,
+      "signal_score_pct": 95,
+      "signal_raw_score": 19,
       "signal_score_max": 20,
       "signal_elevated": true,
-      "signal_count": 4,
+      "signal_count": 3,
       "signal_primary_count": 0,
-      "signal_secondary_count": 4,
+      "signal_secondary_count": 3,
       "top_signal": {
-        "path": "root.news[11]",
+        "path": "root.tg.urgent[0]",
         "category": "Supply Chain Disruption",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": false,
-        "rawScore": 14,
-        "confidence": "Medium",
-        "sourcePriority": "Medium",
+        "rawScore": 19,
+        "confidence": "High",
+        "sourcePriority": "High",
         "matchedKeywords": [
           "strike",
-          "gaza"
+          "russia",
+          "ukraine"
         ],
-        "text": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-        "explanation": "Geopolitical Escalation match based on keywords: strike, gaza. Signal: Gaza doctors save baby delivered from mother killed in Israeli air strike"
+        "text": "Ukrainian President Volodymyr Zelensky says that over the past week Russia launched about 1,740 strike drones, almost 1,500 aerial bombs and more than 80 missiles of various types at Ukraine. Zelensk",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, russia, ukraine. Signal: Ukrainian President Volodymyr Zelensky says that over the past week Russia launched about 1,740 strike drones, almost 1,500 aerial bombs and more than 80 missiles of various typ..."
       },
       "market_z": 1.198,
       "abs_market_z": 1.198,
@@ -224,7 +225,7 @@
       "driver_as_of": "2026-12-04",
       "market_as_of": "2026-12-04",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 8,
+      "market_calendar_lag_days": 9,
       "state": "radar-claim"
     }
   ],
