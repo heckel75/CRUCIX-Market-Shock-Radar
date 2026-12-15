@@ -1,8 +1,43 @@
 {
   "title": "CRUCIX Market Shock Snapshot Manifest",
-  "generatedAt": "2026-12-10T11:31:00.950Z",
-  "count": 50,
+  "generatedAt": "2026-12-15T16:59:25.695Z",
+  "count": 51,
   "snapshots": [
+    {
+      "date": "2026-12-08",
+      "file": "2026-12-08.json",
+      "path": "log/2026-12-08.json",
+      "framing": "readings as of market close, 2026-12-08",
+      "generatedAt": "2026-12-15T16:59:25.536Z",
+      "marketFreshness": {
+        "status": "lagging",
+        "generatedAt": "2026-12-15T16:59:20.834Z",
+        "generatedDate": "2026-12-15",
+        "runDate": "2026-12-15",
+        "asOfClose": "2026-12-08",
+        "calendarLagDays": 7,
+        "currentMaxCalendarLagDays": 3,
+        "staleAfterCalendarDays": 14,
+        "warning": "Market readings are lagging: generated 2026-12-15, readings as of market close, 2026-12-08 (7 calendar days old)."
+      },
+      "warnings": [
+        {
+          "code": "market-readings-lagging",
+          "severity": "warning",
+          "status": "lagging",
+          "asOfClose": "2026-12-08",
+          "generatedDate": "2026-12-15",
+          "calendarLagDays": 7,
+          "message": "Market readings are lagging: generated 2026-12-15, readings as of market close, 2026-12-08 (7 calendar days old)."
+        }
+      ],
+      "rowCount": 5,
+      "stateCounts": {
+        "radar-claim": 1,
+        "calm": 2,
+        "radar-miss": 2
+      }
+    },
     {
       "date": "2026-12-04",
       "file": "2026-12-04.json",

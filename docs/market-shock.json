@@ -1,7 +1,7 @@
 {
   "title": "CRUCIX Market Shock Radar",
   "subtitle": "World events → market transmission channels",
-  "generatedAt": "2026-12-14T10:58:12.445Z",
+  "generatedAt": "2026-12-15T16:59:20.710Z",
   "source": "http://localhost:3117/api/data",
   "disclaimer": "Experimental market-intelligence prototype. Not investment advice. No buy/sell recommendations.",
   "shockScore": {
@@ -10,90 +10,18 @@
     "regime": "Shock mode",
     "interpretation": "Multiple high-scoring signals suggest broad market-risk transmission channels. Score is moderated because many signals are concentrated in one category.",
     "concentrationPenalty": 5,
-    "categoryBreadth": 2
+    "categoryBreadth": 3
   },
   "shockCounts": {
-    "Geopolitical Escalation": 14,
-    "Weather / Climate Shock": 1
+    "Geopolitical Escalation": 13,
+    "Energy Shock": 1,
+    "Supply Chain Disruption": 1
   },
-  "candidateCount": 133,
+  "candidateCount": 135,
   "itemCount": 15,
   "items": [
     {
-      "path": "root.tg.urgent[4]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 19,
-      "confidence": "High",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Natural Gas",
-        "Inflation Expectations",
-        "Energy Equities",
-        "FX"
-      ],
-      "matchedKeywords": [
-        "military",
-        "drone",
-        "ukraine",
-        "oil"
-      ],
-      "otherCategories": [
-        "Energy Shock"
-      ],
-      "text": "Ukraine’s Defense Forces spent the week hitting Russian defense industry sites, oil refineries and other military targets, the General Staff says. Among them were drone factories, plants that make mis",
-      "explanation": "Geopolitical Escalation match based on keywords: military, drone, ukraine. Signal: Ukraine’s Defense Forces spent the week hitting Russian defense industry sites, oil refineries and other military targets, the General Staff says. Among them were drone factorie..."
-    },
-    {
-      "path": "root.tg.urgent[3]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 15,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "attack",
-        "drone",
-        "russia"
-      ],
-      "otherCategories": [],
-      "text": "Update on the drone attack on Russia. Preliminary estimates from Russian monitoring resources put it at around 500 drones, though the figure is approximate. Air raid alerts now cover a large part of",
-      "explanation": "Geopolitical Escalation match based on keywords: attack, drone, russia. Signal: Update on the drone attack on Russia. Preliminary estimates from Russian monitoring resources put it at around 500 drones, though the figure is approximate. Air raid alerts now ..."
-    },
-    {
-      "path": "root.tg.urgent[11]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 15,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "missile",
-        "drone",
-        "russia"
-      ],
-      "otherCategories": [],
-      "text": "Oko Gora summed up November using its map that tracks Ukrainian drone and missile activity across Russia and the occupied territories. Voronezh region had the most recorded targets at 8%, followed by",
-      "explanation": "Geopolitical Escalation match based on keywords: missile, drone, russia. Signal: Oko Gora summed up November using its map that tracks Ukrainian drone and missile activity across Russia and the occupied territories. Voronezh region had the most recorded targ..."
-    },
-    {
-      "path": "root.news[5]",
+      "path": "root.news[9]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 15,
@@ -107,89 +35,18 @@
       ],
       "matchedKeywords": [
         "war",
-        "israel",
-        "gaza"
-      ],
-      "otherCategories": [],
-      "text": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war, israel, gaza. Signal: Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza | Al Jazeera"
-    },
-    {
-      "path": "root.news[22]",
-      "sourcePriority": "Medium",
-      "category": "Weather / Climate Shock",
-      "score": 11,
-      "confidence": "Medium",
-      "channels": [
-        "Agriculture",
-        "Insurance",
-        "Utilities",
-        "Energy",
-        "Commodities",
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "earthquake",
-        "weather",
-        "china"
-      ],
-      "otherCategories": [
-        "Geopolitical Escalation"
-      ],
-      "text": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "explanation": "Weather / Climate Shock match based on keywords: earthquake, weather. Signal: China earthquake kills 61 as rescuers search for survivors in freezing weather"
-    },
-    {
-      "path": "root.tg.urgent[2]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "missile",
-        "iran"
-      ],
-      "otherCategories": [],
-      "text": "🇮🇷❌🇺🇸🇰🇼 — Iran's IRGC Aerospace Force announces conducting a missile and UAV towards Ali Al-Salem AB, Kuwait, claiming to destroy its radio communications center being used to control American U",
-      "explanation": "Geopolitical Escalation match based on keywords: missile, iran. Signal: 🇮🇷❌🇺🇸🇰🇼 — Iran's IRGC Aerospace Force announces conducting a missile and UAV towards Ali Al-Salem AB, Kuwait, claiming to destroy its radio communications center being use..."
-    },
-    {
-      "path": "root.tg.urgent[5]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
         "russia",
         "ukraine"
       ],
       "otherCategories": [],
-      "text": "Reuters reports Ukraine is entering winter in its strongest battlefield position in years, according to analysts and commanders. Local counteroffensives have blunted Russian gains. Russia gained a ne",
-      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Reuters reports Ukraine is entering winter in its strongest battlefield position in years, according to analysts and commanders. Local counteroffensives have blunted Russian gai..."
+      "text": "Russia and Ukraine conduct largest prisoner swap of war | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: war, russia, ukraine. Signal: Russia and Ukraine conduct largest prisoner swap of war | Al Jazeera"
     },
     {
-      "path": "root.news[6]",
+      "path": "root.news[21]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
-      "score": 10,
+      "score": 15,
       "confidence": "Medium",
       "channels": [
         "Gold",
@@ -199,37 +56,39 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "attack",
-        "israel"
-      ],
-      "otherCategories": [],
-      "text": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "explanation": "Geopolitical Escalation match based on keywords: attack, israel. Signal: Israel's new cabinet approves inquiry into 7 October 2023 attack"
-    },
-    {
-      "path": "root.news[7]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "conflict",
+        "war",
+        "russia",
         "ukraine"
       ],
       "otherCategories": [],
-      "text": "Nigeria second deadliest conflict-hit country after Ukraine in 2026, monitor says | Euronews",
-      "explanation": "Geopolitical Escalation match based on keywords: conflict, ukraine. Signal: Nigeria second deadliest conflict-hit country after Ukraine in 2026, monitor says | Euronews"
+      "text": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "explanation": "Geopolitical Escalation match based on keywords: war, russia, ukraine. Signal: Russia and Ukraine begin largest prisoner exchange of the war"
     },
     {
-      "path": "root.news[8]",
+      "path": "root.news[30]",
       "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 15,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "war",
+        "russia",
+        "ukraine"
+      ],
+      "otherCategories": [],
+      "text": "Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap | France 24",
+      "explanation": "Geopolitical Escalation match based on keywords: war, russia, ukraine. Signal: Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap | France 24"
+    },
+    {
+      "path": "root.tg.urgent[0]",
+      "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 10,
       "confidence": "Medium",
@@ -241,12 +100,12 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "iran",
-        "israel"
+        "military",
+        "troops"
       ],
       "otherCategories": [],
-      "text": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
-      "explanation": "Geopolitical Escalation match based on keywords: iran, israel. Signal: How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran"
+      "text": "🇸🇩 🇸🇩 🇹🇷 The Sudanese Armed Forces (SAF) carried out airstrikes using two laser-guided precision munitions against a gathering of troops at Moraya Jangi Camp, a military base and training facili",
+      "explanation": "Geopolitical Escalation match based on keywords: military, troops. Signal: 🇸🇩 🇸🇩 🇹🇷 The Sudanese Armed Forces (SAF) carried out airstrikes using two laser-guided precision munitions against a gathering of troops at Moraya Jangi Camp, a military b..."
     },
     {
       "path": "root.news[17]",
@@ -262,54 +121,12 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "conflict",
+        "russia",
         "ukraine"
       ],
       "otherCategories": [],
-      "text": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
-      "explanation": "Geopolitical Escalation match based on keywords: conflict, ukraine. Signal: Nigeria ranks world's second-deadliest conflict nation after Ukraine"
-    },
-    {
-      "path": "root.news[30]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "drone",
-        "israel"
-      ],
-      "otherCategories": [],
-      "text": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: drone, israel. Signal: Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel | Al Jazeera"
-    },
-    {
-      "path": "root.news[32]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "missile",
-        "drone"
-      ],
-      "otherCategories": [],
-      "text": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’ | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: missile, drone. Signal: Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’ | Al Jazeera"
+      "text": "Ukraine and Russia swap 500 POWs each in large-scale exchange, Zelenskyy says | Euronews",
+      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Ukraine and Russia swap 500 POWs each in large-scale exchange, Zelenskyy says | Euronews"
     },
     {
       "path": "root.chokepoints[5]",
@@ -340,31 +157,185 @@
       "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Taiwan Strait | 88% of largest container ships"
     },
     {
-      "path": "root.news[18]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 9,
+      "path": "root.chokepoints[0]",
+      "sourcePriority": "High",
+      "category": "Energy Shock",
+      "score": 8,
       "confidence": "Medium",
       "channels": [
-        "Gold",
-        "VIX",
         "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
         "Natural Gas",
         "Inflation Expectations",
         "Energy Equities",
         "FX"
       ],
       "matchedKeywords": [
-        "russia",
-        "energy"
+        "oil",
+        "hormuz"
       ],
-      "otherCategories": [
-        "Energy Shock"
+      "otherCategories": [],
+      "text": "Strait of Hormuz | 20% of world oil",
+      "explanation": "Energy Shock match based on keywords: oil, hormuz. Signal: Strait of Hormuz | 20% of world oil"
+    },
+    {
+      "path": "root.tg.urgent[1]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 5,
+      "confidence": "Low",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
       ],
-      "text": "UK accuses Russia of cyberattack on energy sector this summer | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: russia. Signal: UK accuses Russia of cyberattack on energy sector this summer | Al Jazeera"
+      "matchedKeywords": [
+        "border"
+      ],
+      "otherCategories": [],
+      "text": "🇷🇺🇺🇦⚡️ — The aftermath of strikes by Geran-4 and Geran-5 drones on the bridge over the Sukhyi Torets River, between the villages of Pryvillia and Maidan, west of Sloviansk, near the border between",
+      "explanation": "Geopolitical Escalation match based on keywords: border. Signal: 🇷🇺🇺🇦⚡️ — The aftermath of strikes by Geran-4 and Geran-5 drones on the bridge over the Sukhyi Torets River, between the villages of Pryvillia and Maidan, west of Sloviansk, ..."
+    },
+    {
+      "path": "root.tg.urgent[2]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 5,
+      "confidence": "Low",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "drone"
+      ],
+      "otherCategories": [],
+      "text": "In Zaporizhzhia Oblast, Russian occupiers attacked the evacuation SUV of a British volunteer marked with \"Humanitarian Aid\" and a medical cross. The volunteer managed to open fire on the drone while d",
+      "explanation": "Geopolitical Escalation match based on keywords: drone. Signal: In Zaporizhzhia Oblast, Russian occupiers attacked the evacuation SUV of a British volunteer marked with \"Humanitarian Aid\" and a medical cross. The volunteer managed to open fi..."
+    },
+    {
+      "path": "root.tg.urgent[3]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 5,
+      "confidence": "Low",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "drone"
+      ],
+      "otherCategories": [],
+      "text": "🇷🇺⚡️ — BARS-Moscow personnel with a Yolka interceptor drone launcher, a combat laser system, and a Verba man-portable air defence system (MANPADS) equipped with a thermal imaging sight. @IntelSlava",
+      "explanation": "Geopolitical Escalation match based on keywords: drone. Signal: 🇷🇺⚡️ — BARS-Moscow personnel with a Yolka interceptor drone launcher, a combat laser system, and a Verba man-portable air defence system (MANPADS) equipped with a thermal imag..."
+    },
+    {
+      "path": "root.tg.urgent[4]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 5,
+      "confidence": "Low",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "military"
+      ],
+      "otherCategories": [],
+      "text": "🇻🇪⚡️ — Venezuela's acting president, Delcy Rodríguez, has granted pardons to more than 1,000 prisoners, including military personnel involved in the failed 2017 coup attempt. @IntelSlava 💧Rainbet",
+      "explanation": "Geopolitical Escalation match based on keywords: military. Signal: 🇻🇪⚡️ — Venezuela's acting president, Delcy Rodríguez, has granted pardons to more than 1,000 prisoners, including military personnel involved in the failed 2017 coup attempt. ..."
+    },
+    {
+      "path": "root.tg.urgent[6]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 5,
+      "confidence": "Low",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "iran"
+      ],
+      "otherCategories": [],
+      "text": "🇮🇷🇳🇪🇧🇫🇲🇱⚡️ — Abbas Araghchi, Iran's Minister of Foreign Affairs, announced a new partnership with Burkina Faso, Niger, and Mali – collectively known as the Alliance of Sahel States (AES) – fol",
+      "explanation": "Geopolitical Escalation match based on keywords: iran. Signal: 🇮🇷🇳🇪🇧🇫🇲🇱⚡️ — Abbas Araghchi, Iran's Minister of Foreign Affairs, announced a new partnership with Burkina Faso, Niger, and Mali – collectively known as the Alliance of S..."
+    },
+    {
+      "path": "root.tg.urgent[8]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 5,
+      "confidence": "Low",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "ukraine"
+      ],
+      "otherCategories": [],
+      "text": "‼️🔥⚠️ Heavy artilery bombardment over Kharkov, Ukraine early morning 02.28.22. t.me/ukraine_frontline",
+      "explanation": "Geopolitical Escalation match based on keywords: ukraine. Signal: ‼️🔥⚠️ Heavy artilery bombardment over Kharkov, Ukraine early morning 02.28.22. t.me/ukraine_frontline"
+    },
+    {
+      "path": "root.tg.urgent[14]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 5,
+      "confidence": "Low",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "missile"
+      ],
+      "otherCategories": [],
+      "text": "It is reported that 16 air defense launchers - S-300 and S-400 surface-to-air missile systems - have been deployed in Moscow near the office of Putin's younger daughter, Katerina Tikhonova. A Pantsir",
+      "explanation": "Geopolitical Escalation match based on keywords: missile. Signal: It is reported that 16 air defense launchers - S-300 and S-400 surface-to-air missile systems - have been deployed in Moscow near the office of Putin's younger daughter, Katerin..."
+    },
+    {
+      "path": "root.chokepoints[1]",
+      "sourcePriority": "High",
+      "category": "Supply Chain Disruption",
+      "score": 4,
+      "confidence": "Low",
+      "channels": [
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "canal"
+      ],
+      "otherCategories": [],
+      "text": "Suez Canal | 12% of world trade",
+      "explanation": "Supply Chain Disruption match based on keywords: canal. Signal: Suez Canal | 12% of world trade"
     }
   ]
 }
