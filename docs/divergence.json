@@ -1,6 +1,6 @@
 {
   "title": "CRUCIX Market Shock Divergence",
-  "generatedAt": "2026-12-15T16:59:25.536Z",
+  "generatedAt": "2026-12-16T10:17:09.918Z",
   "date": "2026-12-08",
   "asOfClose": "2026-12-08",
   "framing": "readings as of market close, 2026-12-08",
@@ -9,22 +9,22 @@
     "market": "dashboard/public/market-readings.json"
   },
   "marketReadings": {
-    "generatedAt": "2026-12-15T16:59:20.834Z",
-    "generatedDate": "2026-12-15",
+    "generatedAt": "2026-12-16T10:17:07.636Z",
+    "generatedDate": "2026-12-16",
     "asOfClose": "2026-12-08",
-    "calendarLagDays": 7,
+    "calendarLagDays": 8,
     "freshnessStatus": "lagging"
   },
   "marketFreshness": {
     "status": "lagging",
-    "generatedAt": "2026-12-15T16:59:20.834Z",
-    "generatedDate": "2026-12-15",
-    "runDate": "2026-12-15",
+    "generatedAt": "2026-12-16T10:17:07.636Z",
+    "generatedDate": "2026-12-16",
+    "runDate": "2026-12-16",
     "asOfClose": "2026-12-08",
-    "calendarLagDays": 7,
+    "calendarLagDays": 8,
     "currentMaxCalendarLagDays": 3,
     "staleAfterCalendarDays": 14,
-    "warning": "Market readings are lagging: generated 2026-12-15, readings as of market close, 2026-12-08 (7 calendar days old)."
+    "warning": "Market readings are lagging: generated 2026-12-16, readings as of market close, 2026-12-08 (8 calendar days old)."
   },
   "warnings": [
     {
@@ -32,9 +32,9 @@
       "severity": "warning",
       "status": "lagging",
       "asOfClose": "2026-12-08",
-      "generatedDate": "2026-12-15",
-      "calendarLagDays": 7,
-      "message": "Market readings are lagging: generated 2026-12-15, readings as of market close, 2026-12-08 (7 calendar days old)."
+      "generatedDate": "2026-12-16",
+      "calendarLagDays": 8,
+      "message": "Market readings are lagging: generated 2026-12-16, readings as of market close, 2026-12-08 (8 calendar days old)."
     }
   ],
   "thresholds": {
@@ -56,36 +56,38 @@
   "stateCounts": {
     "radar-claim": 1,
     "calm": 2,
-    "radar-miss": 2
+    "radar-miss": 1,
+    "priced": 1
   },
   "rows": [
     {
       "channel": "conflict-escalation",
       "channel_label": "Conflict escalation",
       "signal_category": "Geopolitical Escalation",
-      "signal_score": 0.75,
-      "signal_score_pct": 75,
-      "signal_raw_score": 15,
+      "signal_score": 1,
+      "signal_score_pct": 100,
+      "signal_raw_score": 24,
       "signal_score_max": 20,
       "signal_elevated": true,
-      "signal_count": 13,
-      "signal_primary_count": 13,
+      "signal_count": 14,
+      "signal_primary_count": 14,
       "signal_secondary_count": 0,
       "top_signal": {
-        "path": "root.news[9]",
+        "path": "root.tg.urgent[3]",
         "category": "Geopolitical Escalation",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": true,
-        "rawScore": 15,
-        "confidence": "Medium",
-        "sourcePriority": "Medium",
+        "rawScore": 24,
+        "confidence": "High",
+        "sourcePriority": "High",
         "matchedKeywords": [
-          "war",
+          "strike",
+          "missile",
           "russia",
           "ukraine"
         ],
-        "text": "Russia and Ukraine conduct largest prisoner swap of war | Al Jazeera",
-        "explanation": "Geopolitical Escalation match based on keywords: war, russia, ukraine. Signal: Russia and Ukraine conduct largest prisoner swap of war | Al Jazeera"
+        "text": "While the US special envoy cannot confirm that Russia illegally invaded Ukraine, Russia launched a ballistic missile strike on Ukraine. In Kyiv, seven people were killed right at a public transport st",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, missile, russia, ukraine. Signal: While the US special envoy cannot confirm that Russia illegally invaded Ukraine, Russia launched a ballistic missile strike on Ukraine. In Kyiv, seven people were killed right a..."
       },
       "market_z": 1.089,
       "abs_market_z": 1.089,
@@ -96,7 +98,7 @@
       "driver_as_of": "2026-12-08",
       "market_as_of": "2026-12-08",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "radar-claim"
     },
     {
@@ -121,7 +123,7 @@
       "driver_as_of": "2026-12-08",
       "market_as_of": "2026-12-08",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "calm"
     },
     {
@@ -160,7 +162,7 @@
       "driver_as_of": "2026-12-08",
       "market_as_of": "2026-12-08",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "calm"
     },
     {
@@ -185,35 +187,37 @@
       "driver_as_of": "2026-12-08",
       "market_as_of": "2026-12-08",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "radar-miss"
     },
     {
       "channel": "supply-chain",
       "channel_label": "Supply chain",
       "signal_category": "Supply Chain Disruption",
-      "signal_score": 0.45,
-      "signal_score_pct": 45,
-      "signal_raw_score": 9,
+      "signal_score": 1,
+      "signal_score_pct": 100,
+      "signal_raw_score": 24,
       "signal_score_max": 20,
-      "signal_elevated": false,
+      "signal_elevated": true,
       "signal_count": 2,
-      "signal_primary_count": 1,
-      "signal_secondary_count": 1,
+      "signal_primary_count": 0,
+      "signal_secondary_count": 2,
       "top_signal": {
-        "path": "root.chokepoints[5]",
+        "path": "root.tg.urgent[3]",
         "category": "Supply Chain Disruption",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": false,
-        "rawScore": 9,
-        "confidence": "Medium",
+        "rawScore": 24,
+        "confidence": "High",
         "sourcePriority": "High",
         "matchedKeywords": [
-          "taiwan",
-          "container"
+          "strike",
+          "missile",
+          "russia",
+          "ukraine"
         ],
-        "text": "Taiwan Strait | 88% of largest container ships",
-        "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Taiwan Strait | 88% of largest container ships"
+        "text": "While the US special envoy cannot confirm that Russia illegally invaded Ukraine, Russia launched a ballistic missile strike on Ukraine. In Kyiv, seven people were killed right at a public transport st",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, missile, russia, ukraine. Signal: While the US special envoy cannot confirm that Russia illegally invaded Ukraine, Russia launched a ballistic missile strike on Ukraine. In Kyiv, seven people were killed right a..."
       },
       "market_z": -1.528,
       "abs_market_z": 1.528,
@@ -224,8 +228,8 @@
       "driver_as_of": "2026-12-08",
       "market_as_of": "2026-12-08",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
-      "state": "radar-miss"
+      "market_calendar_lag_days": 8,
+      "state": "priced"
     }
   ],
   "signalOnly": [

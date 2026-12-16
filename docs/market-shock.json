@@ -1,7 +1,7 @@
 {
   "title": "CRUCIX Market Shock Radar",
   "subtitle": "World events → market transmission channels",
-  "generatedAt": "2026-12-15T16:59:20.710Z",
+  "generatedAt": "2026-12-16T10:17:07.540Z",
   "source": "http://localhost:3117/api/data",
   "disclaimer": "Experimental market-intelligence prototype. Not investment advice. No buy/sell recommendations.",
   "shockScore": {
@@ -10,85 +10,114 @@
     "regime": "Shock mode",
     "interpretation": "Multiple high-scoring signals suggest broad market-risk transmission channels. Score is moderated because many signals are concentrated in one category.",
     "concentrationPenalty": 5,
-    "categoryBreadth": 3
+    "categoryBreadth": 2
   },
   "shockCounts": {
-    "Geopolitical Escalation": 13,
-    "Energy Shock": 1,
-    "Supply Chain Disruption": 1
+    "Geopolitical Escalation": 14,
+    "Energy Shock": 1
   },
-  "candidateCount": 135,
+  "candidateCount": 132,
   "itemCount": 15,
   "items": [
     {
-      "path": "root.news[9]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 15,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "war",
-        "russia",
-        "ukraine"
-      ],
-      "otherCategories": [],
-      "text": "Russia and Ukraine conduct largest prisoner swap of war | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war, russia, ukraine. Signal: Russia and Ukraine conduct largest prisoner swap of war | Al Jazeera"
-    },
-    {
-      "path": "root.news[21]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 15,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "war",
-        "russia",
-        "ukraine"
-      ],
-      "otherCategories": [],
-      "text": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "explanation": "Geopolitical Escalation match based on keywords: war, russia, ukraine. Signal: Russia and Ukraine begin largest prisoner exchange of the war"
-    },
-    {
-      "path": "root.news[30]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 15,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "war",
-        "russia",
-        "ukraine"
-      ],
-      "otherCategories": [],
-      "text": "Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap | France 24",
-      "explanation": "Geopolitical Escalation match based on keywords: war, russia, ukraine. Signal: Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap | France 24"
-    },
-    {
-      "path": "root.tg.urgent[0]",
+      "path": "root.tg.urgent[3]",
       "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 24,
+      "confidence": "High",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike",
+        "missile",
+        "russia",
+        "ukraine"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "While the US special envoy cannot confirm that Russia illegally invaded Ukraine, Russia launched a ballistic missile strike on Ukraine. In Kyiv, seven people were killed right at a public transport st",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, missile, russia, ukraine. Signal: While the US special envoy cannot confirm that Russia illegally invaded Ukraine, Russia launched a ballistic missile strike on Ukraine. In Kyiv, seven people were killed right a..."
+    },
+    {
+      "path": "root.tg.urgent[4]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 15,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "war",
+        "military",
+        "iran"
+      ],
+      "otherCategories": [],
+      "text": "🇮🇷⚔️🇺🇸 The latest tally of U.S. aircraft losses in the war with Iran lists 115 military aircraft and drones lost or damaged from Feb. 28 through Nov. 18, 2026. That includes 58 MQ-9 Reapers and 18",
+      "explanation": "Geopolitical Escalation match based on keywords: war, military, iran. Signal: 🇮🇷⚔️🇺🇸 The latest tally of U.S. aircraft losses in the war with Iran lists 115 military aircraft and drones lost or damaged from Feb. 28 through Nov. 18, 2026. That includes..."
+    },
+    {
+      "path": "root.news[34]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 15,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "attack",
+        "russia",
+        "ukraine"
+      ],
+      "otherCategories": [],
+      "text": "Ukraine: A shattered bus stop bears witness to Russia's latest attack on Kyiv | Euronews",
+      "explanation": "Geopolitical Escalation match based on keywords: attack, russia, ukraine. Signal: Ukraine: A shattered bus stop bears witness to Russia's latest attack on Kyiv | Euronews"
+    },
+    {
+      "path": "root.newsFeed[5]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 15,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "war",
+        "military",
+        "iran"
+      ],
+      "otherCategories": [],
+      "text": "⚔️ The latest tally of U.S. aircraft losses in the war with Iran lists 115 military aircraft and dro | CIG_TELEGRAM",
+      "explanation": "Geopolitical Escalation match based on keywords: war, military, iran. Signal: ⚔️ The latest tally of U.S. aircraft losses in the war with Iran lists 115 military aircraft and dro | CIG_TELEGRAM"
+    },
+    {
+      "path": "root.news[12]",
+      "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
       "confidence": "Medium",
@@ -100,12 +129,33 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "military",
-        "troops"
+        "iran",
+        "russia"
       ],
       "otherCategories": [],
-      "text": "🇸🇩 🇸🇩 🇹🇷 The Sudanese Armed Forces (SAF) carried out airstrikes using two laser-guided precision munitions against a gathering of troops at Moraya Jangi Camp, a military base and training facili",
-      "explanation": "Geopolitical Escalation match based on keywords: military, troops. Signal: 🇸🇩 🇸🇩 🇹🇷 The Sudanese Armed Forces (SAF) carried out airstrikes using two laser-guided precision munitions against a gathering of troops at Moraya Jangi Camp, a military b..."
+      "text": "Why have sanctions failed to make Iran and Russia back down? | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: iran, russia. Signal: Why have sanctions failed to make Iran and Russia back down? | Al Jazeera"
+    },
+    {
+      "path": "root.news[16]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "israel",
+        "gaza"
+      ],
+      "otherCategories": [],
+      "text": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’ | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: israel, gaza. Signal: Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’ | Al Jazeera"
     },
     {
       "path": "root.news[17]",
@@ -125,8 +175,29 @@
         "ukraine"
       ],
       "otherCategories": [],
-      "text": "Ukraine and Russia swap 500 POWs each in large-scale exchange, Zelenskyy says | Euronews",
-      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Ukraine and Russia swap 500 POWs each in large-scale exchange, Zelenskyy says | Euronews"
+      "text": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Russia hits Ukraine with deadly attacks as biggest prisoner swap under way | Al Jazeera"
+    },
+    {
+      "path": "root.news[39]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "russia",
+        "ukraine"
+      ],
+      "otherCategories": [],
+      "text": "Russia and Ukraine say they&apos;ve exchanged 500 prisoners from each side",
+      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Russia and Ukraine say they&apos;ve exchanged 500 prisoners from each side"
     },
     {
       "path": "root.chokepoints[5]",
@@ -178,7 +249,7 @@
       "explanation": "Energy Shock match based on keywords: oil, hormuz. Signal: Strait of Hormuz | 20% of world oil"
     },
     {
-      "path": "root.tg.urgent[1]",
+      "path": "root.tg.urgent[0]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 5,
@@ -191,11 +262,11 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "border"
+        "ukraine"
       ],
       "otherCategories": [],
-      "text": "🇷🇺🇺🇦⚡️ — The aftermath of strikes by Geran-4 and Geran-5 drones on the bridge over the Sukhyi Torets River, between the villages of Pryvillia and Maidan, west of Sloviansk, near the border between",
-      "explanation": "Geopolitical Escalation match based on keywords: border. Signal: 🇷🇺🇺🇦⚡️ — The aftermath of strikes by Geran-4 and Geran-5 drones on the bridge over the Sukhyi Torets River, between the villages of Pryvillia and Maidan, west of Sloviansk, ..."
+      "text": "🇷🇸🇺🇦⚡️ — Director of Serbian Defense Plant Says He Refused to Supply Explosives to Ukraine Shortly Before Explosion The head of the \"Prva Iskra\" plant, Stanoje Biočanin, stated that a foreign par",
+      "explanation": "Geopolitical Escalation match based on keywords: ukraine. Signal: 🇷🇸🇺🇦⚡️ — Director of Serbian Defense Plant Says He Refused to Supply Explosives to Ukraine Shortly Before Explosion The head of the \"Prva Iskra\" plant, Stanoje Biočanin, sta..."
     },
     {
       "path": "root.tg.urgent[2]",
@@ -218,7 +289,7 @@
       "explanation": "Geopolitical Escalation match based on keywords: drone. Signal: In Zaporizhzhia Oblast, Russian occupiers attacked the evacuation SUV of a British volunteer marked with \"Humanitarian Aid\" and a medical cross. The volunteer managed to open fi..."
     },
     {
-      "path": "root.tg.urgent[3]",
+      "path": "root.tg.urgent[5]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 5,
@@ -231,14 +302,14 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "drone"
+        "china"
       ],
       "otherCategories": [],
-      "text": "🇷🇺⚡️ — BARS-Moscow personnel with a Yolka interceptor drone launcher, a combat laser system, and a Verba man-portable air defence system (MANPADS) equipped with a thermal imaging sight. @IntelSlava",
-      "explanation": "Geopolitical Escalation match based on keywords: drone. Signal: 🇷🇺⚡️ — BARS-Moscow personnel with a Yolka interceptor drone launcher, a combat laser system, and a Verba man-portable air defence system (MANPADS) equipped with a thermal imag..."
+      "text": "🇺🇸🇨🇳⚡️ — Nvidia has suspended shipments to China of several AI accelerators that are still permitted under current U.S. export restrictions. The move affects four products, including the L20, RTX",
+      "explanation": "Geopolitical Escalation match based on keywords: china. Signal: 🇺🇸🇨🇳⚡️ — Nvidia has suspended shipments to China of several AI accelerators that are still permitted under current U.S. export restrictions. The move affects four products, ..."
     },
     {
-      "path": "root.tg.urgent[4]",
+      "path": "root.tg.urgent[9]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 5,
@@ -251,34 +322,14 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "military"
+        "russia"
       ],
       "otherCategories": [],
-      "text": "🇻🇪⚡️ — Venezuela's acting president, Delcy Rodríguez, has granted pardons to more than 1,000 prisoners, including military personnel involved in the failed 2017 coup attempt. @IntelSlava 💧Rainbet",
-      "explanation": "Geopolitical Escalation match based on keywords: military. Signal: 🇻🇪⚡️ — Venezuela's acting president, Delcy Rodríguez, has granted pardons to more than 1,000 prisoners, including military personnel involved in the failed 2017 coup attempt. ..."
+      "text": "🇷🇺🇺🇦⚡️ — Six to eight Russian-modified RM-48U ballistic missiles, launched from S-400 systems, struck Kyiv's Heating Plant No. 2. Russia still has the following missiles ready for use: • Up to 2",
+      "explanation": "Geopolitical Escalation match based on keywords: russia. Signal: 🇷🇺🇺🇦⚡️ — Six to eight Russian-modified RM-48U ballistic missiles, launched from S-400 systems, struck Kyiv's Heating Plant No. 2. Russia still has the following missiles rea..."
     },
     {
-      "path": "root.tg.urgent[6]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 5,
-      "confidence": "Low",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "iran"
-      ],
-      "otherCategories": [],
-      "text": "🇮🇷🇳🇪🇧🇫🇲🇱⚡️ — Abbas Araghchi, Iran's Minister of Foreign Affairs, announced a new partnership with Burkina Faso, Niger, and Mali – collectively known as the Alliance of Sahel States (AES) – fol",
-      "explanation": "Geopolitical Escalation match based on keywords: iran. Signal: 🇮🇷🇳🇪🇧🇫🇲🇱⚡️ — Abbas Araghchi, Iran's Minister of Foreign Affairs, announced a new partnership with Burkina Faso, Niger, and Mali – collectively known as the Alliance of S..."
-    },
-    {
-      "path": "root.tg.urgent[8]",
+      "path": "root.tg.urgent[10]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 5,
@@ -294,48 +345,8 @@
         "ukraine"
       ],
       "otherCategories": [],
-      "text": "‼️🔥⚠️ Heavy artilery bombardment over Kharkov, Ukraine early morning 02.28.22. t.me/ukraine_frontline",
-      "explanation": "Geopolitical Escalation match based on keywords: ukraine. Signal: ‼️🔥⚠️ Heavy artilery bombardment over Kharkov, Ukraine early morning 02.28.22. t.me/ukraine_frontline"
-    },
-    {
-      "path": "root.tg.urgent[14]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 5,
-      "confidence": "Low",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "missile"
-      ],
-      "otherCategories": [],
-      "text": "It is reported that 16 air defense launchers - S-300 and S-400 surface-to-air missile systems - have been deployed in Moscow near the office of Putin's younger daughter, Katerina Tikhonova. A Pantsir",
-      "explanation": "Geopolitical Escalation match based on keywords: missile. Signal: It is reported that 16 air defense launchers - S-300 and S-400 surface-to-air missile systems - have been deployed in Moscow near the office of Putin's younger daughter, Katerin..."
-    },
-    {
-      "path": "root.chokepoints[1]",
-      "sourcePriority": "High",
-      "category": "Supply Chain Disruption",
-      "score": 4,
-      "confidence": "Low",
-      "channels": [
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "canal"
-      ],
-      "otherCategories": [],
-      "text": "Suez Canal | 12% of world trade",
-      "explanation": "Supply Chain Disruption match based on keywords: canal. Signal: Suez Canal | 12% of world trade"
+      "text": "⚡🇳🇱🇪🇺🇺🇦 Special forces personnel from a number of European countries are operating on the territory of Ukraine, Dutch newspaper de Volkskrant reported based on its own investigation. The articl",
+      "explanation": "Geopolitical Escalation match based on keywords: ukraine. Signal: ⚡🇳🇱🇪🇺🇺🇦 Special forces personnel from a number of European countries are operating on the territory of Ukraine, Dutch newspaper de Volkskrant reported based on its own inv..."
     }
   ]
 }
