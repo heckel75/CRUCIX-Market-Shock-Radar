@@ -1,28 +1,180 @@
 {
   "title": "CRUCIX Market Shock Radar",
   "subtitle": "World events → market transmission channels",
-  "generatedAt": "2026-12-17T03:29:20.112Z",
+  "generatedAt": "2026-12-18T02:39:59.971Z",
   "source": "http://localhost:3117/api/data",
   "disclaimer": "Experimental market-intelligence prototype. Not investment advice. No buy/sell recommendations.",
   "shockScore": {
-    "score": 14,
+    "score": 16,
     "maxScore": 20,
-    "regime": "Risk-off building",
-    "interpretation": "Several relevant signals are present across market-sensitive categories. Score is moderated because many signals are concentrated in one category.",
+    "regime": "Shock mode",
+    "interpretation": "Multiple high-scoring signals suggest broad market-risk transmission channels. Score is moderated because many signals are concentrated in one category.",
     "concentrationPenalty": 5,
-    "categoryBreadth": 1
+    "categoryBreadth": 2
   },
   "shockCounts": {
-    "Geopolitical Escalation": 15
+    "Geopolitical Escalation": 14,
+    "Energy Shock": 1
   },
-  "candidateCount": 134,
+  "candidateCount": 135,
   "itemCount": 15,
   "items": [
     {
-      "path": "root.tg.urgent[5]",
+      "path": "root.tg.urgent[2]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 27,
+      "confidence": "High",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Natural Gas",
+        "Inflation Expectations",
+        "Energy Equities",
+        "FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike",
+        "russia",
+        "ukraine",
+        "oil",
+        "refinery"
+      ],
+      "otherCategories": [
+        "Energy Shock",
+        "Supply Chain Disruption"
+      ],
+      "text": "The General Staff of the Armed Forces of Ukraine confirmed a strike on the Ryazan oil refinery. It is one of Russia’s largest oil refineries, with a design capacity of about 17 million metric tons of",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, russia, ukraine. Signal: The General Staff of the Armed Forces of Ukraine confirmed a strike on the Ryazan oil refinery. It is one of Russia’s largest oil refineries, with a design capacity of about 17 ..."
+    },
+    {
+      "path": "root.news[15]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 18,
+      "confidence": "High",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Natural Gas",
+        "Inflation Expectations",
+        "Energy Equities",
+        "FX"
+      ],
+      "matchedKeywords": [
+        "war",
+        "iran",
+        "oil",
+        "hormuz"
+      ],
+      "otherCategories": [
+        "Energy Shock"
+      ],
+      "text": "Iran war Update: Eight oil tankers hit in Hormuz in record single-day toll | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran war Update: Eight oil tankers hit in Hormuz in record single-day toll | Al Jazeera"
+    },
+    {
+      "path": "root.tg.urgent[0]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 15,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "attack",
+        "drone",
+        "russia"
+      ],
+      "otherCategories": [],
+      "text": "🇺🇦🇷🇺⚡️ — Russia's Lipetsk Air Base reportedly came under a Ukrainian drone attack this evening. The air base hosts Su-34, Su-35S, Su-30SM, MiG-31K/I, MiG-29, Yak-130 and Su-24 aircraft. It is als",
+      "explanation": "Geopolitical Escalation match based on keywords: attack, drone, russia. Signal: 🇺🇦🇷🇺⚡️ — Russia's Lipetsk Air Base reportedly came under a Ukrainian drone attack this evening. The air base hosts Su-34, Su-35S, Su-30SM, MiG-31K/I, MiG-29, Yak-130 and Su-..."
+    },
+    {
+      "path": "root.newsFeed[21]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 15,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "attack",
+        "drone",
+        "russia"
+      ],
+      "otherCategories": [],
+      "text": "⚡️ — Russia's Lipetsk Air Base reportedly came under a Ukrainian drone attack this evening. The air | INTELSLAVA",
+      "explanation": "Geopolitical Escalation match based on keywords: attack, drone, russia. Signal: ⚡️ — Russia's Lipetsk Air Base reportedly came under a Ukrainian drone attack this evening. The air | INTELSLAVA"
+    },
+    {
+      "path": "root.tg.urgent[4]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "drone",
+        "ukraine"
+      ],
+      "otherCategories": [],
+      "text": "🇷🇺🇺🇦⚡️ — A Russian Geran-4/5 jet-powered drone struck the Merefa-Kherson railway bridge Dnipropetrovsk Oblast, Ukraine. 📍 48.465624, 35.080321 @IntelSlava",
+      "explanation": "Geopolitical Escalation match based on keywords: drone, ukraine. Signal: 🇷🇺🇺🇦⚡️ — A Russian Geran-4/5 jet-powered drone struck the Merefa-Kherson railway bridge Dnipropetrovsk Oblast, Ukraine. 📍 48.465624, 35.080321 @IntelSlava"
+    },
+    {
+      "path": "root.tg.urgent[9]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "russia",
+        "ukraine"
+      ],
+      "otherCategories": [],
+      "text": "The General Staff of Ukraine reported that a plant producing charges for \"Iskander\" missiles has completely halted operations in Russia.",
+      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: The General Staff of Ukraine reported that a plant producing charges for \"Iskander\" missiles has completely halted operations in Russia."
+    },
+    {
+      "path": "root.tg.urgent[10]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 10,
       "confidence": "Medium",
       "channels": [
         "Gold",
@@ -33,86 +185,14 @@
       ],
       "matchedKeywords": [
         "missile",
-        "drone",
-        "nuclear"
-      ],
-      "otherCategories": [],
-      "text": "Ukrainian media reported that in the Sumy region, the SBU discovered the wreckage of a Russian drone and an R-60 air-to-air missile. Shrapnel fragments from the warhead contained nuclear material, pre",
-      "explanation": "Geopolitical Escalation match based on keywords: missile, drone, nuclear. Signal: Ukrainian media reported that in the Sumy region, the SBU discovered the wreckage of a Russian drone and an R-60 air-to-air missile. Shrapnel fragments from the warhead containe..."
-    },
-    {
-      "path": "root.news[24]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 15,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "war",
-        "attack",
-        "iran"
-      ],
-      "otherCategories": [],
-      "text": "Iran war Update: Houthi attack on Saudi power plant causes limited outage | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war, attack, iran. Signal: Iran war Update: Houthi attack on Saudi power plant causes limited outage | Al Jazeera"
-    },
-    {
-      "path": "root.tg.urgent[4]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 14,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike",
-        "attack"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "An entire family was killed today in a Russian attack on Kropyvnytskyi: Yana Kaprytsia, her husband Serhii, and their 12-year-old daughter Karyna. The strike on a residential building sparked a larg",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, attack. Signal: An entire family was killed today in a Russian attack on Kropyvnytskyi: Yana Kaprytsia, her husband Serhii, and their 12-year-old daughter Karyna. The strike on a residential bu..."
-    },
-    {
-      "path": "root.tg.urgent[2]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "war",
         "russia"
       ],
       "otherCategories": [],
-      "text": "🇩🇪🇷🇺⚡️ — Russia is building up its armaments, shifting its economy onto a war footing and, in the assessment of the Bundeswehr’s Inspector General Carsten Breuer, is showing no intention of ending",
-      "explanation": "Geopolitical Escalation match based on keywords: war, russia. Signal: 🇩🇪🇷🇺⚡️ — Russia is building up its armaments, shifting its economy onto a war footing and, in the assessment of the Bundeswehr’s Inspector General Carsten Breuer, is showing..."
+      "text": "The Potato Grandpa, also known as Lukashenko, claimed that the Oreshnik missile could be used if \"aggression is committed against Belarus or Russia.\"",
+      "explanation": "Geopolitical Escalation match based on keywords: missile, russia. Signal: The Potato Grandpa, also known as Lukashenko, claimed that the Oreshnik missile could be used if \"aggression is committed against Belarus or Russia.\""
     },
     {
-      "path": "root.news[6]",
+      "path": "root.news[44]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -125,138 +205,12 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "russia",
-        "ukraine"
-      ],
-      "otherCategories": [],
-      "text": "Witnessing a Russia-Ukraine Prisoner Swap",
-      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Witnessing a Russia-Ukraine Prisoner Swap"
-    },
-    {
-      "path": "root.news[7]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "russia",
-        "ukraine"
-      ],
-      "otherCategories": [],
-      "text": "Russia and Ukraine Swap Record Number of POWs",
-      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Russia and Ukraine Swap Record Number of POWs"
-    },
-    {
-      "path": "root.news[18]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "russia",
-        "ukraine"
-      ],
-      "otherCategories": [],
-      "text": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Vulnerable girls groomed by Russia to poison soldiers in Ukraine"
-    },
-    {
-      "path": "root.news[19]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "attack",
+        "war",
         "troops"
       ],
       "otherCategories": [],
-      "text": "Israeli attack on UN troops raises questions over Syria mission | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: attack, troops. Signal: Israeli attack on UN troops raises questions over Syria mission | Al Jazeera"
-    },
-    {
-      "path": "root.news[26]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "russia",
-        "ukraine"
-      ],
-      "otherCategories": [],
-      "text": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
-      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap"
-    },
-    {
-      "path": "root.news[46]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "war",
-        "iran"
-      ],
-      "otherCategories": [],
-      "text": "Pentagon approves first conscientious objector discharge of the Iran war | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Pentagon approves first conscientious objector discharge of the Iran war | Al Jazeera"
-    },
-    {
-      "path": "root.news[49]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "war",
-        "russia"
-      ],
-      "otherCategories": [],
-      "text": "Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says | France 24",
-      "explanation": "Geopolitical Escalation match based on keywords: war, russia. Signal: Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says | France 24"
+      "text": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: war, troops. Signal: US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report | Al Jazeera"
     },
     {
       "path": "root.chokepoints[5]",
@@ -287,7 +241,7 @@
       "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Taiwan Strait | 88% of largest container ships"
     },
     {
-      "path": "root.tg.urgent[0]",
+      "path": "root.tg.urgent[11]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 9,
@@ -305,17 +259,71 @@
         "Margins"
       ],
       "matchedKeywords": [
-        "ukraine",
-        "logistics"
+        "strike"
       ],
       "otherCategories": [
         "Supply Chain Disruption"
       ],
-      "text": "📝 🇺🇦 🤖 How ground robots are transforming Ukraine's battlefield logistics Footage circulating on social media appears to show a Ukrainian soldier encountering a Protector unmanned ground vehicle",
-      "explanation": "Geopolitical Escalation match based on keywords: ukraine. Signal: 📝 🇺🇦 🤖 How ground robots are transforming Ukraine's battlefield logistics Footage circulating on social media appears to show a Ukrainian soldier encountering a Protector un..."
+      "text": "Footage shows the aftermath of the strike on the \"Planeta\" Design Bureau in Veliky Novgorod: part of the administrative building burned, and a fire gutted and partially destroyed a production building",
+      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: Footage shows the aftermath of the strike on the \"Planeta\" Design Bureau in Veliky Novgorod: part of the administrative building burned, and a fire gutted and partially destroye..."
     },
     {
-      "path": "root.news[21]",
+      "path": "root.news[18]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 9,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "china",
+        "chips"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "explanation": "Geopolitical Escalation match based on keywords: china. Signal: US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing"
+    },
+    {
+      "path": "root.news[32]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 9,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Natural Gas",
+        "Inflation Expectations",
+        "Energy Equities",
+        "FX"
+      ],
+      "matchedKeywords": [
+        "military",
+        "energy"
+      ],
+      "otherCategories": [
+        "Energy Shock"
+      ],
+      "text": "Romania uncovers alleged Russian plots targeting military and energy sites | Euronews",
+      "explanation": "Geopolitical Escalation match based on keywords: military. Signal: Romania uncovers alleged Russian plots targeting military and energy sites | Euronews"
+    },
+    {
+      "path": "root.news[43]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 9,
@@ -338,36 +346,49 @@
       "otherCategories": [
         "Supply Chain Disruption"
       ],
-      "text": "Outrage after Israeli strike on UN facility in Syria kills four | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: Outrage after Israeli strike on UN facility in Syria kills four | Al Jazeera"
+      "text": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
+      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers"
     },
     {
-      "path": "root.newsFeed[19]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 9,
+      "path": "root.chokepoints[0]",
+      "sourcePriority": "High",
+      "category": "Energy Shock",
+      "score": 8,
       "confidence": "Medium",
+      "channels": [
+        "Oil",
+        "Natural Gas",
+        "Inflation Expectations",
+        "Energy Equities",
+        "FX"
+      ],
+      "matchedKeywords": [
+        "oil",
+        "hormuz"
+      ],
+      "otherCategories": [],
+      "text": "Strait of Hormuz | 20% of world oil",
+      "explanation": "Energy Shock match based on keywords: oil, hormuz. Signal: Strait of Hormuz | 20% of world oil"
+    },
+    {
+      "path": "root.tg.urgent[6]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 5,
+      "confidence": "Low",
       "channels": [
         "Gold",
         "VIX",
         "Oil",
         "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
+        "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "ukraine",
-        "logistics"
+        "drone"
       ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "📝 🤖 How ground robots are transforming Ukraine's battlefield logistics Footage circulating on so | CIG_TELEGRAM",
-      "explanation": "Geopolitical Escalation match based on keywords: ukraine. Signal: 📝 🤖 How ground robots are transforming Ukraine's battlefield logistics Footage circulating on so | CIG_TELEGRAM"
+      "otherCategories": [],
+      "text": "🇷🇺🇺🇦⚡️ — A Russian Geran-4 Seeker drone struck a Ukrainian mobile fire group in Zaporozhye. @IntelSlava",
+      "explanation": "Geopolitical Escalation match based on keywords: drone. Signal: 🇷🇺🇺🇦⚡️ — A Russian Geran-4 Seeker drone struck a Ukrainian mobile fire group in Zaporozhye. @IntelSlava"
     }
   ]
 }

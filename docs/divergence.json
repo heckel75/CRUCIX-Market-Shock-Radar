@@ -1,6 +1,6 @@
 {
   "title": "CRUCIX Market Shock Divergence",
-  "generatedAt": "2026-12-17T03:29:23.749Z",
+  "generatedAt": "2026-12-18T02:40:03.864Z",
   "date": "2026-12-11",
   "asOfClose": "2026-12-11",
   "framing": "readings as of market close, 2026-12-11",
@@ -9,22 +9,22 @@
     "market": "dashboard/public/market-readings.json"
   },
   "marketReadings": {
-    "generatedAt": "2026-12-17T03:29:20.262Z",
-    "generatedDate": "2026-12-17",
+    "generatedAt": "2026-12-18T02:40:00.066Z",
+    "generatedDate": "2026-12-18",
     "asOfClose": "2026-12-11",
-    "calendarLagDays": 6,
+    "calendarLagDays": 7,
     "freshnessStatus": "lagging"
   },
   "marketFreshness": {
     "status": "lagging",
-    "generatedAt": "2026-12-17T03:29:20.262Z",
-    "generatedDate": "2026-12-17",
-    "runDate": "2026-12-17",
+    "generatedAt": "2026-12-18T02:40:00.066Z",
+    "generatedDate": "2026-12-18",
+    "runDate": "2026-12-18",
     "asOfClose": "2026-12-11",
-    "calendarLagDays": 6,
+    "calendarLagDays": 7,
     "currentMaxCalendarLagDays": 3,
     "staleAfterCalendarDays": 14,
-    "warning": "Market readings are lagging: generated 2026-12-17, readings as of market close, 2026-12-11 (6 calendar days old)."
+    "warning": "Market readings are lagging: generated 2026-12-18, readings as of market close, 2026-12-11 (7 calendar days old)."
   },
   "warnings": [
     {
@@ -32,9 +32,9 @@
       "severity": "warning",
       "status": "lagging",
       "asOfClose": "2026-12-11",
-      "generatedDate": "2026-12-17",
-      "calendarLagDays": 6,
-      "message": "Market readings are lagging: generated 2026-12-17, readings as of market close, 2026-12-11 (6 calendar days old)."
+      "generatedDate": "2026-12-18",
+      "calendarLagDays": 7,
+      "message": "Market readings are lagging: generated 2026-12-18, readings as of market close, 2026-12-11 (7 calendar days old)."
     }
   ],
   "thresholds": {
@@ -54,8 +54,8 @@
     "marketVolatilitySignal": "retired as a signal channel; volatility remains on the market side through VIX where applicable"
   },
   "stateCounts": {
-    "radar-claim": 1,
-    "calm": 2,
+    "radar-claim": 2,
+    "calm": 1,
     "radar-miss": 1,
     "priced": 1
   },
@@ -64,29 +64,31 @@
       "channel": "conflict-escalation",
       "channel_label": "Conflict escalation",
       "signal_category": "Geopolitical Escalation",
-      "signal_score": 0.75,
-      "signal_score_pct": 75,
-      "signal_raw_score": 15,
+      "signal_score": 1,
+      "signal_score_pct": 100,
+      "signal_raw_score": 27,
       "signal_score_max": 20,
       "signal_elevated": true,
-      "signal_count": 15,
-      "signal_primary_count": 15,
+      "signal_count": 14,
+      "signal_primary_count": 14,
       "signal_secondary_count": 0,
       "top_signal": {
-        "path": "root.tg.urgent[5]",
+        "path": "root.tg.urgent[2]",
         "category": "Geopolitical Escalation",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": true,
-        "rawScore": 15,
-        "confidence": "Medium",
+        "rawScore": 27,
+        "confidence": "High",
         "sourcePriority": "High",
         "matchedKeywords": [
-          "missile",
-          "drone",
-          "nuclear"
+          "strike",
+          "russia",
+          "ukraine",
+          "oil",
+          "refinery"
         ],
-        "text": "Ukrainian media reported that in the Sumy region, the SBU discovered the wreckage of a Russian drone and an R-60 air-to-air missile. Shrapnel fragments from the warhead contained nuclear material, pre",
-        "explanation": "Geopolitical Escalation match based on keywords: missile, drone, nuclear. Signal: Ukrainian media reported that in the Sumy region, the SBU discovered the wreckage of a Russian drone and an R-60 air-to-air missile. Shrapnel fragments from the warhead containe..."
+        "text": "The General Staff of the Armed Forces of Ukraine confirmed a strike on the Ryazan oil refinery. It is one of Russia’s largest oil refineries, with a design capacity of about 17 million metric tons of",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, russia, ukraine. Signal: The General Staff of the Armed Forces of Ukraine confirmed a strike on the Ryazan oil refinery. It is one of Russia’s largest oil refineries, with a design capacity of about 17 ..."
       },
       "market_z": -1.484,
       "abs_market_z": 1.484,
@@ -97,7 +99,7 @@
       "driver_as_of": "2026-12-11",
       "market_as_of": "2026-12-11",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 6,
+      "market_calendar_lag_days": 7,
       "state": "radar-claim"
     },
     {
@@ -122,22 +124,39 @@
       "driver_as_of": "2026-12-11",
       "market_as_of": "2026-12-11",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 6,
+      "market_calendar_lag_days": 7,
       "state": "calm"
     },
     {
       "channel": "energy-disruption",
       "channel_label": "Energy disruption",
       "signal_category": "Energy Shock",
-      "signal_score": 0,
-      "signal_score_pct": 0,
-      "signal_raw_score": 0,
+      "signal_score": 1,
+      "signal_score_pct": 100,
+      "signal_raw_score": 27,
       "signal_score_max": 20,
-      "signal_elevated": false,
-      "signal_count": 0,
-      "signal_primary_count": 0,
-      "signal_secondary_count": 0,
-      "top_signal": null,
+      "signal_elevated": true,
+      "signal_count": 4,
+      "signal_primary_count": 1,
+      "signal_secondary_count": 3,
+      "top_signal": {
+        "path": "root.tg.urgent[2]",
+        "category": "Energy Shock",
+        "primaryCategory": "Geopolitical Escalation",
+        "isPrimary": false,
+        "rawScore": 27,
+        "confidence": "High",
+        "sourcePriority": "High",
+        "matchedKeywords": [
+          "strike",
+          "russia",
+          "ukraine",
+          "oil",
+          "refinery"
+        ],
+        "text": "The General Staff of the Armed Forces of Ukraine confirmed a strike on the Ryazan oil refinery. It is one of Russia’s largest oil refineries, with a design capacity of about 17 million metric tons of",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, russia, ukraine. Signal: The General Staff of the Armed Forces of Ukraine confirmed a strike on the Ryazan oil refinery. It is one of Russia’s largest oil refineries, with a design capacity of about 17 ..."
+      },
       "market_z": -1.484,
       "abs_market_z": 1.484,
       "market_moving": false,
@@ -147,8 +166,8 @@
       "driver_as_of": "2026-12-11",
       "market_as_of": "2026-12-11",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 6,
-      "state": "calm"
+      "market_calendar_lag_days": 7,
+      "state": "radar-claim"
     },
     {
       "channel": "credit-stress",
@@ -172,35 +191,38 @@
       "driver_as_of": "2026-12-11",
       "market_as_of": "2026-12-11",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 6,
+      "market_calendar_lag_days": 7,
       "state": "radar-miss"
     },
     {
       "channel": "supply-chain",
       "channel_label": "Supply chain",
       "signal_category": "Supply Chain Disruption",
-      "signal_score": 0.7,
-      "signal_score_pct": 70,
-      "signal_raw_score": 14,
+      "signal_score": 1,
+      "signal_score_pct": 100,
+      "signal_raw_score": 27,
       "signal_score_max": 20,
       "signal_elevated": true,
       "signal_count": 5,
       "signal_primary_count": 0,
       "signal_secondary_count": 5,
       "top_signal": {
-        "path": "root.tg.urgent[4]",
+        "path": "root.tg.urgent[2]",
         "category": "Supply Chain Disruption",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": false,
-        "rawScore": 14,
-        "confidence": "Medium",
+        "rawScore": 27,
+        "confidence": "High",
         "sourcePriority": "High",
         "matchedKeywords": [
           "strike",
-          "attack"
+          "russia",
+          "ukraine",
+          "oil",
+          "refinery"
         ],
-        "text": "An entire family was killed today in a Russian attack on Kropyvnytskyi: Yana Kaprytsia, her husband Serhii, and their 12-year-old daughter Karyna. The strike on a residential building sparked a larg",
-        "explanation": "Geopolitical Escalation match based on keywords: strike, attack. Signal: An entire family was killed today in a Russian attack on Kropyvnytskyi: Yana Kaprytsia, her husband Serhii, and their 12-year-old daughter Karyna. The strike on a residential bu..."
+        "text": "The General Staff of the Armed Forces of Ukraine confirmed a strike on the Ryazan oil refinery. It is one of Russia’s largest oil refineries, with a design capacity of about 17 million metric tons of",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, russia, ukraine. Signal: The General Staff of the Armed Forces of Ukraine confirmed a strike on the Ryazan oil refinery. It is one of Russia’s largest oil refineries, with a design capacity of about 17 ..."
       },
       "market_z": -1.869,
       "abs_market_z": 1.869,
@@ -211,7 +233,7 @@
       "driver_as_of": "2026-12-11",
       "market_as_of": "2026-12-11",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 6,
+      "market_calendar_lag_days": 7,
       "state": "priced"
     }
   ],
