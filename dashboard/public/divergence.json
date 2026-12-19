@@ -1,6 +1,6 @@
 {
   "title": "CRUCIX Market Shock Divergence",
-  "generatedAt": "2026-12-18T02:40:03.864Z",
+  "generatedAt": "2026-12-19T02:33:44.669Z",
   "date": "2026-12-11",
   "asOfClose": "2026-12-11",
   "framing": "readings as of market close, 2026-12-11",
@@ -9,22 +9,22 @@
     "market": "dashboard/public/market-readings.json"
   },
   "marketReadings": {
-    "generatedAt": "2026-12-18T02:40:00.066Z",
-    "generatedDate": "2026-12-18",
+    "generatedAt": "2026-12-19T02:33:41.845Z",
+    "generatedDate": "2026-12-19",
     "asOfClose": "2026-12-11",
-    "calendarLagDays": 7,
+    "calendarLagDays": 8,
     "freshnessStatus": "lagging"
   },
   "marketFreshness": {
     "status": "lagging",
-    "generatedAt": "2026-12-18T02:40:00.066Z",
-    "generatedDate": "2026-12-18",
-    "runDate": "2026-12-18",
+    "generatedAt": "2026-12-19T02:33:41.845Z",
+    "generatedDate": "2026-12-19",
+    "runDate": "2026-12-19",
     "asOfClose": "2026-12-11",
-    "calendarLagDays": 7,
+    "calendarLagDays": 8,
     "currentMaxCalendarLagDays": 3,
     "staleAfterCalendarDays": 14,
-    "warning": "Market readings are lagging: generated 2026-12-18, readings as of market close, 2026-12-11 (7 calendar days old)."
+    "warning": "Market readings are lagging: generated 2026-12-19, readings as of market close, 2026-12-11 (8 calendar days old)."
   },
   "warnings": [
     {
@@ -32,9 +32,9 @@
       "severity": "warning",
       "status": "lagging",
       "asOfClose": "2026-12-11",
-      "generatedDate": "2026-12-18",
-      "calendarLagDays": 7,
-      "message": "Market readings are lagging: generated 2026-12-18, readings as of market close, 2026-12-11 (7 calendar days old)."
+      "generatedDate": "2026-12-19",
+      "calendarLagDays": 8,
+      "message": "Market readings are lagging: generated 2026-12-19, readings as of market close, 2026-12-11 (8 calendar days old)."
     }
   ],
   "thresholds": {
@@ -66,29 +66,28 @@
       "signal_category": "Geopolitical Escalation",
       "signal_score": 1,
       "signal_score_pct": 100,
-      "signal_raw_score": 27,
+      "signal_raw_score": 20,
       "signal_score_max": 20,
       "signal_elevated": true,
-      "signal_count": 14,
+      "signal_count": 15,
       "signal_primary_count": 14,
-      "signal_secondary_count": 0,
+      "signal_secondary_count": 1,
       "top_signal": {
-        "path": "root.tg.urgent[2]",
+        "path": "root.tg.urgent[5]",
         "category": "Geopolitical Escalation",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": true,
-        "rawScore": 27,
+        "rawScore": 20,
         "confidence": "High",
         "sourcePriority": "High",
         "matchedKeywords": [
-          "strike",
-          "russia",
-          "ukraine",
-          "oil",
-          "refinery"
+          "missile",
+          "attack",
+          "drone",
+          "russia"
         ],
-        "text": "The General Staff of the Armed Forces of Ukraine confirmed a strike on the Ryazan oil refinery. It is one of Russia’s largest oil refineries, with a design capacity of about 17 million metric tons of",
-        "explanation": "Geopolitical Escalation match based on keywords: strike, russia, ukraine. Signal: The General Staff of the Armed Forces of Ukraine confirmed a strike on the Ryazan oil refinery. It is one of Russia’s largest oil refineries, with a design capacity of about 17 ..."
+        "text": "Another massive missile and drone attack on occupied Crimea and southern Russia is under way right now.",
+        "explanation": "Geopolitical Escalation match based on keywords: missile, attack, drone, russia. Signal: Another massive missile and drone attack on occupied Crimea and southern Russia is under way right now."
       },
       "market_z": -1.484,
       "abs_market_z": 1.484,
@@ -99,7 +98,7 @@
       "driver_as_of": "2026-12-11",
       "market_as_of": "2026-12-11",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "radar-claim"
     },
     {
@@ -124,38 +123,37 @@
       "driver_as_of": "2026-12-11",
       "market_as_of": "2026-12-11",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "calm"
     },
     {
       "channel": "energy-disruption",
       "channel_label": "Energy disruption",
       "signal_category": "Energy Shock",
-      "signal_score": 1,
-      "signal_score_pct": 100,
-      "signal_raw_score": 27,
+      "signal_score": 0.9,
+      "signal_score_pct": 90,
+      "signal_raw_score": 18,
       "signal_score_max": 20,
       "signal_elevated": true,
-      "signal_count": 4,
+      "signal_count": 5,
       "signal_primary_count": 1,
-      "signal_secondary_count": 3,
+      "signal_secondary_count": 4,
       "top_signal": {
-        "path": "root.tg.urgent[2]",
+        "path": "root.tg.urgent[8]",
         "category": "Energy Shock",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": false,
-        "rawScore": 27,
+        "rawScore": 18,
         "confidence": "High",
         "sourcePriority": "High",
         "matchedKeywords": [
-          "strike",
+          "drone",
           "russia",
-          "ukraine",
           "oil",
           "refinery"
         ],
-        "text": "The General Staff of the Armed Forces of Ukraine confirmed a strike on the Ryazan oil refinery. It is one of Russia’s largest oil refineries, with a design capacity of about 17 million metric tons of",
-        "explanation": "Geopolitical Escalation match based on keywords: strike, russia, ukraine. Signal: The General Staff of the Armed Forces of Ukraine confirmed a strike on the Ryazan oil refinery. It is one of Russia’s largest oil refineries, with a design capacity of about 17 ..."
+        "text": "🇺🇦❌🇷🇺 — A Ukrainian drone struck the Ilsky Oil Refinery, a major oil-processing facility in the Seversky District of Russia's Krasnodar Krai. @IntelSlava",
+        "explanation": "Geopolitical Escalation match based on keywords: drone, russia. Signal: 🇺🇦❌🇷🇺 — A Ukrainian drone struck the Ilsky Oil Refinery, a major oil-processing facility in the Seversky District of Russia's Krasnodar Krai. @IntelSlava"
       },
       "market_z": -1.484,
       "abs_market_z": 1.484,
@@ -166,7 +164,7 @@
       "driver_as_of": "2026-12-11",
       "market_as_of": "2026-12-11",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "radar-claim"
     },
     {
@@ -191,38 +189,35 @@
       "driver_as_of": "2026-12-11",
       "market_as_of": "2026-12-11",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "radar-miss"
     },
     {
       "channel": "supply-chain",
       "channel_label": "Supply chain",
       "signal_category": "Supply Chain Disruption",
-      "signal_score": 1,
-      "signal_score_pct": 100,
-      "signal_raw_score": 27,
+      "signal_score": 0.7,
+      "signal_score_pct": 70,
+      "signal_raw_score": 14,
       "signal_score_max": 20,
       "signal_elevated": true,
-      "signal_count": 5,
+      "signal_count": 3,
       "signal_primary_count": 0,
-      "signal_secondary_count": 5,
+      "signal_secondary_count": 3,
       "top_signal": {
-        "path": "root.tg.urgent[2]",
+        "path": "root.tg.urgent[3]",
         "category": "Supply Chain Disruption",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": false,
-        "rawScore": 27,
-        "confidence": "High",
+        "rawScore": 14,
+        "confidence": "Medium",
         "sourcePriority": "High",
         "matchedKeywords": [
           "strike",
-          "russia",
-          "ukraine",
-          "oil",
-          "refinery"
+          "drone"
         ],
-        "text": "The General Staff of the Armed Forces of Ukraine confirmed a strike on the Ryazan oil refinery. It is one of Russia’s largest oil refineries, with a design capacity of about 17 million metric tons of",
-        "explanation": "Geopolitical Escalation match based on keywords: strike, russia, ukraine. Signal: The General Staff of the Armed Forces of Ukraine confirmed a strike on the Ryazan oil refinery. It is one of Russia’s largest oil refineries, with a design capacity of about 17 ..."
+        "text": "🇷🇺🇺🇦⚡️ — The aftermath of a Geran-4 drone strike on a truck parking area in Nerubaiske, Odessa Oblast. @IntelSlava",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: 🇷🇺🇺🇦⚡️ — The aftermath of a Geran-4 drone strike on a truck parking area in Nerubaiske, Odessa Oblast. @IntelSlava"
       },
       "market_z": -1.869,
       "abs_market_z": 1.869,
@@ -233,7 +228,7 @@
       "driver_as_of": "2026-12-11",
       "market_as_of": "2026-12-11",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "priced"
     }
   ],
@@ -270,14 +265,30 @@
       "signal_category": "Market Volatility Signal",
       "display_mode": "retired-signal-channel",
       "reason": "Retired as a signal channel because VIX belongs on the market side of the board.",
-      "signal_score": 0,
-      "signal_score_pct": 0,
-      "signal_raw_score": 0,
+      "signal_score": 0.85,
+      "signal_score_pct": 85,
+      "signal_raw_score": 17,
       "signal_score_max": 20,
-      "signal_count": 0,
+      "signal_count": 2,
       "signal_primary_count": 0,
-      "signal_secondary_count": 0,
-      "top_signal": null
+      "signal_secondary_count": 2,
+      "top_signal": {
+        "path": "root.tg.urgent[1]",
+        "category": "Market Volatility Signal",
+        "primaryCategory": "Geopolitical Escalation",
+        "isPrimary": false,
+        "rawScore": 17,
+        "confidence": "Medium",
+        "sourcePriority": "High",
+        "matchedKeywords": [
+          "nuclear",
+          "russia",
+          "energy",
+          "market"
+        ],
+        "text": "✍️ Russia has dominated the nuclear energy market. The nuclear comeback announced in 2001 by President Bush was stifled by the 2008 financial crisis and the Fukushima accident in 2011. A new wave of",
+        "explanation": "Geopolitical Escalation match based on keywords: nuclear, russia. Signal: ✍️ Russia has dominated the nuclear energy market. The nuclear comeback announced in 2001 by President Bush was stifled by the 2008 financial crisis and the Fukushima accident i..."
+      }
     }
   ]
 }
