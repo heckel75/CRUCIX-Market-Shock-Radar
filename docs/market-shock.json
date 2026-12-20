@@ -1,7 +1,7 @@
 {
   "title": "CRUCIX Market Shock Radar",
   "subtitle": "World events → market transmission channels",
-  "generatedAt": "2026-12-19T02:33:41.745Z",
+  "generatedAt": "2026-12-20T02:17:08.393Z",
   "source": "http://localhost:3117/api/data",
   "disclaimer": "Experimental market-intelligence prototype. Not investment advice. No buy/sell recommendations.",
   "shockScore": {
@@ -16,11 +16,11 @@
     "Geopolitical Escalation": 14,
     "Energy Shock": 1
   },
-  "candidateCount": 135,
+  "candidateCount": 137,
   "itemCount": 15,
   "items": [
     {
-      "path": "root.tg.urgent[5]",
+      "path": "root.tg.urgent[7]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 20,
@@ -39,11 +39,11 @@
         "russia"
       ],
       "otherCategories": [],
-      "text": "Another massive missile and drone attack on occupied Crimea and southern Russia is under way right now.",
-      "explanation": "Geopolitical Escalation match based on keywords: missile, attack, drone, russia. Signal: Another massive missile and drone attack on occupied Crimea and southern Russia is under way right now."
+      "text": "Russia's central regions are under missile and drone attack right now. If our translations help you stay informed, consider supporting the project. It keeps WarTranslated independent and active every",
+      "explanation": "Geopolitical Escalation match based on keywords: missile, attack, drone, russia. Signal: Russia's central regions are under missile and drone attack right now. If our translations help you stay informed, consider supporting the project. It keeps WarTranslated indepe..."
     },
     {
-      "path": "root.newsFeed[46]",
+      "path": "root.newsFeed[30]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 20,
@@ -62,109 +62,14 @@
         "russia"
       ],
       "otherCategories": [],
-      "text": "Another massive missile and drone attack on occupied Crimea and southern Russia is under way right n | WARTRANSLATED",
-      "explanation": "Geopolitical Escalation match based on keywords: missile, attack, drone, russia. Signal: Another massive missile and drone attack on occupied Crimea and southern Russia is under way right n | WARTRANSLATED"
+      "text": "Russia's central regions are under missile and drone attack right now. If our translations help you | WARTRANSLATED",
+      "explanation": "Geopolitical Escalation match based on keywords: missile, attack, drone, russia. Signal: Russia's central regions are under missile and drone attack right now. If our translations help you | WARTRANSLATED"
     },
     {
-      "path": "root.tg.urgent[8]",
+      "path": "root.tg.urgent[0]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
-      "score": 18,
-      "confidence": "High",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Natural Gas",
-        "Inflation Expectations",
-        "Energy Equities",
-        "FX"
-      ],
-      "matchedKeywords": [
-        "drone",
-        "russia",
-        "oil",
-        "refinery"
-      ],
-      "otherCategories": [
-        "Energy Shock"
-      ],
-      "text": "🇺🇦❌🇷🇺 — A Ukrainian drone struck the Ilsky Oil Refinery, a major oil-processing facility in the Seversky District of Russia's Krasnodar Krai. @IntelSlava",
-      "explanation": "Geopolitical Escalation match based on keywords: drone, russia. Signal: 🇺🇦❌🇷🇺 — A Ukrainian drone struck the Ilsky Oil Refinery, a major oil-processing facility in the Seversky District of Russia's Krasnodar Krai. @IntelSlava"
-    },
-    {
-      "path": "root.tg.urgent[1]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 17,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Natural Gas",
-        "Inflation Expectations",
-        "Energy Equities",
-        "FX",
-        "Equities",
-        "Credit",
-        "Rates"
-      ],
-      "matchedKeywords": [
-        "nuclear",
-        "russia",
-        "energy",
-        "market"
-      ],
-      "otherCategories": [
-        "Energy Shock",
-        "Market Volatility Signal"
-      ],
-      "text": "✍️ Russia has dominated the nuclear energy market. The nuclear comeback announced in 2001 by President Bush was stifled by the 2008 financial crisis and the Fukushima accident in 2011. A new wave of",
-      "explanation": "Geopolitical Escalation match based on keywords: nuclear, russia. Signal: ✍️ Russia has dominated the nuclear energy market. The nuclear comeback announced in 2001 by President Bush was stifled by the 2008 financial crisis and the Fukushima accident i..."
-    },
-    {
-      "path": "root.newsFeed[27]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 17,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Natural Gas",
-        "Inflation Expectations",
-        "Energy Equities",
-        "FX",
-        "Equities",
-        "Credit",
-        "Rates"
-      ],
-      "matchedKeywords": [
-        "nuclear",
-        "russia",
-        "energy",
-        "market"
-      ],
-      "otherCategories": [
-        "Energy Shock",
-        "Market Volatility Signal"
-      ],
-      "text": "✍️ Russia has dominated the nuclear energy market. The nuclear comeback announced in 2001 by Presid | INTELSLAVA",
-      "explanation": "Geopolitical Escalation match based on keywords: nuclear, russia. Signal: ✍️ Russia has dominated the nuclear energy market. The nuclear comeback announced in 2001 by Presid | INTELSLAVA"
-    },
-    {
-      "path": "root.tg.urgent[11]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 15,
+      "score": 10,
       "confidence": "Medium",
       "channels": [
         "Gold",
@@ -174,133 +79,15 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "missile",
-        "attack",
-        "drone"
+        "war",
+        "russia"
       ],
       "otherCategories": [],
-      "text": "The missile and drone attack on Crimea continues. Missiles and drones are also striking the Krasnodar region and Rostov-on-Don.",
-      "explanation": "Geopolitical Escalation match based on keywords: missile, attack, drone. Signal: The missile and drone attack on Crimea continues. Missiles and drones are also striking the Krasnodar region and Rostov-on-Don."
+      "text": "The Guardian writes that a broad war with Russia has become a top political topic in Europe for the first time since the Cold War. Late in the summer, the CIA briefed European intelligence partners on",
+      "explanation": "Geopolitical Escalation match based on keywords: war, russia. Signal: The Guardian writes that a broad war with Russia has become a top political topic in Europe for the first time since the Cold War. Late in the summer, the CIA briefed European i..."
     },
     {
-      "path": "root.tg.urgent[3]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 14,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike",
-        "drone"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "🇷🇺🇺🇦⚡️ — The aftermath of a Geran-4 drone strike on a truck parking area in Nerubaiske, Odessa Oblast. @IntelSlava",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: 🇷🇺🇺🇦⚡️ — The aftermath of a Geran-4 drone strike on a truck parking area in Nerubaiske, Odessa Oblast. @IntelSlava"
-    },
-    {
-      "path": "root.newsFeed[40]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 14,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike",
-        "drone"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "⚡️ — The aftermath of a Geran-4 drone strike on a truck parking area in Nerubaiske, Odessa Oblast. | INTELSLAVA",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: ⚡️ — The aftermath of a Geran-4 drone strike on a truck parking area in Nerubaiske, Odessa Oblast. | INTELSLAVA"
-    },
-    {
-      "path": "root.tg.urgent[14]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 13,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Natural Gas",
-        "Inflation Expectations",
-        "Energy Equities",
-        "FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike",
-        "energy"
-      ],
-      "otherCategories": [
-        "Energy Shock",
-        "Supply Chain Disruption"
-      ],
-      "text": "🇷🇺❌🇺🇦 — Russian strikes have hit energy infrastructure in Vinnytsia Oblast, leaving several settlements without power. There are also reports of a strike on a bridge in Kaniv, Cherkasy Oblast. @",
-      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: 🇷🇺❌🇺🇦 — Russian strikes have hit energy infrastructure in Vinnytsia Oblast, leaving several settlements without power. There are also reports of a strike on a bridge in Kani..."
-    },
-    {
-      "path": "root.newsFeed[37]",
-      "sourcePriority": "Medium",
-      "category": "Energy Shock",
-      "score": 13,
-      "confidence": "Medium",
-      "channels": [
-        "Oil",
-        "Natural Gas",
-        "Inflation Expectations",
-        "Energy Equities",
-        "FX",
-        "Gold",
-        "VIX",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "oil",
-        "refinery",
-        "drone"
-      ],
-      "otherCategories": [
-        "Geopolitical Escalation"
-      ],
-      "text": "❌ — A Ukrainian drone struck the Ilsky Oil Refinery, a major oil-processing facility in the Seversky | INTELSLAVA",
-      "explanation": "Energy Shock match based on keywords: oil, refinery. Signal: ❌ — A Ukrainian drone struck the Ilsky Oil Refinery, a major oil-processing facility in the Seversky | INTELSLAVA"
-    },
-    {
-      "path": "root.tg.urgent[2]",
+      "path": "root.tg.urgent[10]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -314,14 +101,14 @@
       ],
       "matchedKeywords": [
         "attack",
-        "drone"
+        "ukraine"
       ],
       "otherCategories": [],
-      "text": "Animation of the air situation during the overnight attack on the Crimean Bridge. At least five drones hit, one of them a jet drone. Russian monitoring resources report more hits, without independent",
-      "explanation": "Geopolitical Escalation match based on keywords: attack, drone. Signal: Animation of the air situation during the overnight attack on the Crimean Bridge. At least five drones hit, one of them a jet drone. Russian monitoring resources report more hit..."
+      "text": "🇺🇦❌🇷🇺 — Hours into the attack, Russian air defences are still engaging Ukrainian drones targeting the Kerch Bridge in Crimea. Ukraine appears determined to destroy the bridge. @IntelSlava",
+      "explanation": "Geopolitical Escalation match based on keywords: attack, ukraine. Signal: 🇺🇦❌🇷🇺 — Hours into the attack, Russian air defences are still engaging Ukrainian drones targeting the Kerch Bridge in Crimea. Ukraine appears determined to destroy the bridg..."
     },
     {
-      "path": "root.news[17]",
+      "path": "root.news[10]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -338,11 +125,11 @@
         "iran"
       ],
       "otherCategories": [],
-      "text": "Iran war Update: Tehran accuses US of arming dissidents, seizes weapons | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran war Update: Tehran accuses US of arming dissidents, seizes weapons | Al Jazeera"
+      "text": "Iran war Update: Tehran warns US of ‘greater’ risks if fighting resumes | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran war Update: Tehran warns US of ‘greater’ risks if fighting resumes | Al Jazeera"
     },
     {
-      "path": "root.news[27]",
+      "path": "root.news[15]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -355,15 +142,43 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "russia",
+        "war",
         "ukraine"
       ],
       "otherCategories": [],
-      "text": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Ukraine strikes Russian bridge to Crimea, Russia says"
+      "text": "Raving in the face of war: Inside Ukraine’s wartime techno scene | France 24",
+      "explanation": "Geopolitical Escalation match based on keywords: war, ukraine. Signal: Raving in the face of war: Inside Ukraine’s wartime techno scene | France 24"
     },
     {
-      "path": "root.news[34]",
+      "path": "root.news[21]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "High Yield Credit",
+        "Banks",
+        "Treasuries",
+        "Dollar Funding",
+        "Equities"
+      ],
+      "matchedKeywords": [
+        "israel",
+        "bank"
+      ],
+      "otherCategories": [
+        "Credit Stress"
+      ],
+      "text": "Israel imposes sweeping movement restrictions across West Bank | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: israel. Signal: Israel imposes sweeping movement restrictions across West Bank | Al Jazeera"
+    },
+    {
+      "path": "root.newsFeed[46]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -376,19 +191,149 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "troops",
-        "gaza"
+        "war",
+        "russia"
       ],
       "otherCategories": [],
-      "text": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: troops, gaza. Signal: Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas | Al Jazeera"
+      "text": "The Guardian writes that a broad war with Russia has become a top political topic in Europe for the | WARTRANSLATED",
+      "explanation": "Geopolitical Escalation match based on keywords: war, russia. Signal: The Guardian writes that a broad war with Russia has become a top political topic in Europe for the | WARTRANSLATED"
     },
     {
-      "path": "root.news[40]",
+      "path": "root.chokepoints[5]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 9,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "taiwan",
+        "container"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "Taiwan Strait | 88% of largest container ships",
+      "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Taiwan Strait | 88% of largest container ships"
+    },
+    {
+      "path": "root.tg.urgent[4]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 9,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "AP journalists reconstructed minute by minute the November 2 strike on a bomb shelter in Komyshuvakha. That morning, residents had come to the gymnasium for bread, and around 9:35 two aerial bombs hit",
+      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: AP journalists reconstructed minute by minute the November 2 strike on a bomb shelter in Komyshuvakha. That morning, residents had come to the gymnasium for bread, and around 9:..."
+    },
+    {
+      "path": "root.news[19]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
-      "score": 10,
+      "score": 9,
       "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "Three survivors rescued after US boat strike in Pacific | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: Three survivors rescued after US boat strike in Pacific | Al Jazeera"
+    },
+    {
+      "path": "root.news[36]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 9,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers | France 24",
+      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers | France 24"
+    },
+    {
+      "path": "root.chokepoints[0]",
+      "sourcePriority": "High",
+      "category": "Energy Shock",
+      "score": 8,
+      "confidence": "Medium",
+      "channels": [
+        "Oil",
+        "Natural Gas",
+        "Inflation Expectations",
+        "Energy Equities",
+        "FX"
+      ],
+      "matchedKeywords": [
+        "oil",
+        "hormuz"
+      ],
+      "otherCategories": [],
+      "text": "Strait of Hormuz | 20% of world oil",
+      "explanation": "Energy Shock match based on keywords: oil, hormuz. Signal: Strait of Hormuz | 20% of world oil"
+    },
+    {
+      "path": "root.tg.urgent[1]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 5,
+      "confidence": "Low",
       "channels": [
         "Gold",
         "VIX",
@@ -397,12 +342,31 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "military",
-        "china"
+        "military"
       ],
       "otherCategories": [],
-      "text": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
-      "explanation": "Geopolitical Escalation match based on keywords: military, china. Signal: With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion"
+      "text": "🇾🇪🤝🇩🇯 Houthis Get Weapon Parts Via Djibouti on US Military’s Doorstep The cargo arrived in Djibouti from factories thousands of miles away: electric detonators from India, bomb-making chemicals",
+      "explanation": "Geopolitical Escalation match based on keywords: military. Signal: 🇾🇪🤝🇩🇯 Houthis Get Weapon Parts Via Djibouti on US Military’s Doorstep The cargo arrived in Djibouti from factories thousands of miles away: electric detonators from India, ..."
+    },
+    {
+      "path": "root.tg.urgent[3]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 5,
+      "confidence": "Low",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "drone"
+      ],
+      "otherCategories": [],
+      "text": "🇷🇺🇺🇦⚡️ — Drone operators from the 144th Guards Motor Rifle Division are destroying Ukrainian personnel, robotic systems, and dugouts west of the settlement of Koroviy Yar, weakening the enemy's de",
+      "explanation": "Geopolitical Escalation match based on keywords: drone. Signal: 🇷🇺🇺🇦⚡️ — Drone operators from the 144th Guards Motor Rifle Division are destroying Ukrainian personnel, robotic systems, and dugouts west of the settlement of Koroviy Yar, w..."
     }
   ]
 }
