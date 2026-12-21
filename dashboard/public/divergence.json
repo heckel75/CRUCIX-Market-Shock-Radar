@@ -1,6 +1,6 @@
 {
   "title": "CRUCIX Market Shock Divergence",
-  "generatedAt": "2026-12-20T02:17:11.972Z",
+  "generatedAt": "2026-12-21T02:34:12.631Z",
   "date": "2026-12-11",
   "asOfClose": "2026-12-11",
   "framing": "readings as of market close, 2026-12-11",
@@ -9,22 +9,22 @@
     "market": "dashboard/public/market-readings.json"
   },
   "marketReadings": {
-    "generatedAt": "2026-12-20T02:17:08.540Z",
-    "generatedDate": "2026-12-20",
+    "generatedAt": "2026-12-21T02:34:08.741Z",
+    "generatedDate": "2026-12-21",
     "asOfClose": "2026-12-11",
-    "calendarLagDays": 9,
+    "calendarLagDays": 10,
     "freshnessStatus": "lagging"
   },
   "marketFreshness": {
     "status": "lagging",
-    "generatedAt": "2026-12-20T02:17:08.540Z",
-    "generatedDate": "2026-12-20",
-    "runDate": "2026-12-20",
+    "generatedAt": "2026-12-21T02:34:08.741Z",
+    "generatedDate": "2026-12-21",
+    "runDate": "2026-12-21",
     "asOfClose": "2026-12-11",
-    "calendarLagDays": 9,
+    "calendarLagDays": 10,
     "currentMaxCalendarLagDays": 3,
     "staleAfterCalendarDays": 14,
-    "warning": "Market readings are lagging: generated 2026-12-20, readings as of market close, 2026-12-11 (9 calendar days old)."
+    "warning": "Market readings are lagging: generated 2026-12-21, readings as of market close, 2026-12-11 (10 calendar days old)."
   },
   "warnings": [
     {
@@ -32,9 +32,9 @@
       "severity": "warning",
       "status": "lagging",
       "asOfClose": "2026-12-11",
-      "generatedDate": "2026-12-20",
-      "calendarLagDays": 9,
-      "message": "Market readings are lagging: generated 2026-12-20, readings as of market close, 2026-12-11 (9 calendar days old)."
+      "generatedDate": "2026-12-21",
+      "calendarLagDays": 10,
+      "message": "Market readings are lagging: generated 2026-12-21, readings as of market close, 2026-12-11 (10 calendar days old)."
     }
   ],
   "thresholds": {
@@ -56,37 +56,37 @@
   "stateCounts": {
     "radar-claim": 1,
     "calm": 2,
-    "radar-miss": 2
+    "radar-miss": 1,
+    "priced": 1
   },
   "rows": [
     {
       "channel": "conflict-escalation",
       "channel_label": "Conflict escalation",
       "signal_category": "Geopolitical Escalation",
-      "signal_score": 1,
-      "signal_score_pct": 100,
-      "signal_raw_score": 20,
+      "signal_score": 0.75,
+      "signal_score_pct": 75,
+      "signal_raw_score": 15,
       "signal_score_max": 20,
       "signal_elevated": true,
       "signal_count": 14,
       "signal_primary_count": 14,
       "signal_secondary_count": 0,
       "top_signal": {
-        "path": "root.tg.urgent[7]",
+        "path": "root.news[43]",
         "category": "Geopolitical Escalation",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": true,
-        "rawScore": 20,
-        "confidence": "High",
-        "sourcePriority": "High",
+        "rawScore": 15,
+        "confidence": "Medium",
+        "sourcePriority": "Medium",
         "matchedKeywords": [
-          "missile",
-          "attack",
-          "drone",
-          "russia"
+          "war",
+          "russia",
+          "ukraine"
         ],
-        "text": "Russia's central regions are under missile and drone attack right now. If our translations help you stay informed, consider supporting the project. It keeps WarTranslated independent and active every",
-        "explanation": "Geopolitical Escalation match based on keywords: missile, attack, drone, russia. Signal: Russia's central regions are under missile and drone attack right now. If our translations help you stay informed, consider supporting the project. It keeps WarTranslated indepe..."
+        "text": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea | Al Jazeera",
+        "explanation": "Geopolitical Escalation match based on keywords: war, russia, ukraine. Signal: Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea | Al Jazeera"
       },
       "market_z": -1.484,
       "abs_market_z": 1.484,
@@ -97,7 +97,7 @@
       "driver_as_of": "2026-12-11",
       "market_as_of": "2026-12-11",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 9,
+      "market_calendar_lag_days": 10,
       "state": "radar-claim"
     },
     {
@@ -122,35 +122,35 @@
       "driver_as_of": "2026-12-11",
       "market_as_of": "2026-12-11",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 9,
+      "market_calendar_lag_days": 10,
       "state": "calm"
     },
     {
       "channel": "energy-disruption",
       "channel_label": "Energy disruption",
       "signal_category": "Energy Shock",
-      "signal_score": 0.4,
-      "signal_score_pct": 40,
-      "signal_raw_score": 8,
+      "signal_score": 0.45,
+      "signal_score_pct": 45,
+      "signal_raw_score": 9,
       "signal_score_max": 20,
       "signal_elevated": false,
-      "signal_count": 1,
+      "signal_count": 2,
       "signal_primary_count": 1,
-      "signal_secondary_count": 0,
+      "signal_secondary_count": 1,
       "top_signal": {
-        "path": "root.chokepoints[0]",
+        "path": "root.news[26]",
         "category": "Energy Shock",
-        "primaryCategory": "Energy Shock",
-        "isPrimary": true,
-        "rawScore": 8,
+        "primaryCategory": "Geopolitical Escalation",
+        "isPrimary": false,
+        "rawScore": 9,
         "confidence": "Medium",
-        "sourcePriority": "High",
+        "sourcePriority": "Medium",
         "matchedKeywords": [
-          "oil",
-          "hormuz"
+          "iran",
+          "oil"
         ],
-        "text": "Strait of Hormuz | 20% of world oil",
-        "explanation": "Energy Shock match based on keywords: oil, hormuz. Signal: Strait of Hormuz | 20% of world oil"
+        "text": "Who is Iran’s new oil minister, Hamid Bovard? | Al Jazeera",
+        "explanation": "Geopolitical Escalation match based on keywords: iran. Signal: Who is Iran’s new oil minister, Hamid Bovard? | Al Jazeera"
       },
       "market_z": -1.484,
       "abs_market_z": 1.484,
@@ -161,36 +161,22 @@
       "driver_as_of": "2026-12-11",
       "market_as_of": "2026-12-11",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 9,
+      "market_calendar_lag_days": 10,
       "state": "calm"
     },
     {
       "channel": "credit-stress",
       "channel_label": "Credit stress",
       "signal_category": "Credit Stress",
-      "signal_score": 0.5,
-      "signal_score_pct": 50,
-      "signal_raw_score": 10,
+      "signal_score": 0,
+      "signal_score_pct": 0,
+      "signal_raw_score": 0,
       "signal_score_max": 20,
       "signal_elevated": false,
-      "signal_count": 1,
+      "signal_count": 0,
       "signal_primary_count": 0,
-      "signal_secondary_count": 1,
-      "top_signal": {
-        "path": "root.news[21]",
-        "category": "Credit Stress",
-        "primaryCategory": "Geopolitical Escalation",
-        "isPrimary": false,
-        "rawScore": 10,
-        "confidence": "Medium",
-        "sourcePriority": "Medium",
-        "matchedKeywords": [
-          "israel",
-          "bank"
-        ],
-        "text": "Israel imposes sweeping movement restrictions across West Bank | Al Jazeera",
-        "explanation": "Geopolitical Escalation match based on keywords: israel. Signal: Israel imposes sweeping movement restrictions across West Bank | Al Jazeera"
-      },
+      "signal_secondary_count": 0,
+      "top_signal": null,
       "market_z": -2.482,
       "abs_market_z": 2.482,
       "market_moving": true,
@@ -200,35 +186,35 @@
       "driver_as_of": "2026-12-11",
       "market_as_of": "2026-12-11",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 9,
+      "market_calendar_lag_days": 10,
       "state": "radar-miss"
     },
     {
       "channel": "supply-chain",
       "channel_label": "Supply chain",
       "signal_category": "Supply Chain Disruption",
-      "signal_score": 0.45,
-      "signal_score_pct": 45,
-      "signal_raw_score": 9,
+      "signal_score": 0.7,
+      "signal_score_pct": 70,
+      "signal_raw_score": 14,
       "signal_score_max": 20,
-      "signal_elevated": false,
-      "signal_count": 4,
+      "signal_elevated": true,
+      "signal_count": 5,
       "signal_primary_count": 0,
-      "signal_secondary_count": 4,
+      "signal_secondary_count": 5,
       "top_signal": {
-        "path": "root.chokepoints[5]",
+        "path": "root.tg.urgent[2]",
         "category": "Supply Chain Disruption",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": false,
-        "rawScore": 9,
+        "rawScore": 14,
         "confidence": "Medium",
         "sourcePriority": "High",
         "matchedKeywords": [
-          "taiwan",
-          "container"
+          "strike",
+          "drone"
         ],
-        "text": "Taiwan Strait | 88% of largest container ships",
-        "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Taiwan Strait | 88% of largest container ships"
+        "text": "🇷🇺🇺🇦⚡️ — A Russian Geran-4 drone strike targeting the overpass of the Dnipro hydroelectric power station (DniproHES) in the city of Zaporozhye. @IntelSlava",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: 🇷🇺🇺🇦⚡️ — A Russian Geran-4 drone strike targeting the overpass of the Dnipro hydroelectric power station (DniproHES) in the city of Zaporozhye. @IntelSlava"
       },
       "market_z": -1.869,
       "abs_market_z": 1.869,
@@ -239,8 +225,8 @@
       "driver_as_of": "2026-12-11",
       "market_as_of": "2026-12-11",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 9,
-      "state": "radar-miss"
+      "market_calendar_lag_days": 10,
+      "state": "priced"
     }
   ],
   "signalOnly": [

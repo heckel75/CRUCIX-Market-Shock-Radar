@@ -1,11 +1,11 @@
 {
   "title": "CRUCIX Market Shock Radar",
   "subtitle": "World events → market transmission channels",
-  "generatedAt": "2026-12-20T02:17:08.393Z",
+  "generatedAt": "2026-12-21T02:34:08.614Z",
   "source": "http://localhost:3117/api/data",
   "disclaimer": "Experimental market-intelligence prototype. Not investment advice. No buy/sell recommendations.",
   "shockScore": {
-    "score": 16,
+    "score": 15,
     "maxScore": 20,
     "regime": "Shock mode",
     "interpretation": "Multiple high-scoring signals suggest broad market-risk transmission channels. Score is moderated because many signals are concentrated in one category.",
@@ -16,38 +16,15 @@
     "Geopolitical Escalation": 14,
     "Energy Shock": 1
   },
-  "candidateCount": 137,
+  "candidateCount": 136,
   "itemCount": 15,
   "items": [
     {
-      "path": "root.tg.urgent[7]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 20,
-      "confidence": "High",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "missile",
-        "attack",
-        "drone",
-        "russia"
-      ],
-      "otherCategories": [],
-      "text": "Russia's central regions are under missile and drone attack right now. If our translations help you stay informed, consider supporting the project. It keeps WarTranslated independent and active every",
-      "explanation": "Geopolitical Escalation match based on keywords: missile, attack, drone, russia. Signal: Russia's central regions are under missile and drone attack right now. If our translations help you stay informed, consider supporting the project. It keeps WarTranslated indepe..."
-    },
-    {
-      "path": "root.newsFeed[30]",
+      "path": "root.news[43]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
-      "score": 20,
-      "confidence": "High",
+      "score": 15,
+      "confidence": "Medium",
       "channels": [
         "Gold",
         "VIX",
@@ -56,14 +33,97 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "missile",
-        "attack",
-        "drone",
-        "russia"
+        "war",
+        "russia",
+        "ukraine"
       ],
       "otherCategories": [],
-      "text": "Russia's central regions are under missile and drone attack right now. If our translations help you | WARTRANSLATED",
-      "explanation": "Geopolitical Escalation match based on keywords: missile, attack, drone, russia. Signal: Russia's central regions are under missile and drone attack right now. If our translations help you | WARTRANSLATED"
+      "text": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: war, russia, ukraine. Signal: Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea | Al Jazeera"
+    },
+    {
+      "path": "root.tg.urgent[2]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 14,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike",
+        "drone"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "🇷🇺🇺🇦⚡️ — A Russian Geran-4 drone strike targeting the overpass of the Dnipro hydroelectric power station (DniproHES) in the city of Zaporozhye. @IntelSlava",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: 🇷🇺🇺🇦⚡️ — A Russian Geran-4 drone strike targeting the overpass of the Dnipro hydroelectric power station (DniproHES) in the city of Zaporozhye. @IntelSlava"
+    },
+    {
+      "path": "root.tg.urgent[3]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 14,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike",
+        "attack"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "Ukrainian drones launched a massive overnight attack on the Crimean Bridge. According to Russian milbloggers, more than 100 drones and missiles were involved in the strike.",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, attack. Signal: Ukrainian drones launched a massive overnight attack on the Crimean Bridge. According to Russian milbloggers, more than 100 drones and missiles were involved in the strike."
+    },
+    {
+      "path": "root.newsFeed[19]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 14,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike",
+        "drone"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "⚡️ — A Russian Geran-4 drone strike targeting the overpass of the Dnipro hydroelectric power station | INTELSLAVA",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: ⚡️ — A Russian Geran-4 drone strike targeting the overpass of the Dnipro hydroelectric power station | INTELSLAVA"
     },
     {
       "path": "root.tg.urgent[0]",
@@ -80,14 +140,14 @@
       ],
       "matchedKeywords": [
         "war",
-        "russia"
+        "iran"
       ],
       "otherCategories": [],
-      "text": "The Guardian writes that a broad war with Russia has become a top political topic in Europe for the first time since the Cold War. Late in the summer, the CIA briefed European intelligence partners on",
-      "explanation": "Geopolitical Escalation match based on keywords: war, russia. Signal: The Guardian writes that a broad war with Russia has become a top political topic in Europe for the first time since the Cold War. Late in the summer, the CIA briefed European i..."
+      "text": "US Airman who died by suicide weeks after returning from Iran war told father \"we are killing kids\" A 24 year old US Air Force staff sergeant who expressed anguish over civilian deaths during Preside",
+      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: US Airman who died by suicide weeks after returning from Iran war told father \"we are killing kids\" A 24 year old US Air Force staff sergeant who expressed anguish over civilian..."
     },
     {
-      "path": "root.tg.urgent[10]",
+      "path": "root.tg.urgent[9]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -100,15 +160,15 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "attack",
+        "russia",
         "ukraine"
       ],
       "otherCategories": [],
-      "text": "🇺🇦❌🇷🇺 — Hours into the attack, Russian air defences are still engaging Ukrainian drones targeting the Kerch Bridge in Crimea. Ukraine appears determined to destroy the bridge. @IntelSlava",
-      "explanation": "Geopolitical Escalation match based on keywords: attack, ukraine. Signal: 🇺🇦❌🇷🇺 — Hours into the attack, Russian air defences are still engaging Ukrainian drones targeting the Kerch Bridge in Crimea. Ukraine appears determined to destroy the bridg..."
+      "text": "Zelensky says that this week Russia sent about 2,200 drones, more than 1,000 aerial bombs and 25 missiles against Ukraine.",
+      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Zelensky says that this week Russia sent about 2,200 drones, more than 1,000 aerial bombs and 25 missiles against Ukraine."
     },
     {
-      "path": "root.news[10]",
+      "path": "root.news[11]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -125,11 +185,11 @@
         "iran"
       ],
       "otherCategories": [],
-      "text": "Iran war Update: Tehran warns US of ‘greater’ risks if fighting resumes | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran war Update: Tehran warns US of ‘greater’ risks if fighting resumes | Al Jazeera"
+      "text": "Iran war Update: Araghchi says Iranians will not kneel despite US sanctions | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran war Update: Araghchi says Iranians will not kneel despite US sanctions | Al Jazeera"
     },
     {
-      "path": "root.news[15]",
+      "path": "root.news[24]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -143,14 +203,14 @@
       ],
       "matchedKeywords": [
         "war",
-        "ukraine"
+        "gaza"
       ],
       "otherCategories": [],
-      "text": "Raving in the face of war: Inside Ukraine’s wartime techno scene | France 24",
-      "explanation": "Geopolitical Escalation match based on keywords: war, ukraine. Signal: Raving in the face of war: Inside Ukraine’s wartime techno scene | France 24"
+      "text": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: war, gaza. Signal: Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war | Al Jazeera"
     },
     {
-      "path": "root.news[21]",
+      "path": "root.news[48]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -160,25 +220,18 @@
         "VIX",
         "Oil",
         "Defense Equities",
-        "Safe-haven FX",
-        "High Yield Credit",
-        "Banks",
-        "Treasuries",
-        "Dollar Funding",
-        "Equities"
+        "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "israel",
-        "bank"
+        "russia",
+        "china"
       ],
-      "otherCategories": [
-        "Credit Stress"
-      ],
-      "text": "Israel imposes sweeping movement restrictions across West Bank | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: israel. Signal: Israel imposes sweeping movement restrictions across West Bank | Al Jazeera"
+      "otherCategories": [],
+      "text": "Japan's $410bn defence overhaul wins US and European support as China and Russia object | Euronews",
+      "explanation": "Geopolitical Escalation match based on keywords: russia, china. Signal: Japan's $410bn defence overhaul wins US and European support as China and Russia object | Euronews"
     },
     {
-      "path": "root.newsFeed[46]",
+      "path": "root.newsFeed[32]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -192,11 +245,32 @@
       ],
       "matchedKeywords": [
         "war",
-        "russia"
+        "iran"
       ],
       "otherCategories": [],
-      "text": "The Guardian writes that a broad war with Russia has become a top political topic in Europe for the | WARTRANSLATED",
-      "explanation": "Geopolitical Escalation match based on keywords: war, russia. Signal: The Guardian writes that a broad war with Russia has become a top political topic in Europe for the | WARTRANSLATED"
+      "text": "US Airman who died by suicide weeks after returning from Iran war told father \"we are killing kids\" | CIG_TELEGRAM",
+      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: US Airman who died by suicide weeks after returning from Iran war told father \"we are killing kids\" | CIG_TELEGRAM"
+    },
+    {
+      "path": "root.newsFeed[34]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "war",
+        "iran"
+      ],
+      "otherCategories": [],
+      "text": "US Airman who died by suicide weeks after returning from Iran war told father \"we are killing kids\" | INTELSLAVA",
+      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: US Airman who died by suicide weeks after returning from Iran war told father \"we are killing kids\" | INTELSLAVA"
     },
     {
       "path": "root.chokepoints[5]",
@@ -227,34 +301,7 @@
       "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Taiwan Strait | 88% of largest container ships"
     },
     {
-      "path": "root.tg.urgent[4]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 9,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "AP journalists reconstructed minute by minute the November 2 strike on a bomb shelter in Komyshuvakha. That morning, residents had come to the gymnasium for bread, and around 9:35 two aerial bombs hit",
-      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: AP journalists reconstructed minute by minute the November 2 strike on a bomb shelter in Komyshuvakha. That morning, residents had come to the gymnasium for bread, and around 9:..."
-    },
-    {
-      "path": "root.news[19]",
+      "path": "root.news[17]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 9,
@@ -272,16 +319,17 @@
         "Margins"
       ],
       "matchedKeywords": [
-        "strike"
+        "ukraine",
+        "rail"
       ],
       "otherCategories": [
         "Supply Chain Disruption"
       ],
-      "text": "Three survivors rescued after US boat strike in Pacific | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: Three survivors rescued after US boat strike in Pacific | Al Jazeera"
+      "text": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "explanation": "Geopolitical Escalation match based on keywords: ukraine. Signal: Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says"
     },
     {
-      "path": "root.news[36]",
+      "path": "root.news[26]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 9,
@@ -292,20 +340,20 @@
         "Oil",
         "Defense Equities",
         "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
+        "Natural Gas",
+        "Inflation Expectations",
+        "Energy Equities",
+        "FX"
       ],
       "matchedKeywords": [
-        "strike"
+        "iran",
+        "oil"
       ],
       "otherCategories": [
-        "Supply Chain Disruption"
+        "Energy Shock"
       ],
-      "text": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers | France 24",
-      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers | France 24"
+      "text": "Who is Iran’s new oil minister, Hamid Bovard? | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: iran. Signal: Who is Iran’s new oil minister, Hamid Bovard? | Al Jazeera"
     },
     {
       "path": "root.chokepoints[0]",
@@ -327,46 +375,6 @@
       "otherCategories": [],
       "text": "Strait of Hormuz | 20% of world oil",
       "explanation": "Energy Shock match based on keywords: oil, hormuz. Signal: Strait of Hormuz | 20% of world oil"
-    },
-    {
-      "path": "root.tg.urgent[1]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 5,
-      "confidence": "Low",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "military"
-      ],
-      "otherCategories": [],
-      "text": "🇾🇪🤝🇩🇯 Houthis Get Weapon Parts Via Djibouti on US Military’s Doorstep The cargo arrived in Djibouti from factories thousands of miles away: electric detonators from India, bomb-making chemicals",
-      "explanation": "Geopolitical Escalation match based on keywords: military. Signal: 🇾🇪🤝🇩🇯 Houthis Get Weapon Parts Via Djibouti on US Military’s Doorstep The cargo arrived in Djibouti from factories thousands of miles away: electric detonators from India, ..."
-    },
-    {
-      "path": "root.tg.urgent[3]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 5,
-      "confidence": "Low",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "drone"
-      ],
-      "otherCategories": [],
-      "text": "🇷🇺🇺🇦⚡️ — Drone operators from the 144th Guards Motor Rifle Division are destroying Ukrainian personnel, robotic systems, and dugouts west of the settlement of Koroviy Yar, weakening the enemy's de",
-      "explanation": "Geopolitical Escalation match based on keywords: drone. Signal: 🇷🇺🇺🇦⚡️ — Drone operators from the 144th Guards Motor Rifle Division are destroying Ukrainian personnel, robotic systems, and dugouts west of the settlement of Koroviy Yar, w..."
     }
   ]
 }
