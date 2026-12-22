@@ -1,8 +1,47 @@
 {
   "title": "CRUCIX Daily Run Manifest",
-  "generatedAt": "2026-12-21T02:34:12.786Z",
-  "count": 165,
+  "generatedAt": "2026-12-22T04:06:43.190Z",
+  "count": 166,
   "runs": [
+    {
+      "file": "2026-12-22T04-06-43-011Z.json",
+      "path": "log/runs/2026-12-22T04-06-43-011Z.json",
+      "generatedAt": "2026-12-22T04:06:43.011Z",
+      "recordedAt": "2026-12-22T04:06:43.155Z",
+      "runDate": "2026-12-22",
+      "snapshotDate": "2026-12-15",
+      "asOfClose": "2026-12-15",
+      "snapshotStatus": "wrote",
+      "snapshotWarning": null,
+      "marketFreshness": {
+        "status": "lagging",
+        "generatedAt": "2026-12-22T04:06:40.493Z",
+        "generatedDate": "2026-12-22",
+        "runDate": "2026-12-22",
+        "asOfClose": "2026-12-15",
+        "calendarLagDays": 7,
+        "currentMaxCalendarLagDays": 3,
+        "staleAfterCalendarDays": 14,
+        "warning": "Market readings are lagging: generated 2026-12-22, readings as of market close, 2026-12-15 (7 calendar days old)."
+      },
+      "warnings": [
+        {
+          "code": "market-readings-lagging",
+          "severity": "warning",
+          "status": "lagging",
+          "asOfClose": "2026-12-15",
+          "generatedDate": "2026-12-22",
+          "calendarLagDays": 7,
+          "message": "Market readings are lagging: generated 2026-12-22, readings as of market close, 2026-12-15 (7 calendar days old)."
+        }
+      ],
+      "rowCount": 5,
+      "stateCounts": {
+        "priced": 3,
+        "radar-claim": 1,
+        "radar-miss": 1
+      }
+    },
     {
       "file": "2026-12-21T02-34-12-631Z.json",
       "path": "log/runs/2026-12-21T02-34-12-631Z.json",

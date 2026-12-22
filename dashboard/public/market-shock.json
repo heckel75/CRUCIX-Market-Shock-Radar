@@ -1,7 +1,7 @@
 {
   "title": "CRUCIX Market Shock Radar",
   "subtitle": "World events → market transmission channels",
-  "generatedAt": "2026-12-21T02:34:08.614Z",
+  "generatedAt": "2026-12-22T04:06:40.342Z",
   "source": "http://localhost:3117/api/data",
   "disclaimer": "Experimental market-intelligence prototype. Not investment advice. No buy/sell recommendations.",
   "shockScore": {
@@ -10,43 +10,20 @@
     "regime": "Shock mode",
     "interpretation": "Multiple high-scoring signals suggest broad market-risk transmission channels. Score is moderated because many signals are concentrated in one category.",
     "concentrationPenalty": 5,
-    "categoryBreadth": 2
+    "categoryBreadth": 1
   },
   "shockCounts": {
-    "Geopolitical Escalation": 14,
-    "Energy Shock": 1
+    "Geopolitical Escalation": 15
   },
-  "candidateCount": 136,
+  "candidateCount": 134,
   "itemCount": 15,
   "items": [
     {
-      "path": "root.news[43]",
+      "path": "root.news[22]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
-      "score": 15,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "war",
-        "russia",
-        "ukraine"
-      ],
-      "otherCategories": [],
-      "text": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war, russia, ukraine. Signal: Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea | Al Jazeera"
-    },
-    {
-      "path": "root.tg.urgent[2]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 14,
-      "confidence": "Medium",
+      "score": 24,
+      "confidence": "High",
       "channels": [
         "Gold",
         "VIX",
@@ -60,14 +37,113 @@
         "Margins"
       ],
       "matchedKeywords": [
+        "war",
         "strike",
-        "drone"
+        "attack",
+        "iran"
       ],
       "otherCategories": [
         "Supply Chain Disruption"
       ],
-      "text": "🇷🇺🇺🇦⚡️ — A Russian Geran-4 drone strike targeting the overpass of the Dnipro hydroelectric power station (DniproHES) in the city of Zaporozhye. @IntelSlava",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: 🇷🇺🇺🇦⚡️ — A Russian Geran-4 drone strike targeting the overpass of the Dnipro hydroelectric power station (DniproHES) in the city of Zaporozhye. @IntelSlava"
+      "text": "Iran war Update: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: war, strike, attack, iran. Signal: Iran war Update: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike | Al Jazeera"
+    },
+    {
+      "path": "root.news[7]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 19,
+      "confidence": "High",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Natural Gas",
+        "Inflation Expectations",
+        "Energy Equities",
+        "FX"
+      ],
+      "matchedKeywords": [
+        "war",
+        "military",
+        "iran",
+        "oil"
+      ],
+      "otherCategories": [
+        "Energy Shock"
+      ],
+      "text": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+      "explanation": "Geopolitical Escalation match based on keywords: war, military, iran. Signal: Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine"
+    },
+    {
+      "path": "root.tg.urgent[11]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 18,
+      "confidence": "High",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Natural Gas",
+        "Inflation Expectations",
+        "Energy Equities",
+        "FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike",
+        "ukraine",
+        "energy"
+      ],
+      "otherCategories": [
+        "Energy Shock",
+        "Supply Chain Disruption"
+      ],
+      "text": "Ukrainian air defense neutralized more than 8,500 Russian strike drones between December 13 and 19. Of over 2,200 launched deep into Ukraine at energy sites, railways, homes, a hospital and a kinderga",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, ukraine. Signal: Ukrainian air defense neutralized more than 8,500 Russian strike drones between December 13 and 19. Of over 2,200 launched deep into Ukraine at energy sites, railways, homes, a ..."
+    },
+    {
+      "path": "root.tg.urgent[2]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 17,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins",
+        "Agriculture",
+        "Insurance",
+        "Utilities",
+        "Energy"
+      ],
+      "matchedKeywords": [
+        "strike",
+        "drone",
+        "weather"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption",
+        "Weather / Climate Shock"
+      ],
+      "text": "🇱🇹⚡ The Lithuanian defense startup AMI WINGS is continuing tests of its electric strike drone W-1E. Recently, the aircraft completed a 250 km flight in difficult weather conditions — with an air tem",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: 🇱🇹⚡ The Lithuanian defense startup AMI WINGS is continuing tests of its electric strike drone W-1E. Recently, the aircraft completed a 250 km flight in difficult weather condi..."
     },
     {
       "path": "root.tg.urgent[3]",
@@ -88,17 +164,18 @@
         "Margins"
       ],
       "matchedKeywords": [
-        "strike",
-        "attack"
+        "attack",
+        "drone",
+        "port"
       ],
       "otherCategories": [
         "Supply Chain Disruption"
       ],
-      "text": "Ukrainian drones launched a massive overnight attack on the Crimean Bridge. According to Russian milbloggers, more than 100 drones and missiles were involved in the strike.",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, attack. Signal: Ukrainian drones launched a massive overnight attack on the Crimean Bridge. According to Russian milbloggers, more than 100 drones and missiles were involved in the strike."
+      "text": "🇷🇺🇺🇦⚡ Consequences of the Russian drone attack on cargo ships in the port of Odessa. @IntelSlava",
+      "explanation": "Geopolitical Escalation match based on keywords: attack, drone. Signal: 🇷🇺🇺🇦⚡ Consequences of the Russian drone attack on cargo ships in the port of Odessa. @IntelSlava"
     },
     {
-      "path": "root.newsFeed[19]",
+      "path": "root.news[8]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 14,
@@ -122,53 +199,126 @@
       "otherCategories": [
         "Supply Chain Disruption"
       ],
-      "text": "⚡️ — A Russian Geran-4 drone strike targeting the overpass of the Dnipro hydroelectric power station | INTELSLAVA",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: ⚡️ — A Russian Geran-4 drone strike targeting the overpass of the Dnipro hydroelectric power station | INTELSLAVA"
+      "text": "Drone Strike in Iraq Kills Several Iranians",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: Drone Strike in Iraq Kills Several Iranians"
     },
     {
-      "path": "root.tg.urgent[0]",
-      "sourcePriority": "High",
+      "path": "root.news[25]",
+      "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
-      "score": 10,
+      "score": 14,
       "confidence": "Medium",
       "channels": [
         "Gold",
         "VIX",
         "Oil",
         "Defense Equities",
-        "Safe-haven FX"
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike",
+        "drone"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "Iraq condemns drone strike amid suspicion of assassination | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: Iraq condemns drone strike amid suspicion of assassination | Al Jazeera"
+    },
+    {
+      "path": "root.news[26]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 14,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike",
+        "drone"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "Iraq orders probe after ‘flagrant violation’ drone strike kills four | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: Iraq orders probe after ‘flagrant violation’ drone strike kills four | Al Jazeera"
+    },
+    {
+      "path": "root.newsFeed[37]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 14,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike",
+        "drone"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "⚡ The Lithuanian defense startup AMI WINGS is continuing tests of its electric strike drone W-1E. Re | INTELSLAVA",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: ⚡ The Lithuanian defense startup AMI WINGS is continuing tests of its electric strike drone W-1E. Re | INTELSLAVA"
+    },
+    {
+      "path": "root.news[12]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 12,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "FX",
+        "Commodities",
+        "Emerging Markets",
+        "Credit",
+        "Equities",
+        "Rates"
       ],
       "matchedKeywords": [
         "war",
-        "iran"
+        "ban",
+        "market"
       ],
-      "otherCategories": [],
-      "text": "US Airman who died by suicide weeks after returning from Iran war told father \"we are killing kids\" A 24 year old US Air Force staff sergeant who expressed anguish over civilian deaths during Preside",
-      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: US Airman who died by suicide weeks after returning from Iran war told father \"we are killing kids\" A 24 year old US Air Force staff sergeant who expressed anguish over civilian..."
+      "otherCategories": [
+        "Sanctions / Policy Shock",
+        "Market Volatility Signal"
+      ],
+      "text": "US passes bill to ban prediction market bets on death and war | BBC Tech",
+      "explanation": "Geopolitical Escalation match based on keywords: war. Signal: US passes bill to ban prediction market bets on death and war | BBC Tech"
     },
     {
-      "path": "root.tg.urgent[9]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "russia",
-        "ukraine"
-      ],
-      "otherCategories": [],
-      "text": "Zelensky says that this week Russia sent about 2,200 drones, more than 1,000 aerial bombs and 25 missiles against Ukraine.",
-      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Zelensky says that this week Russia sent about 2,200 drones, more than 1,000 aerial bombs and 25 missiles against Ukraine."
-    },
-    {
-      "path": "root.news[11]",
+      "path": "root.news[40]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -181,96 +331,12 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "war",
-        "iran"
+        "attack",
+        "drone"
       ],
       "otherCategories": [],
-      "text": "Iran war Update: Araghchi says Iranians will not kneel despite US sanctions | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran war Update: Araghchi says Iranians will not kneel despite US sanctions | Al Jazeera"
-    },
-    {
-      "path": "root.news[24]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "war",
-        "gaza"
-      ],
-      "otherCategories": [],
-      "text": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war, gaza. Signal: Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war | Al Jazeera"
-    },
-    {
-      "path": "root.news[48]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "russia",
-        "china"
-      ],
-      "otherCategories": [],
-      "text": "Japan's $410bn defence overhaul wins US and European support as China and Russia object | Euronews",
-      "explanation": "Geopolitical Escalation match based on keywords: russia, china. Signal: Japan's $410bn defence overhaul wins US and European support as China and Russia object | Euronews"
-    },
-    {
-      "path": "root.newsFeed[32]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "war",
-        "iran"
-      ],
-      "otherCategories": [],
-      "text": "US Airman who died by suicide weeks after returning from Iran war told father \"we are killing kids\" | CIG_TELEGRAM",
-      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: US Airman who died by suicide weeks after returning from Iran war told father \"we are killing kids\" | CIG_TELEGRAM"
-    },
-    {
-      "path": "root.newsFeed[34]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "war",
-        "iran"
-      ],
-      "otherCategories": [],
-      "text": "US Airman who died by suicide weeks after returning from Iran war told father \"we are killing kids\" | INTELSLAVA",
-      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: US Airman who died by suicide weeks after returning from Iran war told father \"we are killing kids\" | INTELSLAVA"
+      "text": "Four people killed in drone attack on Iraq highway | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: attack, drone. Signal: Four people killed in drone attack on Iraq highway | Al Jazeera"
     },
     {
       "path": "root.chokepoints[5]",
@@ -301,8 +367,8 @@
       "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Taiwan Strait | 88% of largest container ships"
     },
     {
-      "path": "root.news[17]",
-      "sourcePriority": "Medium",
+      "path": "root.tg.urgent[7]",
+      "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 9,
       "confidence": "Medium",
@@ -319,18 +385,17 @@
         "Margins"
       ],
       "matchedKeywords": [
-        "ukraine",
-        "rail"
+        "strike"
       ],
       "otherCategories": [
         "Supply Chain Disruption"
       ],
-      "text": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "explanation": "Geopolitical Escalation match based on keywords: ukraine. Signal: Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says"
+      "text": "CyberBoroshno released a damage visualization after the recent strike. The railway arch of the Crimean Bridge is no longer operational.",
+      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: CyberBoroshno released a damage visualization after the recent strike. The railway arch of the Crimean Bridge is no longer operational."
     },
     {
-      "path": "root.news[26]",
-      "sourcePriority": "Medium",
+      "path": "root.tg.urgent[8]",
+      "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 9,
       "confidence": "Medium",
@@ -340,41 +405,47 @@
         "Oil",
         "Defense Equities",
         "Safe-haven FX",
-        "Natural Gas",
-        "Inflation Expectations",
-        "Energy Equities",
-        "FX"
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
       ],
       "matchedKeywords": [
-        "iran",
-        "oil"
+        "strike"
       ],
       "otherCategories": [
-        "Energy Shock"
+        "Supply Chain Disruption"
       ],
-      "text": "Who is Iran’s new oil minister, Hamid Bovard? | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: iran. Signal: Who is Iran’s new oil minister, Hamid Bovard? | Al Jazeera"
+      "text": "🇺🇸❌🇮🇶 — Kata'ib Hezbollah announces four of its fighters were assassinated by the U.S. assassination strike against their car: - Abu Al-Mujtaba - Mojtaba Azimi - Yousef Pourseh - Mustafa Siraj T",
+      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: 🇺🇸❌🇮🇶 — Kata'ib Hezbollah announces four of its fighters were assassinated by the U.S. assassination strike against their car: - Abu Al-Mujtaba - Mojtaba Azimi - Yousef Pour..."
     },
     {
-      "path": "root.chokepoints[0]",
+      "path": "root.tg.urgent[9]",
       "sourcePriority": "High",
-      "category": "Energy Shock",
-      "score": 8,
+      "category": "Geopolitical Escalation",
+      "score": 9,
       "confidence": "Medium",
       "channels": [
+        "Gold",
+        "VIX",
         "Oil",
-        "Natural Gas",
-        "Inflation Expectations",
-        "Energy Equities",
-        "FX"
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
       ],
       "matchedKeywords": [
-        "oil",
-        "hormuz"
+        "strike"
       ],
-      "otherCategories": [],
-      "text": "Strait of Hormuz | 20% of world oil",
-      "explanation": "Energy Shock match based on keywords: oil, hormuz. Signal: Strait of Hormuz | 20% of world oil"
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "🇷🇺🇺🇦⚡ A heavy strike on Vinnitsa Oblast, the city of Zhmerinka. @IntelSlava",
+      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: 🇷🇺🇺🇦⚡ A heavy strike on Vinnitsa Oblast, the city of Zhmerinka. @IntelSlava"
     }
   ]
 }
