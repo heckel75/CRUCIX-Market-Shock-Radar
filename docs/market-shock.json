@@ -1,107 +1,25 @@
 {
   "title": "CRUCIX Market Shock Radar",
   "subtitle": "World events → market transmission channels",
-  "generatedAt": "2026-12-23T03:35:49.414Z",
+  "generatedAt": "2026-12-24T03:39:50.141Z",
   "source": "http://localhost:3117/api/data",
   "disclaimer": "Experimental market-intelligence prototype. Not investment advice. No buy/sell recommendations.",
   "shockScore": {
-    "score": 16,
+    "score": 14,
     "maxScore": 20,
-    "regime": "Shock mode",
-    "interpretation": "Multiple high-scoring signals suggest broad market-risk transmission channels. Score is moderated because many signals are concentrated in one category.",
+    "regime": "Risk-off building",
+    "interpretation": "Several relevant signals are present across market-sensitive categories. Score is moderated because many signals are concentrated in one category.",
     "concentrationPenalty": 5,
-    "categoryBreadth": 2
+    "categoryBreadth": 1
   },
   "shockCounts": {
-    "Geopolitical Escalation": 14,
-    "Credit Stress": 1
+    "Geopolitical Escalation": 15
   },
-  "candidateCount": 138,
+  "candidateCount": 133,
   "itemCount": 15,
   "items": [
     {
-      "path": "root.tg.urgent[8]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 24,
-      "confidence": "High",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike",
-        "missile",
-        "military",
-        "troops"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "Zelenskyy announced that a Ukrainian FP-7 ballistic missile successfully hit a Russian military target today. Reportedly, the strike targeted Russian troops stationed at the Poseidon and Tavriya resor",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, missile, military, troops. Signal: Zelenskyy announced that a Ukrainian FP-7 ballistic missile successfully hit a Russian military target today. Reportedly, the strike targeted Russian troops stationed at the Pos..."
-    },
-    {
-      "path": "root.tg.urgent[9]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 18,
-      "confidence": "High",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Natural Gas",
-        "Inflation Expectations",
-        "Energy Equities",
-        "FX"
-      ],
-      "matchedKeywords": [
-        "missile",
-        "drone",
-        "oil",
-        "refinery"
-      ],
-      "otherCategories": [
-        "Energy Shock"
-      ],
-      "text": "The Russians \"protected\" the Ilsky Oil Refinery. Well, when a Ukrainian drone or ballistic missile hits there, we'll see if this protection actually helps.",
-      "explanation": "Geopolitical Escalation match based on keywords: missile, drone. Signal: The Russians \"protected\" the Ilsky Oil Refinery. Well, when a Ukrainian drone or ballistic missile hits there, we'll see if this protection actually helps."
-    },
-    {
-      "path": "root.news[17]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 15,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "war",
-        "attack",
-        "iran"
-      ],
-      "otherCategories": [],
-      "text": "Iran war Update: IRGC says four Iranians killed in Iraq attack, vows response | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war, attack, iran. Signal: Iran war Update: IRGC says four Iranians killed in Iraq attack, vows response | Al Jazeera"
-    },
-    {
-      "path": "root.tg.urgent[3]",
+      "path": "root.tg.urgent[1]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 14,
@@ -119,18 +37,129 @@
         "Margins"
       ],
       "matchedKeywords": [
-        "military",
-        "russia",
-        "factory"
+        "strike",
+        "missile"
       ],
       "otherCategories": [
         "Supply Chain Disruption"
       ],
-      "text": "📝 🇷🇸 🇷🇺 Armed drones acting on the orders of Russia’s military intelligence service appear to have targeted the Serbian munitions factory that killed at least 20 people, according to Western offi",
-      "explanation": "Geopolitical Escalation match based on keywords: military, russia. Signal: 📝 🇷🇸 🇷🇺 Armed drones acting on the orders of Russia’s military intelligence service appear to have targeted the Serbian munitions factory that killed at least 20 people, ac..."
+      "text": "And while the ceasefire has not yet taken effect, the Russians unleashed near-hell on the capital. Dozens of cars burned out on one of the bridges following a missile strike. One of the Shahed drones",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, missile. Signal: And while the ceasefire has not yet taken effect, the Russians unleashed near-hell on the capital. Dozens of cars burned out on one of the bridges following a missile strike. On..."
     },
     {
-      "path": "root.tg.urgent[5]",
+      "path": "root.tg.urgent[2]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 14,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike",
+        "drone"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "🇷🇺🇺🇦⚡️ — Russian forces used a FAB-500 bomb to strike a drone control post of a Ukrainian National Guard operational brigade in Kopani in the Donetsk People’s Republic, the Russian Defense Ministr",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: 🇷🇺🇺🇦⚡️ — Russian forces used a FAB-500 bomb to strike a drone control post of a Ukrainian National Guard operational brigade in Kopani in the Donetsk People’s Republic, the ..."
+    },
+    {
+      "path": "root.tg.urgent[4]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 14,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike",
+        "russia"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "Fighters of the 3rd Assault Corps carried out a UAV strike targeting Major General Dmitry Mikhailov, commander of Russia’s 144th Motor Rifle Division - he is critically wounded. His deputy for logisti",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, russia. Signal: Fighters of the 3rd Assault Corps carried out a UAV strike targeting Major General Dmitry Mikhailov, commander of Russia’s 144th Motor Rifle Division - he is critically wounded...."
+    },
+    {
+      "path": "root.tg.urgent[8]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 14,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike",
+        "iran"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "⚡🇮🇱🇮🇷 Israeli Defense Minister Avigdor Liberman has called for criminal proceedings against former Prime Minister Benjamin Netanyahu over his order to launch another strike on Iran. “He was prepa",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, iran. Signal: ⚡🇮🇱🇮🇷 Israeli Defense Minister Avigdor Liberman has called for criminal proceedings against former Prime Minister Benjamin Netanyahu over his order to launch another strike ..."
+    },
+    {
+      "path": "root.news[19]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 14,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Natural Gas",
+        "Inflation Expectations",
+        "Energy Equities",
+        "FX"
+      ],
+      "matchedKeywords": [
+        "war",
+        "iran",
+        "hormuz"
+      ],
+      "otherCategories": [
+        "Energy Shock"
+      ],
+      "text": "Iran war Update: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran war Update: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz | Al Jazeera"
+    },
+    {
+      "path": "root.tg.urgent[6]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -143,36 +172,15 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "missile",
-        "attack"
+        "border",
+        "drone"
       ],
       "otherCategories": [],
-      "text": "An attack on Kyiv's bridges is being prepared using the \"Filin\" missile. ▪️According to Ukrainian monitoring resources, an attack on at least one of Kyiv's bridges is being prepared using a new Russi",
-      "explanation": "Geopolitical Escalation match based on keywords: missile, attack. Signal: An attack on Kyiv's bridges is being prepared using the \"Filin\" missile. ▪️According to Ukrainian monitoring resources, an attack on at least one of Kyiv's bridges is being prep..."
+      "text": "F/A-18 Hornet fighter jets in Finland reportedly shot down an unidentified UAV that violated the country's airspace. Radar systems detected the drone as it crossed Finland's eastern border, after whic",
+      "explanation": "Geopolitical Escalation match based on keywords: border, drone. Signal: F/A-18 Hornet fighter jets in Finland reportedly shot down an unidentified UAV that violated the country's airspace. Radar systems detected the drone as it crossed Finland's eas..."
     },
     {
-      "path": "root.news[5]",
-      "sourcePriority": "Medium",
-      "category": "Credit Stress",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "High Yield Credit",
-        "Banks",
-        "Treasuries",
-        "Dollar Funding",
-        "Equities"
-      ],
-      "matchedKeywords": [
-        "debt",
-        "restructuring"
-      ],
-      "otherCategories": [],
-      "text": "Senegal secures $2 billion IMF loan as debt restructuring looms | France 24",
-      "explanation": "Credit Stress match based on keywords: debt, restructuring. Signal: Senegal secures $2 billion IMF loan as debt restructuring looms | France 24"
-    },
-    {
-      "path": "root.news[6]",
+      "path": "root.news[7]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -185,15 +193,57 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "iran",
-        "israel"
+        "drone",
+        "ukraine"
       ],
       "otherCategories": [],
-      "text": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: iran, israel. Signal: Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran | Al Jazeera"
+      "text": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’ | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: drone, ukraine. Signal: SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’ | Al Jazeera"
     },
     {
-      "path": "root.news[15]",
+      "path": "root.news[20]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "drone",
+        "ukraine"
+      ],
+      "otherCategories": [],
+      "text": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "explanation": "Geopolitical Escalation match based on keywords: drone, ukraine. Signal: Musk's SpaceX says it restricted Starlink in Ukraine over drone use"
+    },
+    {
+      "path": "root.news[31]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "attack",
+        "ukraine"
+      ],
+      "otherCategories": [],
+      "text": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack | Euronews",
+      "explanation": "Geopolitical Escalation match based on keywords: attack, ukraine. Signal: Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack | Euronews"
+    },
+    {
+      "path": "root.news[41]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -210,134 +260,8 @@
         "ukraine"
       ],
       "otherCategories": [],
-      "text": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire | Al Jazeera"
-    },
-    {
-      "path": "root.news[28]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "russia",
-        "ukraine"
-      ],
-      "otherCategories": [],
-      "text": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire"
-    },
-    {
-      "path": "root.news[36]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "war",
-        "iran"
-      ],
-      "otherCategories": [],
-      "text": "Hegseth summoned to answer for Iran war when Democrats take Senate control | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Hegseth summoned to answer for Iran war when Democrats take Senate control | Al Jazeera"
-    },
-    {
-      "path": "root.news[42]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "missile",
-        "ukraine"
-      ],
-      "otherCategories": [],
-      "text": "What we know about Ukraine's new ballistic missile",
-      "explanation": "Geopolitical Escalation match based on keywords: missile, ukraine. Signal: What we know about Ukraine's new ballistic missile"
-    },
-    {
-      "path": "root.news[43]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "iran",
-        "israel"
-      ],
-      "otherCategories": [],
-      "text": "Update: Trump meets Israel’s Eisenkot, says ‘no immediate plan’ on Iran | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: iran, israel. Signal: Update: Trump meets Israel’s Eisenkot, says ‘no immediate plan’ on Iran | Al Jazeera"
-    },
-    {
-      "path": "root.newsFeed[25]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "missile",
-        "attack"
-      ],
-      "otherCategories": [],
-      "text": "An attack on Kyiv's bridges is being prepared using the \"Filin\" missile. ▪️According to Ukrainian m | INTELSLAVA",
-      "explanation": "Geopolitical Escalation match based on keywords: missile, attack. Signal: An attack on Kyiv's bridges is being prepared using the \"Filin\" missile. ▪️According to Ukrainian m | INTELSLAVA"
-    },
-    {
-      "path": "root.newsFeed[36]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "military",
-        "russia"
-      ],
-      "otherCategories": [],
-      "text": "📝 Armed drones acting on the orders of Russia’s military intelligence service appear to have targ | CIG_TELEGRAM",
-      "explanation": "Geopolitical Escalation match based on keywords: military, russia. Signal: 📝 Armed drones acting on the orders of Russia’s military intelligence service appear to have targ | CIG_TELEGRAM"
+      "text": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Russia refuses to compromise ahead of Ukraine Christmas ceasefire | Al Jazeera"
     },
     {
       "path": "root.chokepoints[5]",
@@ -366,6 +290,114 @@
       ],
       "text": "Taiwan Strait | 88% of largest container ships",
       "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Taiwan Strait | 88% of largest container ships"
+    },
+    {
+      "path": "root.tg.urgent[0]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 9,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "🇺🇦🇺🇸🇷🇺⚡️ — Zelensky warned Trump a few hours in advance about an impending Russian strike on Kiev and asked him to intervene - Axios reports, citing Zelensky. \"Yes, I will try to pass this on,",
+      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: 🇺🇦🇺🇸🇷🇺⚡️ — Zelensky warned Trump a few hours in advance about an impending Russian strike on Kiev and asked him to intervene - Axios reports, citing Zelensky. \"Yes, I will..."
+    },
+    {
+      "path": "root.news[1]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 9,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "US and Colombia give conflicting accounts of boat strike survivors | MercoPress | Colombia",
+      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: US and Colombia give conflicting accounts of boat strike survivors | MercoPress | Colombia"
+    },
+    {
+      "path": "root.news[46]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 9,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Natural Gas",
+        "Inflation Expectations",
+        "Energy Equities",
+        "FX"
+      ],
+      "matchedKeywords": [
+        "drone",
+        "oil"
+      ],
+      "otherCategories": [
+        "Energy Shock"
+      ],
+      "text": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: drone. Signal: Drone attacks target three oil tankers near Basra, Iraq halts oil exports | Al Jazeera"
+    },
+    {
+      "path": "root.newsFeed[48]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 9,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "⚡️ — Zelensky warned Trump a few hours in advance about an impending Russian strike on Kiev and aske | INTELSLAVA",
+      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: ⚡️ — Zelensky warned Trump a few hours in advance about an impending Russian strike on Kiev and aske | INTELSLAVA"
     }
   ]
 }
