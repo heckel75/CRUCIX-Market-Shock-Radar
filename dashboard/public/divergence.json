@@ -1,6 +1,6 @@
 {
   "title": "CRUCIX Market Shock Divergence",
-  "generatedAt": "2026-12-24T03:39:52.878Z",
+  "generatedAt": "2026-12-25T03:19:56.721Z",
   "date": "2026-12-18",
   "asOfClose": "2026-12-18",
   "framing": "readings as of market close, 2026-12-18",
@@ -9,22 +9,22 @@
     "market": "dashboard/public/market-readings.json"
   },
   "marketReadings": {
-    "generatedAt": "2026-12-24T03:39:50.294Z",
-    "generatedDate": "2026-12-24",
+    "generatedAt": "2026-12-25T03:19:54.095Z",
+    "generatedDate": "2026-12-25",
     "asOfClose": "2026-12-18",
-    "calendarLagDays": 6,
+    "calendarLagDays": 7,
     "freshnessStatus": "lagging"
   },
   "marketFreshness": {
     "status": "lagging",
-    "generatedAt": "2026-12-24T03:39:50.294Z",
-    "generatedDate": "2026-12-24",
-    "runDate": "2026-12-24",
+    "generatedAt": "2026-12-25T03:19:54.095Z",
+    "generatedDate": "2026-12-25",
+    "runDate": "2026-12-25",
     "asOfClose": "2026-12-18",
-    "calendarLagDays": 6,
+    "calendarLagDays": 7,
     "currentMaxCalendarLagDays": 3,
     "staleAfterCalendarDays": 14,
-    "warning": "Market readings are lagging: generated 2026-12-24, readings as of market close, 2026-12-18 (6 calendar days old)."
+    "warning": "Market readings are lagging: generated 2026-12-25, readings as of market close, 2026-12-18 (7 calendar days old)."
   },
   "warnings": [
     {
@@ -32,9 +32,9 @@
       "severity": "warning",
       "status": "lagging",
       "asOfClose": "2026-12-18",
-      "generatedDate": "2026-12-24",
-      "calendarLagDays": 6,
-      "message": "Market readings are lagging: generated 2026-12-24, readings as of market close, 2026-12-18 (6 calendar days old)."
+      "generatedDate": "2026-12-25",
+      "calendarLagDays": 7,
+      "message": "Market readings are lagging: generated 2026-12-25, readings as of market close, 2026-12-18 (7 calendar days old)."
     }
   ],
   "thresholds": {
@@ -68,11 +68,11 @@
       "signal_raw_score": 14,
       "signal_score_max": 20,
       "signal_elevated": true,
-      "signal_count": 15,
-      "signal_primary_count": 15,
+      "signal_count": 12,
+      "signal_primary_count": 12,
       "signal_secondary_count": 0,
       "top_signal": {
-        "path": "root.tg.urgent[1]",
+        "path": "root.tg.urgent[0]",
         "category": "Geopolitical Escalation",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": true,
@@ -81,10 +81,10 @@
         "sourcePriority": "High",
         "matchedKeywords": [
           "strike",
-          "missile"
+          "drone"
         ],
-        "text": "And while the ceasefire has not yet taken effect, the Russians unleashed near-hell on the capital. Dozens of cars burned out on one of the bridges following a missile strike. One of the Shahed drones",
-        "explanation": "Geopolitical Escalation match based on keywords: strike, missile. Signal: And while the ceasefire has not yet taken effect, the Russians unleashed near-hell on the capital. Dozens of cars burned out on one of the bridges following a missile strike. On..."
+        "text": "🇺🇸🇮🇶⚡️ — A suspected U.S. drone strike targeted two vehicles in the Jurf al-Nasr area of Iraq's northern Babil province tonight, setting them ablaze alongside heavy gunfire, according to Iraqi sec",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: 🇺🇸🇮🇶⚡️ — A suspected U.S. drone strike targeted two vehicles in the Jurf al-Nasr area of Iraq's northern Babil province tonight, setting them ablaze alongside heavy gunfire,..."
       },
       "market_z": -1.867,
       "abs_market_z": 1.867,
@@ -95,7 +95,7 @@
       "driver_as_of": "2026-12-18",
       "market_as_of": "2026-12-18",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 6,
+      "market_calendar_lag_days": 7,
       "state": "priced"
     },
     {
@@ -120,7 +120,7 @@
       "driver_as_of": "2026-12-18",
       "market_as_of": "2026-12-18",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 6,
+      "market_calendar_lag_days": 7,
       "state": "calm"
     },
     {
@@ -132,11 +132,11 @@
       "signal_raw_score": 14,
       "signal_score_max": 20,
       "signal_elevated": true,
-      "signal_count": 2,
-      "signal_primary_count": 0,
+      "signal_count": 3,
+      "signal_primary_count": 1,
       "signal_secondary_count": 2,
       "top_signal": {
-        "path": "root.news[19]",
+        "path": "root.news[9]",
         "category": "Energy Shock",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": false,
@@ -148,8 +148,8 @@
           "iran",
           "hormuz"
         ],
-        "text": "Iran war Update: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz | Al Jazeera",
-        "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran war Update: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz | Al Jazeera"
+        "text": "Iran war Update: US says Iran ‘lying’ about tankers hitting mines in Hormuz | Al Jazeera",
+        "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran war Update: US says Iran ‘lying’ about tankers hitting mines in Hormuz | Al Jazeera"
       },
       "market_z": 1.275,
       "abs_market_z": 1.275,
@@ -160,7 +160,7 @@
       "driver_as_of": "2026-12-18",
       "market_as_of": "2026-12-18",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 6,
+      "market_calendar_lag_days": 7,
       "state": "radar-claim"
     },
     {
@@ -185,7 +185,7 @@
       "driver_as_of": "2026-12-18",
       "market_as_of": "2026-12-18",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 6,
+      "market_calendar_lag_days": 7,
       "state": "calm"
     },
     {
@@ -197,11 +197,11 @@
       "signal_raw_score": 14,
       "signal_score_max": 20,
       "signal_elevated": true,
-      "signal_count": 8,
-      "signal_primary_count": 0,
-      "signal_secondary_count": 8,
+      "signal_count": 5,
+      "signal_primary_count": 1,
+      "signal_secondary_count": 4,
       "top_signal": {
-        "path": "root.tg.urgent[1]",
+        "path": "root.tg.urgent[0]",
         "category": "Supply Chain Disruption",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": false,
@@ -210,10 +210,10 @@
         "sourcePriority": "High",
         "matchedKeywords": [
           "strike",
-          "missile"
+          "drone"
         ],
-        "text": "And while the ceasefire has not yet taken effect, the Russians unleashed near-hell on the capital. Dozens of cars burned out on one of the bridges following a missile strike. One of the Shahed drones",
-        "explanation": "Geopolitical Escalation match based on keywords: strike, missile. Signal: And while the ceasefire has not yet taken effect, the Russians unleashed near-hell on the capital. Dozens of cars burned out on one of the bridges following a missile strike. On..."
+        "text": "🇺🇸🇮🇶⚡️ — A suspected U.S. drone strike targeted two vehicles in the Jurf al-Nasr area of Iraq's northern Babil province tonight, setting them ablaze alongside heavy gunfire, according to Iraqi sec",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: 🇺🇸🇮🇶⚡️ — A suspected U.S. drone strike targeted two vehicles in the Jurf al-Nasr area of Iraq's northern Babil province tonight, setting them ablaze alongside heavy gunfire,..."
       },
       "market_z": 1.501,
       "abs_market_z": 1.501,
@@ -224,7 +224,7 @@
       "driver_as_of": "2026-12-18",
       "market_as_of": "2026-12-18",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 6,
+      "market_calendar_lag_days": 7,
       "state": "priced"
     }
   ],
@@ -245,15 +245,29 @@
     {
       "signal_category": "Weather / Climate Shock",
       "display_mode": "signal-only-v2",
-      "signal_score": 0,
-      "signal_score_pct": 0,
-      "signal_raw_score": 0,
+      "signal_score": 0.3,
+      "signal_score_pct": 30,
+      "signal_raw_score": 6,
       "signal_score_max": 20,
       "signal_elevated": false,
-      "signal_count": 0,
-      "signal_primary_count": 0,
+      "signal_count": 1,
+      "signal_primary_count": 1,
       "signal_secondary_count": 0,
-      "top_signal": null
+      "top_signal": {
+        "path": "root.news[5]",
+        "category": "Weather / Climate Shock",
+        "primaryCategory": "Weather / Climate Shock",
+        "isPrimary": true,
+        "rawScore": 6,
+        "confidence": "Medium",
+        "sourcePriority": "Medium",
+        "matchedKeywords": [
+          "storm",
+          "flood"
+        ],
+        "text": "Christmas Eve storm bring flight chaos and flood warnings to US",
+        "explanation": "Weather / Climate Shock match based on keywords: storm, flood. Signal: Christmas Eve storm bring flight chaos and flood warnings to US"
+      }
     }
   ],
   "retiredSignals": [
