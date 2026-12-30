@@ -1,7 +1,7 @@
 {
   "title": "CRUCIX Market Shock Radar",
   "subtitle": "World events → market transmission channels",
-  "generatedAt": "2026-12-29T04:51:59.629Z",
+  "generatedAt": "2026-12-30T03:42:46.866Z",
   "source": "http://localhost:3117/api/data",
   "disclaimer": "Experimental market-intelligence prototype. Not investment advice. No buy/sell recommendations.",
   "shockScore": {
@@ -14,13 +14,13 @@
   },
   "shockCounts": {
     "Geopolitical Escalation": 14,
-    "Energy Shock": 1
+    "Supply Chain Disruption": 1
   },
-  "candidateCount": 130,
+  "candidateCount": 119,
   "itemCount": 15,
   "items": [
     {
-      "path": "root.tg.urgent[5]",
+      "path": "root.tg.urgent[1]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 33,
@@ -52,7 +52,7 @@
       "explanation": "Geopolitical Escalation match based on keywords: strike, missile, military, drone, naval. Signal: This morning, the US struck Cuba using F-35 fighter jets, targeting a naval shipyard and a military facility in the port of Havana, and announced the destruction of Cuba's strik..."
     },
     {
-      "path": "root.tg.urgent[12]",
+      "path": "root.tg.urgent[11]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 20,
@@ -67,15 +67,94 @@
       "matchedKeywords": [
         "missile",
         "attack",
-        "drone",
+        "russia",
+        "ukraine"
+      ],
+      "otherCategories": [],
+      "text": "🇷🇺❌🇺🇦 — Russia has started a large-scale missile attack against Ukraine. So far, eight ballistic missiles, identified as either Iskander-M, RM-48U, or a combination of both, have targeted Kyiv. Fo",
+      "explanation": "Geopolitical Escalation match based on keywords: missile, attack, russia, ukraine. Signal: 🇷🇺❌🇺🇦 — Russia has started a large-scale missile attack against Ukraine. So far, eight ballistic missiles, identified as either Iskander-M, RM-48U, or a combination of both,..."
+    },
+    {
+      "path": "root.tg.urgent[3]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 19,
+      "confidence": "High",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "High Yield Credit",
+        "Banks",
+        "Treasuries",
+        "Dollar Funding",
+        "Equities",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike",
+        "missile",
+        "bank"
+      ],
+      "otherCategories": [
+        "Credit Stress",
+        "Supply Chain Disruption"
+      ],
+      "text": "🇷🇺❌🇺🇦 — Footage shows the aftermath of a Russian ballistic missile strike in a residential courtyard on Kyiv's left bank. @IntelSlava",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, missile. Signal: 🇷🇺❌🇺🇦 — Footage shows the aftermath of a Russian ballistic missile strike in a residential courtyard on Kyiv's left bank. @IntelSlava"
+    },
+    {
+      "path": "root.news[18]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 15,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "attack",
+        "russia",
+        "china"
+      ],
+      "otherCategories": [],
+      "text": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "explanation": "Geopolitical Escalation match based on keywords: attack, russia, china. Signal: US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting"
+    },
+    {
+      "path": "root.news[35]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 15,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "missile",
+        "attack",
         "russia"
       ],
       "otherCategories": [],
-      "text": "A massive drone and missile attack is underway right now on Crimea, including the Crimean Bridge, and on southern Russia.",
-      "explanation": "Geopolitical Escalation match based on keywords: missile, attack, drone, russia. Signal: A massive drone and missile attack is underway right now on Crimea, including the Crimean Bridge, and on southern Russia."
+      "text": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: missile, attack, russia. Signal: Zelenskyy warns Russia planning significant New Year’s Eve missile attack | Al Jazeera"
     },
     {
-      "path": "root.news[21]",
+      "path": "root.news[49]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 15,
@@ -88,61 +167,150 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "war",
-        "israel",
-        "gaza"
+        "iran",
+        "russia",
+        "china"
       ],
       "otherCategories": [],
-      "text": "Morocco’s Israel ties face public opposition over Gaza war | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war, israel, gaza. Signal: Morocco’s Israel ties face public opposition over Gaza war | Al Jazeera"
+      "text": "Cuba strikes spark UN showdown as Russia, China and Iran condemn Washington | Africa News",
+      "explanation": "Geopolitical Escalation match based on keywords: iran, russia, china. Signal: Cuba strikes spark UN showdown as Russia, China and Iran condemn Washington | Africa News"
     },
     {
-      "path": "root.news[48]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 15,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "war",
-        "israel",
-        "gaza"
-      ],
-      "otherCategories": [],
-      "text": "75,000 Palestinians killed in Israel’s genocidal war on Gaza | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war, israel, gaza. Signal: 75,000 Palestinians killed in Israel’s genocidal war on Gaza | Al Jazeera"
-    },
-    {
-      "path": "root.tg.urgent[6]",
+      "path": "root.tg.urgent[2]",
       "sourcePriority": "High",
-      "category": "Energy Shock",
-      "score": 12,
+      "category": "Geopolitical Escalation",
+      "score": 14,
       "confidence": "Medium",
       "channels": [
+        "Gold",
+        "VIX",
         "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike",
+        "drone"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "In Rostov, the death of a Russian man was reported following a drone strike; he had participated in \"to Washington\" car rallies with cardboard missiles mounted on the roof of his car.",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: In Rostov, the death of a Russian man was reported following a drone strike; he had participated in \"to Washington\" car rallies with cardboard missiles mounted on the roof of hi..."
+    },
+    {
+      "path": "root.news[33]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 14,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
         "Natural Gas",
         "Inflation Expectations",
         "Energy Equities",
         "FX"
       ],
       "matchedKeywords": [
-        "oil",
-        "wti",
-        "crude"
+        "naval",
+        "iran",
+        "hormuz"
       ],
-      "otherCategories": [],
-      "text": "🛢️🔽 West Texas Intermediate (WTI) crude oil prices fall below $80/barrel after US strikes on Cuba. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
-      "explanation": "Energy Shock match based on keywords: oil, wti, crude. Signal: 🛢️🔽 West Texas Intermediate (WTI) crude oil prices fall below $80/barrel after US strikes on Cuba. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbe..."
+      "otherCategories": [
+        "Energy Shock"
+      ],
+      "text": "Iran warns Seoul over expanding naval operations near Strait of Hormuz | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: naval, iran. Signal: Iran warns Seoul over expanding naval operations near Strait of Hormuz | Al Jazeera"
     },
     {
-      "path": "root.tg.urgent[4]",
+      "path": "root.newsFeed[42]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 14,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike",
+        "missile"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "❌ — Footage shows the aftermath of a Russian ballistic missile strike in a residential courtyard on | INTELSLAVA",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, missile. Signal: ❌ — Footage shows the aftermath of a Russian ballistic missile strike in a residential courtyard on | INTELSLAVA"
+    },
+    {
+      "path": "root.tg.urgent[7]",
       "sourcePriority": "High",
+      "category": "Supply Chain Disruption",
+      "score": 13,
+      "confidence": "Medium",
+      "channels": [
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins",
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "logistics",
+        "strike"
+      ],
+      "otherCategories": [
+        "Geopolitical Escalation"
+      ],
+      "text": "Ukrainian SOF strike drones continue to burn down Russian logistics, hitting bridges, pontoons, crossings, and embankments in the occupied part of the Donetsk region.",
+      "explanation": "Supply Chain Disruption match based on keywords: logistics, strike. Signal: Ukrainian SOF strike drones continue to burn down Russian logistics, hitting bridges, pontoons, crossings, and embankments in the occupied part of the Donetsk region."
+    },
+    {
+      "path": "root.news[20]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "russia",
+        "china"
+      ],
+      "otherCategories": [],
+      "text": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+      "explanation": "Geopolitical Escalation match based on keywords: russia, china. Signal: U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders"
+    },
+    {
+      "path": "root.news[21]",
+      "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
       "confidence": "Medium",
@@ -155,11 +323,32 @@
       ],
       "matchedKeywords": [
         "missile",
-        "ukraine"
+        "attack"
       ],
       "otherCategories": [],
-      "text": "🇺🇦🇺🇸⚡ Zelensky is trying to get back into the agenda. He again stated that Ukraine is ONCE AGAIN having missile deliveries for air defense delayed. According to him, deliveries of interceptors fo",
-      "explanation": "Geopolitical Escalation match based on keywords: missile, ukraine. Signal: 🇺🇦🇺🇸⚡ Zelensky is trying to get back into the agenda. He again stated that Ukraine is ONCE AGAIN having missile deliveries for air defense delayed. According to him, deliver..."
+      "text": "Russian missile attack hits Kyiv hours before New Year ceasefire | France 24",
+      "explanation": "Geopolitical Escalation match based on keywords: missile, attack. Signal: Russian missile attack hits Kyiv hours before New Year ceasefire | France 24"
+    },
+    {
+      "path": "root.news[26]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "war",
+        "iran"
+      ],
+      "otherCategories": [],
+      "text": "Iran war Update: Trump says US ‘not fighting very much, just hanging around’ | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran war Update: Trump says US ‘not fighting very much, just hanging around’ | Al Jazeera"
     },
     {
       "path": "root.news[46]",
@@ -175,12 +364,12 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "china",
-        "taiwan"
+        "drone",
+        "ukraine"
       ],
       "otherCategories": [],
-      "text": "Taiwan Rejects Trump’s Claim that Island is Part of China",
-      "explanation": "Geopolitical Escalation match based on keywords: china, taiwan. Signal: Taiwan Rejects Trump’s Claim that Island is Part of China"
+      "text": "Ukraine's reliance on Starlink a 'significant warning', drone chief says | Euronews",
+      "explanation": "Geopolitical Escalation match based on keywords: drone, ukraine. Signal: Ukraine's reliance on Starlink a 'significant warning', drone chief says | Euronews"
     },
     {
       "path": "root.chokepoints[5]",
@@ -209,197 +398,6 @@
       ],
       "text": "Taiwan Strait | 88% of largest container ships",
       "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Taiwan Strait | 88% of largest container ships"
-    },
-    {
-      "path": "root.tg.urgent[0]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 9,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "drone",
-        "shipping"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "📝 🇺🇸 🇨🇺 U.S. Strikes Havana Drone Facility: What It Means for Shipping Around Cuba | What's Going on With Shipping? ⚓ What Sal Got Wrong: Why the deployment of USS Hershel \"Woody\" Williams (now",
-      "explanation": "Geopolitical Escalation match based on keywords: drone. Signal: 📝 🇺🇸 🇨🇺 U.S. Strikes Havana Drone Facility: What It Means for Shipping Around Cuba | What's Going on With Shipping? ⚓ What Sal Got Wrong: Why the deployment of USS Hershel ..."
-    },
-    {
-      "path": "root.news[0]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 9,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "Cuba strike: Argentina and Colombia back it, Brazil and Mexico condemn it | MercoPress",
-      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: Cuba strike: Argentina and Colombia back it, Brazil and Mexico condemn it | MercoPress"
-    },
-    {
-      "path": "root.news[7]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 9,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana",
-      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana"
-    },
-    {
-      "path": "root.news[8]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 9,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision | NYT Americas",
-      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision | NYT Americas"
-    },
-    {
-      "path": "root.news[33]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 9,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: Cubans in Florida rejoice, see glimmer of hope in US strike"
-    },
-    {
-      "path": "root.news[37]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 9,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "FX",
-        "Commodities",
-        "Emerging Markets",
-        "Credit",
-        "Equities"
-      ],
-      "matchedKeywords": [
-        "taiwan",
-        "policy"
-      ],
-      "otherCategories": [
-        "Sanctions / Policy Shock"
-      ],
-      "text": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
-      "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Trump’s Remarks on Taiwan Hint at Major Policy Change"
-    },
-    {
-      "path": "root.news[38]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 9,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
-      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress"
     }
   ]
 }

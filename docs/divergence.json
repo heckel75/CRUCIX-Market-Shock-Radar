@@ -1,6 +1,6 @@
 {
   "title": "CRUCIX Market Shock Divergence",
-  "generatedAt": "2026-12-29T04:52:03.384Z",
+  "generatedAt": "2026-12-30T03:42:49.783Z",
   "date": "2026-12-22",
   "asOfClose": "2026-12-22",
   "framing": "readings as of market close, 2026-12-22",
@@ -9,22 +9,22 @@
     "market": "dashboard/public/market-readings.json"
   },
   "marketReadings": {
-    "generatedAt": "2026-12-29T04:51:59.781Z",
-    "generatedDate": "2026-12-29",
+    "generatedAt": "2026-12-30T03:42:46.974Z",
+    "generatedDate": "2026-12-30",
     "asOfClose": "2026-12-22",
-    "calendarLagDays": 7,
+    "calendarLagDays": 8,
     "freshnessStatus": "lagging"
   },
   "marketFreshness": {
     "status": "lagging",
-    "generatedAt": "2026-12-29T04:51:59.781Z",
-    "generatedDate": "2026-12-29",
-    "runDate": "2026-12-29",
+    "generatedAt": "2026-12-30T03:42:46.974Z",
+    "generatedDate": "2026-12-30",
+    "runDate": "2026-12-30",
     "asOfClose": "2026-12-22",
-    "calendarLagDays": 7,
+    "calendarLagDays": 8,
     "currentMaxCalendarLagDays": 3,
     "staleAfterCalendarDays": 14,
-    "warning": "Market readings are lagging: generated 2026-12-29, readings as of market close, 2026-12-22 (7 calendar days old)."
+    "warning": "Market readings are lagging: generated 2026-12-30, readings as of market close, 2026-12-22 (8 calendar days old)."
   },
   "warnings": [
     {
@@ -32,9 +32,9 @@
       "severity": "warning",
       "status": "lagging",
       "asOfClose": "2026-12-22",
-      "generatedDate": "2026-12-29",
-      "calendarLagDays": 7,
-      "message": "Market readings are lagging: generated 2026-12-29, readings as of market close, 2026-12-22 (7 calendar days old)."
+      "generatedDate": "2026-12-30",
+      "calendarLagDays": 8,
+      "message": "Market readings are lagging: generated 2026-12-30, readings as of market close, 2026-12-22 (8 calendar days old)."
     }
   ],
   "thresholds": {
@@ -54,9 +54,8 @@
     "marketVolatilitySignal": "retired as a signal channel; volatility remains on the market side through VIX where applicable"
   },
   "stateCounts": {
-    "priced": 3,
-    "calm": 1,
-    "radar-miss": 1
+    "priced": 4,
+    "calm": 1
   },
   "rows": [
     {
@@ -68,11 +67,11 @@
       "signal_raw_score": 33,
       "signal_score_max": 20,
       "signal_elevated": true,
-      "signal_count": 14,
+      "signal_count": 15,
       "signal_primary_count": 14,
-      "signal_secondary_count": 0,
+      "signal_secondary_count": 1,
       "top_signal": {
-        "path": "root.tg.urgent[5]",
+        "path": "root.tg.urgent[1]",
         "category": "Geopolitical Escalation",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": true,
@@ -99,36 +98,22 @@
       "driver_as_of": "2026-12-22",
       "market_as_of": "2026-12-22",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "priced"
     },
     {
       "channel": "sanctions-policy",
       "channel_label": "Sanctions / policy",
       "signal_category": "Sanctions / Policy Shock",
-      "signal_score": 0.45,
-      "signal_score_pct": 45,
-      "signal_raw_score": 9,
+      "signal_score": 0,
+      "signal_score_pct": 0,
+      "signal_raw_score": 0,
       "signal_score_max": 20,
       "signal_elevated": false,
-      "signal_count": 1,
+      "signal_count": 0,
       "signal_primary_count": 0,
-      "signal_secondary_count": 1,
-      "top_signal": {
-        "path": "root.news[37]",
-        "category": "Sanctions / Policy Shock",
-        "primaryCategory": "Geopolitical Escalation",
-        "isPrimary": false,
-        "rawScore": 9,
-        "confidence": "Medium",
-        "sourcePriority": "Medium",
-        "matchedKeywords": [
-          "taiwan",
-          "policy"
-        ],
-        "text": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
-        "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Trump’s Remarks on Taiwan Hint at Major Policy Change"
-      },
+      "signal_secondary_count": 0,
+      "top_signal": null,
       "market_z": 1.057,
       "abs_market_z": 1.057,
       "market_moving": false,
@@ -138,36 +123,36 @@
       "driver_as_of": "2026-12-22",
       "market_as_of": "2026-12-22",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "calm"
     },
     {
       "channel": "energy-disruption",
       "channel_label": "Energy disruption",
       "signal_category": "Energy Shock",
-      "signal_score": 0.6,
-      "signal_score_pct": 60,
-      "signal_raw_score": 12,
+      "signal_score": 0.7,
+      "signal_score_pct": 70,
+      "signal_raw_score": 14,
       "signal_score_max": 20,
       "signal_elevated": true,
       "signal_count": 1,
-      "signal_primary_count": 1,
-      "signal_secondary_count": 0,
+      "signal_primary_count": 0,
+      "signal_secondary_count": 1,
       "top_signal": {
-        "path": "root.tg.urgent[6]",
+        "path": "root.news[33]",
         "category": "Energy Shock",
-        "primaryCategory": "Energy Shock",
-        "isPrimary": true,
-        "rawScore": 12,
+        "primaryCategory": "Geopolitical Escalation",
+        "isPrimary": false,
+        "rawScore": 14,
         "confidence": "Medium",
-        "sourcePriority": "High",
+        "sourcePriority": "Medium",
         "matchedKeywords": [
-          "oil",
-          "wti",
-          "crude"
+          "naval",
+          "iran",
+          "hormuz"
         ],
-        "text": "🛢️🔽 West Texas Intermediate (WTI) crude oil prices fall below $80/barrel after US strikes on Cuba. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
-        "explanation": "Energy Shock match based on keywords: oil, wti, crude. Signal: 🛢️🔽 West Texas Intermediate (WTI) crude oil prices fall below $80/barrel after US strikes on Cuba. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbe..."
+        "text": "Iran warns Seoul over expanding naval operations near Strait of Hormuz | Al Jazeera",
+        "explanation": "Geopolitical Escalation match based on keywords: naval, iran. Signal: Iran warns Seoul over expanding naval operations near Strait of Hormuz | Al Jazeera"
       },
       "market_z": 2.188,
       "abs_market_z": 2.188,
@@ -178,22 +163,37 @@
       "driver_as_of": "2026-12-22",
       "market_as_of": "2026-12-22",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "priced"
     },
     {
       "channel": "credit-stress",
       "channel_label": "Credit stress",
       "signal_category": "Credit Stress",
-      "signal_score": 0,
-      "signal_score_pct": 0,
-      "signal_raw_score": 0,
+      "signal_score": 0.95,
+      "signal_score_pct": 95,
+      "signal_raw_score": 19,
       "signal_score_max": 20,
-      "signal_elevated": false,
-      "signal_count": 0,
+      "signal_elevated": true,
+      "signal_count": 1,
       "signal_primary_count": 0,
-      "signal_secondary_count": 0,
-      "top_signal": null,
+      "signal_secondary_count": 1,
+      "top_signal": {
+        "path": "root.tg.urgent[3]",
+        "category": "Credit Stress",
+        "primaryCategory": "Geopolitical Escalation",
+        "isPrimary": false,
+        "rawScore": 19,
+        "confidence": "High",
+        "sourcePriority": "High",
+        "matchedKeywords": [
+          "strike",
+          "missile",
+          "bank"
+        ],
+        "text": "🇷🇺❌🇺🇦 — Footage shows the aftermath of a Russian ballistic missile strike in a residential courtyard on Kyiv's left bank. @IntelSlava",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, missile. Signal: 🇷🇺❌🇺🇦 — Footage shows the aftermath of a Russian ballistic missile strike in a residential courtyard on Kyiv's left bank. @IntelSlava"
+      },
       "market_z": -2.555,
       "abs_market_z": 2.555,
       "market_moving": true,
@@ -203,8 +203,8 @@
       "driver_as_of": "2026-12-22",
       "market_as_of": "2026-12-22",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
-      "state": "radar-miss"
+      "market_calendar_lag_days": 8,
+      "state": "priced"
     },
     {
       "channel": "supply-chain",
@@ -215,11 +215,11 @@
       "signal_raw_score": 33,
       "signal_score_max": 20,
       "signal_elevated": true,
-      "signal_count": 8,
-      "signal_primary_count": 0,
-      "signal_secondary_count": 8,
+      "signal_count": 6,
+      "signal_primary_count": 1,
+      "signal_secondary_count": 5,
       "top_signal": {
-        "path": "root.tg.urgent[5]",
+        "path": "root.tg.urgent[1]",
         "category": "Supply Chain Disruption",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": false,
@@ -246,7 +246,7 @@
       "driver_as_of": "2026-12-22",
       "market_as_of": "2026-12-22",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "priced"
     }
   ],
