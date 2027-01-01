@@ -1,143 +1,28 @@
 {
   "title": "CRUCIX Market Shock Radar",
   "subtitle": "World events → market transmission channels",
-  "generatedAt": "2026-12-31T03:50:28.524Z",
+  "generatedAt": "2027-01-01T03:58:41.892Z",
   "source": "http://localhost:3117/api/data",
   "disclaimer": "Experimental market-intelligence prototype. Not investment advice. No buy/sell recommendations.",
   "shockScore": {
-    "score": 15,
+    "score": 14,
     "maxScore": 20,
-    "regime": "Shock mode",
-    "interpretation": "Multiple high-scoring signals suggest broad market-risk transmission channels. Score is moderated because many signals are concentrated in one category.",
+    "regime": "Risk-off building",
+    "interpretation": "Several relevant signals are present across market-sensitive categories. Score is moderated because many signals are concentrated in one category.",
     "concentrationPenalty": 5,
     "categoryBreadth": 1
   },
   "shockCounts": {
     "Geopolitical Escalation": 15
   },
-  "candidateCount": 138,
+  "candidateCount": 137,
   "itemCount": 15,
   "items": [
     {
-      "path": "root.news[1]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 24,
-      "confidence": "High",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike",
-        "attack",
-        "russia",
-        "china"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "US defends Cuba strike at UN as Russia and China condemn 'unlawful' attack | MercoPress",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, attack, russia, china. Signal: US defends Cuba strike at UN as Russia and China condemn 'unlawful' attack | MercoPress"
-    },
-    {
-      "path": "root.news[40]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 19,
-      "confidence": "High",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike",
-        "china",
-        "taiwan"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "Will the US strike on Cuba bolster China’s claim on Taiwan? | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, china, taiwan. Signal: Will the US strike on Cuba bolster China’s claim on Taiwan? | Al Jazeera"
-    },
-    {
-      "path": "root.news[22]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 14,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Natural Gas",
-        "Inflation Expectations",
-        "Energy Equities",
-        "FX"
-      ],
-      "matchedKeywords": [
-        "war",
-        "iran",
-        "hormuz"
-      ],
-      "otherCategories": [
-        "Energy Shock"
-      ],
-      "text": "Iran war Update: More tankers catch fire after hitting Strait of Hormuz mines | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran war Update: More tankers catch fire after hitting Strait of Hormuz mines | Al Jazeera"
-    },
-    {
-      "path": "root.news[45]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 14,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike",
-        "attack"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "Israeli strike in Tripoli marks first attack in northern Lebanon since June | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, attack. Signal: Israeli strike in Tripoli marks first attack in northern Lebanon since June | Al Jazeera"
-    },
-    {
-      "path": "root.tg.urgent[10]",
+      "path": "root.tg.urgent[1]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
-      "score": 10,
+      "score": 15,
       "confidence": "Medium",
       "channels": [
         "Gold",
@@ -147,18 +32,19 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "drone",
-        "russia"
+        "missile",
+        "russia",
+        "ukraine"
       ],
       "otherCategories": [],
-      "text": "🇷🇺🇺🇦⚡️ — A drone crew from Russia's Southern Group of Forces detected and destroyed a Ukrainian T-72 tank. @IntelSlava",
-      "explanation": "Geopolitical Escalation match based on keywords: drone, russia. Signal: 🇷🇺🇺🇦⚡️ — A drone crew from Russia's Southern Group of Forces detected and destroyed a Ukrainian T-72 tank. @IntelSlava"
+      "text": "🇺🇦🇷🇺⚡️ — Ukraine has released images of its new FP-7 ballistic missile, a ripoff of Russia's 48N6 interceptor.",
+      "explanation": "Geopolitical Escalation match based on keywords: missile, russia, ukraine. Signal: 🇺🇦🇷🇺⚡️ — Ukraine has released images of its new FP-7 ballistic missile, a ripoff of Russia's 48N6 interceptor."
     },
     {
-      "path": "root.tg.urgent[13]",
-      "sourcePriority": "High",
+      "path": "root.newsFeed[33]",
+      "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
-      "score": 10,
+      "score": 15,
       "confidence": "Medium",
       "channels": [
         "Gold",
@@ -168,15 +54,163 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "war",
+        "missile",
+        "russia",
+        "ukraine"
+      ],
+      "otherCategories": [],
+      "text": "⚡️ — Ukraine has released images of its new FP-7 ballistic missile, a ripoff of Russia's 48N6 interc | INTELSLAVA",
+      "explanation": "Geopolitical Escalation match based on keywords: missile, russia, ukraine. Signal: ⚡️ — Ukraine has released images of its new FP-7 ballistic missile, a ripoff of Russia's 48N6 interc | INTELSLAVA"
+    },
+    {
+      "path": "root.tg.urgent[9]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 14,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike",
         "missile"
       ],
-      "otherCategories": [],
-      "text": "\"I just spoke with Putin. I got the strong impression that he would like to put an end to the war and see peace.\" - Trump. So Kyiv came under missile attacks yet again today because Putin wants peace",
-      "explanation": "Geopolitical Escalation match based on keywords: war, missile. Signal: \"I just spoke with Putin. I got the strong impression that he would like to put an end to the war and see peace.\" - Trump. So Kyiv came under missile attacks yet again today bec..."
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "🇺🇸❌🇮🇷 — A U.S. strike was conducted against Qeshm City, presumably against missile launchers in the Nariman area.",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, missile. Signal: 🇺🇸❌🇮🇷 — A U.S. strike was conducted against Qeshm City, presumably against missile launchers in the Nariman area."
     },
     {
-      "path": "root.news[10]",
+      "path": "root.news[29]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 14,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike",
+        "drone"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: UN condemns drone strike that killed Al Jazeera cameraman in Sudan | Al Jazeera"
+    },
+    {
+      "path": "root.newsFeed[27]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 14,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX",
+        "Industrials",
+        "Semiconductors",
+        "Shipping",
+        "Commodities",
+        "Margins"
+      ],
+      "matchedKeywords": [
+        "strike",
+        "missile"
+      ],
+      "otherCategories": [
+        "Supply Chain Disruption"
+      ],
+      "text": "❌ — A U.S. strike was conducted against Qeshm City, presumably against missile launchers in the Nari | CIG_TELEGRAM",
+      "explanation": "Geopolitical Escalation match based on keywords: strike, missile. Signal: ❌ — A U.S. strike was conducted against Qeshm City, presumably against missile launchers in the Nari | CIG_TELEGRAM"
+    },
+    {
+      "path": "root.news[16]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "war",
+        "iran"
+      ],
+      "otherCategories": [],
+      "text": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’ | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’ | Al Jazeera"
+    },
+    {
+      "path": "root.news[17]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "war",
+        "iran"
+      ],
+      "otherCategories": [],
+      "text": "Iran war Update: Trump says ‘nothing imminent’ on Iran as US weighs options | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran war Update: Trump says ‘nothing imminent’ on Iran as US weighs options | Al Jazeera"
+    },
+    {
+      "path": "root.news[18]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "war",
+        "escalation"
+      ],
+      "otherCategories": [],
+      "text": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "explanation": "Geopolitical Escalation match based on keywords: war, escalation. Signal: Trump raises US auto tariffs on Canada in trade war escalation"
+    },
+    {
+      "path": "root.news[26]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -193,11 +227,53 @@
         "ukraine"
       ],
       "otherCategories": [],
-      "text": "Russia-Ukraine brief ceasefire takes effect after prisoner swap | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Russia-Ukraine brief ceasefire takes effect after prisoner swap | Al Jazeera"
+      "text": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire | France 24",
+      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire | France 24"
     },
     {
-      "path": "root.news[18]",
+      "path": "root.news[33]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "war",
+        "iran"
+      ],
+      "otherCategories": [],
+      "text": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War"
+    },
+    {
+      "path": "root.news[35]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "russia",
+        "ukraine"
+      ],
+      "otherCategories": [],
+      "text": "Who benefits most from the holiday ceasefires between Russia and Ukraine?",
+      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Who benefits most from the holiday ceasefires between Russia and Ukraine?"
+    },
+    {
+      "path": "root.news[36]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -214,11 +290,11 @@
         "drone"
       ],
       "otherCategories": [],
-      "text": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: attack, drone. Signal: Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan | Al Jazeera"
+      "text": "Colombian president warns of ‘intensified offensive’ after new drone attack | Al Jazeera | Colombia",
+      "explanation": "Geopolitical Escalation match based on keywords: attack, drone. Signal: Colombian president warns of ‘intensified offensive’ after new drone attack | Al Jazeera | Colombia"
     },
     {
-      "path": "root.news[32]",
+      "path": "root.news[38]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -235,11 +311,11 @@
         "ukraine"
       ],
       "otherCategories": [],
-      "text": "US-brokered New Year ceasefire between Russia and Ukraine comes into effect | Euronews",
-      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: US-brokered New Year ceasefire between Russia and Ukraine comes into effect | Euronews"
+      "text": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations"
     },
     {
-      "path": "root.news[37]",
+      "path": "root.news[45]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -249,15 +325,22 @@
         "VIX",
         "Oil",
         "Defense Equities",
-        "Safe-haven FX"
+        "Safe-haven FX",
+        "High Yield Credit",
+        "Banks",
+        "Treasuries",
+        "Dollar Funding",
+        "Equities"
       ],
       "matchedKeywords": [
-        "russia",
-        "ukraine"
+        "war",
+        "spread"
       ],
-      "otherCategories": [],
-      "text": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Second 48-hour ceasefire between Ukraine and Russia takes effect"
+      "otherCategories": [
+        "Credit Stress"
+      ],
+      "text": "Could the war in Sudan spread beyond its borders? | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: war. Signal: Could the war in Sudan spread beyond its borders? | Al Jazeera"
     },
     {
       "path": "root.chokepoints[5]",
@@ -286,115 +369,6 @@
       ],
       "text": "Taiwan Strait | 88% of largest container ships",
       "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Taiwan Strait | 88% of largest container ships"
-    },
-    {
-      "path": "root.tg.urgent[5]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 9,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "drone",
-        "port"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "🇺🇸🇨🇺⚡️ — U.S. Southern Command is concerned about Cuba \"miscalculating\" its response towards U.S. strikes against a Cuban drone site at the Port Havana, a U.S. official tells NBC News. As part of",
-      "explanation": "Geopolitical Escalation match based on keywords: drone. Signal: 🇺🇸🇨🇺⚡️ — U.S. Southern Command is concerned about Cuba \"miscalculating\" its response towards U.S. strikes against a Cuban drone site at the Port Havana, a U.S. official tell..."
-    },
-    {
-      "path": "root.news[0]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 9,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "Díaz-Canel rules out Cuba 'surrendering' to US after Havana strike | MercoPress",
-      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: Díaz-Canel rules out Cuba 'surrendering' to US after Havana strike | MercoPress"
-    },
-    {
-      "path": "root.news[34]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 9,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles"
-    },
-    {
-      "path": "root.newsFeed[4]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 9,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "⚡️ — U.S. Southern Command is concerned about Cuba \"miscalculating\" its response towards U.S. strike | CIG_TELEGRAM",
-      "explanation": "Geopolitical Escalation match based on keywords: strike. Signal: ⚡️ — U.S. Southern Command is concerned about Cuba \"miscalculating\" its response towards U.S. strike | CIG_TELEGRAM"
     }
   ]
 }

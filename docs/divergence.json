@@ -1,6 +1,6 @@
 {
   "title": "CRUCIX Market Shock Divergence",
-  "generatedAt": "2026-12-31T03:50:31.861Z",
+  "generatedAt": "2027-01-01T03:58:44.327Z",
   "date": "2026-12-24",
   "asOfClose": "2026-12-24",
   "framing": "readings as of market close, 2026-12-24",
@@ -9,22 +9,22 @@
     "market": "dashboard/public/market-readings.json"
   },
   "marketReadings": {
-    "generatedAt": "2026-12-31T03:50:28.674Z",
-    "generatedDate": "2026-12-31",
+    "generatedAt": "2027-01-01T03:58:42.010Z",
+    "generatedDate": "2027-01-01",
     "asOfClose": "2026-12-24",
-    "calendarLagDays": 7,
+    "calendarLagDays": 8,
     "freshnessStatus": "lagging"
   },
   "marketFreshness": {
     "status": "lagging",
-    "generatedAt": "2026-12-31T03:50:28.674Z",
-    "generatedDate": "2026-12-31",
-    "runDate": "2026-12-31",
+    "generatedAt": "2027-01-01T03:58:42.010Z",
+    "generatedDate": "2027-01-01",
+    "runDate": "2027-01-01",
     "asOfClose": "2026-12-24",
-    "calendarLagDays": 7,
+    "calendarLagDays": 8,
     "currentMaxCalendarLagDays": 3,
     "staleAfterCalendarDays": 14,
-    "warning": "Market readings are lagging: generated 2026-12-31, readings as of market close, 2026-12-24 (7 calendar days old)."
+    "warning": "Market readings are lagging: generated 2027-01-01, readings as of market close, 2026-12-24 (8 calendar days old)."
   },
   "warnings": [
     {
@@ -32,9 +32,9 @@
       "severity": "warning",
       "status": "lagging",
       "asOfClose": "2026-12-24",
-      "generatedDate": "2026-12-31",
-      "calendarLagDays": 7,
-      "message": "Market readings are lagging: generated 2026-12-31, readings as of market close, 2026-12-24 (7 calendar days old)."
+      "generatedDate": "2027-01-01",
+      "calendarLagDays": 8,
+      "message": "Market readings are lagging: generated 2027-01-01, readings as of market close, 2026-12-24 (8 calendar days old)."
     }
   ],
   "thresholds": {
@@ -55,38 +55,36 @@
   },
   "stateCounts": {
     "priced": 2,
-    "calm": 2,
-    "radar-claim": 1
+    "calm": 3
   },
   "rows": [
     {
       "channel": "conflict-escalation",
       "channel_label": "Conflict escalation",
       "signal_category": "Geopolitical Escalation",
-      "signal_score": 1,
-      "signal_score_pct": 100,
-      "signal_raw_score": 24,
+      "signal_score": 0.75,
+      "signal_score_pct": 75,
+      "signal_raw_score": 15,
       "signal_score_max": 20,
       "signal_elevated": true,
       "signal_count": 15,
       "signal_primary_count": 15,
       "signal_secondary_count": 0,
       "top_signal": {
-        "path": "root.news[1]",
+        "path": "root.tg.urgent[1]",
         "category": "Geopolitical Escalation",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": true,
-        "rawScore": 24,
-        "confidence": "High",
-        "sourcePriority": "Medium",
+        "rawScore": 15,
+        "confidence": "Medium",
+        "sourcePriority": "High",
         "matchedKeywords": [
-          "strike",
-          "attack",
+          "missile",
           "russia",
-          "china"
+          "ukraine"
         ],
-        "text": "US defends Cuba strike at UN as Russia and China condemn 'unlawful' attack | MercoPress",
-        "explanation": "Geopolitical Escalation match based on keywords: strike, attack, russia, china. Signal: US defends Cuba strike at UN as Russia and China condemn 'unlawful' attack | MercoPress"
+        "text": "🇺🇦🇷🇺⚡️ — Ukraine has released images of its new FP-7 ballistic missile, a ripoff of Russia's 48N6 interceptor.",
+        "explanation": "Geopolitical Escalation match based on keywords: missile, russia, ukraine. Signal: 🇺🇦🇷🇺⚡️ — Ukraine has released images of its new FP-7 ballistic missile, a ripoff of Russia's 48N6 interceptor."
       },
       "market_z": 1.701,
       "abs_market_z": 1.701,
@@ -97,7 +95,7 @@
       "driver_as_of": "2026-12-24",
       "market_as_of": "2026-12-24",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "priced"
     },
     {
@@ -122,53 +120,13 @@
       "driver_as_of": "2026-12-24",
       "market_as_of": "2026-12-24",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "calm"
     },
     {
       "channel": "energy-disruption",
       "channel_label": "Energy disruption",
       "signal_category": "Energy Shock",
-      "signal_score": 0.7,
-      "signal_score_pct": 70,
-      "signal_raw_score": 14,
-      "signal_score_max": 20,
-      "signal_elevated": true,
-      "signal_count": 1,
-      "signal_primary_count": 0,
-      "signal_secondary_count": 1,
-      "top_signal": {
-        "path": "root.news[22]",
-        "category": "Energy Shock",
-        "primaryCategory": "Geopolitical Escalation",
-        "isPrimary": false,
-        "rawScore": 14,
-        "confidence": "Medium",
-        "sourcePriority": "Medium",
-        "matchedKeywords": [
-          "war",
-          "iran",
-          "hormuz"
-        ],
-        "text": "Iran war Update: More tankers catch fire after hitting Strait of Hormuz mines | Al Jazeera",
-        "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran war Update: More tankers catch fire after hitting Strait of Hormuz mines | Al Jazeera"
-      },
-      "market_z": 0.983,
-      "abs_market_z": 0.983,
-      "market_moving": false,
-      "driver_instrument": "T10YIE",
-      "driver_instrument_id": "inflation-expectations",
-      "driver_instrument_label": "10-year breakeven inflation rate",
-      "driver_as_of": "2026-12-24",
-      "market_as_of": "2026-12-24",
-      "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
-      "state": "radar-claim"
-    },
-    {
-      "channel": "credit-stress",
-      "channel_label": "Credit stress",
-      "signal_category": "Credit Stress",
       "signal_score": 0,
       "signal_score_pct": 0,
       "signal_raw_score": 0,
@@ -178,6 +136,45 @@
       "signal_primary_count": 0,
       "signal_secondary_count": 0,
       "top_signal": null,
+      "market_z": 0.983,
+      "abs_market_z": 0.983,
+      "market_moving": false,
+      "driver_instrument": "T10YIE",
+      "driver_instrument_id": "inflation-expectations",
+      "driver_instrument_label": "10-year breakeven inflation rate",
+      "driver_as_of": "2026-12-24",
+      "market_as_of": "2026-12-24",
+      "market_freshness_status": "lagging",
+      "market_calendar_lag_days": 8,
+      "state": "calm"
+    },
+    {
+      "channel": "credit-stress",
+      "channel_label": "Credit stress",
+      "signal_category": "Credit Stress",
+      "signal_score": 0.5,
+      "signal_score_pct": 50,
+      "signal_raw_score": 10,
+      "signal_score_max": 20,
+      "signal_elevated": false,
+      "signal_count": 1,
+      "signal_primary_count": 0,
+      "signal_secondary_count": 1,
+      "top_signal": {
+        "path": "root.news[45]",
+        "category": "Credit Stress",
+        "primaryCategory": "Geopolitical Escalation",
+        "isPrimary": false,
+        "rawScore": 10,
+        "confidence": "Medium",
+        "sourcePriority": "Medium",
+        "matchedKeywords": [
+          "war",
+          "spread"
+        ],
+        "text": "Could the war in Sudan spread beyond its borders? | Al Jazeera",
+        "explanation": "Geopolitical Escalation match based on keywords: war. Signal: Could the war in Sudan spread beyond its borders? | Al Jazeera"
+      },
       "market_z": -1.405,
       "abs_market_z": 1.405,
       "market_moving": false,
@@ -187,37 +184,35 @@
       "driver_as_of": "2026-12-24",
       "market_as_of": "2026-12-24",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "calm"
     },
     {
       "channel": "supply-chain",
       "channel_label": "Supply chain",
       "signal_category": "Supply Chain Disruption",
-      "signal_score": 1,
-      "signal_score_pct": 100,
-      "signal_raw_score": 24,
+      "signal_score": 0.7,
+      "signal_score_pct": 70,
+      "signal_raw_score": 14,
       "signal_score_max": 20,
       "signal_elevated": true,
-      "signal_count": 8,
+      "signal_count": 4,
       "signal_primary_count": 0,
-      "signal_secondary_count": 8,
+      "signal_secondary_count": 4,
       "top_signal": {
-        "path": "root.news[1]",
+        "path": "root.tg.urgent[9]",
         "category": "Supply Chain Disruption",
         "primaryCategory": "Geopolitical Escalation",
         "isPrimary": false,
-        "rawScore": 24,
-        "confidence": "High",
-        "sourcePriority": "Medium",
+        "rawScore": 14,
+        "confidence": "Medium",
+        "sourcePriority": "High",
         "matchedKeywords": [
           "strike",
-          "attack",
-          "russia",
-          "china"
+          "missile"
         ],
-        "text": "US defends Cuba strike at UN as Russia and China condemn 'unlawful' attack | MercoPress",
-        "explanation": "Geopolitical Escalation match based on keywords: strike, attack, russia, china. Signal: US defends Cuba strike at UN as Russia and China condemn 'unlawful' attack | MercoPress"
+        "text": "🇺🇸❌🇮🇷 — A U.S. strike was conducted against Qeshm City, presumably against missile launchers in the Nariman area.",
+        "explanation": "Geopolitical Escalation match based on keywords: strike, missile. Signal: 🇺🇸❌🇮🇷 — A U.S. strike was conducted against Qeshm City, presumably against missile launchers in the Nariman area."
       },
       "market_z": 1.561,
       "abs_market_z": 1.561,
@@ -228,7 +223,7 @@
       "driver_as_of": "2026-12-24",
       "market_as_of": "2026-12-24",
       "market_freshness_status": "lagging",
-      "market_calendar_lag_days": 7,
+      "market_calendar_lag_days": 8,
       "state": "priced"
     }
   ],
