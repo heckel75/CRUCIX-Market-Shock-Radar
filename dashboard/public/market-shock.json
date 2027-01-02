@@ -1,7 +1,7 @@
 {
   "title": "CRUCIX Market Shock Radar",
   "subtitle": "World events → market transmission channels",
-  "generatedAt": "2027-01-01T03:58:41.892Z",
+  "generatedAt": "2027-01-02T03:39:32.220Z",
   "source": "http://localhost:3117/api/data",
   "disclaimer": "Experimental market-intelligence prototype. Not investment advice. No buy/sell recommendations.",
   "shockScore": {
@@ -15,268 +15,14 @@
   "shockCounts": {
     "Geopolitical Escalation": 15
   },
-  "candidateCount": 137,
+  "candidateCount": 136,
   "itemCount": 15,
   "items": [
     {
-      "path": "root.tg.urgent[1]",
+      "path": "root.tg.urgent[4]",
       "sourcePriority": "High",
       "category": "Geopolitical Escalation",
       "score": 15,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "missile",
-        "russia",
-        "ukraine"
-      ],
-      "otherCategories": [],
-      "text": "🇺🇦🇷🇺⚡️ — Ukraine has released images of its new FP-7 ballistic missile, a ripoff of Russia's 48N6 interceptor.",
-      "explanation": "Geopolitical Escalation match based on keywords: missile, russia, ukraine. Signal: 🇺🇦🇷🇺⚡️ — Ukraine has released images of its new FP-7 ballistic missile, a ripoff of Russia's 48N6 interceptor."
-    },
-    {
-      "path": "root.newsFeed[33]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 15,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "missile",
-        "russia",
-        "ukraine"
-      ],
-      "otherCategories": [],
-      "text": "⚡️ — Ukraine has released images of its new FP-7 ballistic missile, a ripoff of Russia's 48N6 interc | INTELSLAVA",
-      "explanation": "Geopolitical Escalation match based on keywords: missile, russia, ukraine. Signal: ⚡️ — Ukraine has released images of its new FP-7 ballistic missile, a ripoff of Russia's 48N6 interc | INTELSLAVA"
-    },
-    {
-      "path": "root.tg.urgent[9]",
-      "sourcePriority": "High",
-      "category": "Geopolitical Escalation",
-      "score": 14,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike",
-        "missile"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "🇺🇸❌🇮🇷 — A U.S. strike was conducted against Qeshm City, presumably against missile launchers in the Nariman area.",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, missile. Signal: 🇺🇸❌🇮🇷 — A U.S. strike was conducted against Qeshm City, presumably against missile launchers in the Nariman area."
-    },
-    {
-      "path": "root.news[29]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 14,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike",
-        "drone"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, drone. Signal: UN condemns drone strike that killed Al Jazeera cameraman in Sudan | Al Jazeera"
-    },
-    {
-      "path": "root.newsFeed[27]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 14,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
-      ],
-      "matchedKeywords": [
-        "strike",
-        "missile"
-      ],
-      "otherCategories": [
-        "Supply Chain Disruption"
-      ],
-      "text": "❌ — A U.S. strike was conducted against Qeshm City, presumably against missile launchers in the Nari | CIG_TELEGRAM",
-      "explanation": "Geopolitical Escalation match based on keywords: strike, missile. Signal: ❌ — A U.S. strike was conducted against Qeshm City, presumably against missile launchers in the Nari | CIG_TELEGRAM"
-    },
-    {
-      "path": "root.news[16]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "war",
-        "iran"
-      ],
-      "otherCategories": [],
-      "text": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’ | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’ | Al Jazeera"
-    },
-    {
-      "path": "root.news[17]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "war",
-        "iran"
-      ],
-      "otherCategories": [],
-      "text": "Iran war Update: Trump says ‘nothing imminent’ on Iran as US weighs options | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Iran war Update: Trump says ‘nothing imminent’ on Iran as US weighs options | Al Jazeera"
-    },
-    {
-      "path": "root.news[18]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "war",
-        "escalation"
-      ],
-      "otherCategories": [],
-      "text": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "explanation": "Geopolitical Escalation match based on keywords: war, escalation. Signal: Trump raises US auto tariffs on Canada in trade war escalation"
-    },
-    {
-      "path": "root.news[26]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "russia",
-        "ukraine"
-      ],
-      "otherCategories": [],
-      "text": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire | France 24",
-      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire | France 24"
-    },
-    {
-      "path": "root.news[33]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "war",
-        "iran"
-      ],
-      "otherCategories": [],
-      "text": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War"
-    },
-    {
-      "path": "root.news[35]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
-      "confidence": "Medium",
-      "channels": [
-        "Gold",
-        "VIX",
-        "Oil",
-        "Defense Equities",
-        "Safe-haven FX"
-      ],
-      "matchedKeywords": [
-        "russia",
-        "ukraine"
-      ],
-      "otherCategories": [],
-      "text": "Who benefits most from the holiday ceasefires between Russia and Ukraine?",
-      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Who benefits most from the holiday ceasefires between Russia and Ukraine?"
-    },
-    {
-      "path": "root.news[36]",
-      "sourcePriority": "Medium",
-      "category": "Geopolitical Escalation",
-      "score": 10,
       "confidence": "Medium",
       "channels": [
         "Gold",
@@ -287,14 +33,145 @@
       ],
       "matchedKeywords": [
         "attack",
-        "drone"
+        "military",
+        "israel"
       ],
       "otherCategories": [],
-      "text": "Colombian president warns of ‘intensified offensive’ after new drone attack | Al Jazeera | Colombia",
-      "explanation": "Geopolitical Escalation match based on keywords: attack, drone. Signal: Colombian president warns of ‘intensified offensive’ after new drone attack | Al Jazeera | Colombia"
+      "text": "🇮🇷❌🇺🇸🇮🇱 — The IRGC has released footage showing ballistic missiles and one-way attack drones being launched towards Israel and U.S. military bases across the Middle East. @IntelSlava",
+      "explanation": "Geopolitical Escalation match based on keywords: attack, military, israel. Signal: 🇮🇷❌🇺🇸🇮🇱 — The IRGC has released footage showing ballistic missiles and one-way attack drones being launched towards Israel and U.S. military bases across the Middle East. ..."
     },
     {
-      "path": "root.news[38]",
+      "path": "root.tg.urgent[6]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 15,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "missile",
+        "iran",
+        "israel"
+      ],
+      "otherCategories": [],
+      "text": "🇮🇷❌🇮🇱 — Several ballistic missile launches from Iran toward Israel. @IntelSlava",
+      "explanation": "Geopolitical Escalation match based on keywords: missile, iran, israel. Signal: 🇮🇷❌🇮🇱 — Several ballistic missile launches from Iran toward Israel. @IntelSlava"
+    },
+    {
+      "path": "root.tg.urgent[11]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 15,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "attack",
+        "military",
+        "iran"
+      ],
+      "otherCategories": [],
+      "text": "🇮🇷❌🇮🇱 — The Islamic Republic of Iran Army has released footage showing the launch of one-way attack drones targeting U.S. military bases across the Middle East. @IntelSlava",
+      "explanation": "Geopolitical Escalation match based on keywords: attack, military, iran. Signal: 🇮🇷❌🇮🇱 — The Islamic Republic of Iran Army has released footage showing the launch of one-way attack drones targeting U.S. military bases across the Middle East. @IntelSlava"
+    },
+    {
+      "path": "root.news[44]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 15,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "war",
+        "iran",
+        "israel"
+      ],
+      "otherCategories": [],
+      "text": "Iran war Update: US, Israel launch air strikes as blasts rock Iran | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: war, iran, israel. Signal: Iran war Update: US, Israel launch air strikes as blasts rock Iran | Al Jazeera"
+    },
+    {
+      "path": "root.news[46]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 15,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "military",
+        "nuclear",
+        "iran"
+      ],
+      "otherCategories": [],
+      "text": "U.S. targets include Iran’s nuclear sites and military facilities.",
+      "explanation": "Geopolitical Escalation match based on keywords: military, nuclear, iran. Signal: U.S. targets include Iran’s nuclear sites and military facilities."
+    },
+    {
+      "path": "root.tg.urgent[2]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "drone",
+        "ukraine"
+      ],
+      "otherCategories": [],
+      "text": "Russian occupiers have broken the second stage of the ceasefire 5,726 times since it began, as of 08:00 on January 1, 2027, Ukraine's General Staff says. That includes 4,681 drone strikes, 990 shellin",
+      "explanation": "Geopolitical Escalation match based on keywords: drone, ukraine. Signal: Russian occupiers have broken the second stage of the ceasefire 5,726 times since it began, as of 08:00 on January 1, 2027, Ukraine's General Staff says. That includes 4,681 dro..."
+    },
+    {
+      "path": "root.tg.urgent[7]",
+      "sourcePriority": "High",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "war",
+        "iran"
+      ],
+      "otherCategories": [],
+      "text": "🇮🇷❌🇺🇸🇮🇱 — Iran's Supreme National Security Council has issued a statement announcing that the Armed Forces will launch a transregional war against the United States. Plans had been put in place",
+      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: 🇮🇷❌🇺🇸🇮🇱 — Iran's Supreme National Security Council has issued a statement announcing that the Armed Forces will launch a transregional war against the United States. Plans..."
+    },
+    {
+      "path": "root.news[11]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -307,15 +184,15 @@
         "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "russia",
-        "ukraine"
+        "iran",
+        "israel"
       ],
       "otherCategories": [],
-      "text": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "explanation": "Geopolitical Escalation match based on keywords: russia, ukraine. Signal: Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations"
+      "text": "US and Israel launch strikes on Iran | France 24",
+      "explanation": "Geopolitical Escalation match based on keywords: iran, israel. Signal: US and Israel launch strikes on Iran | France 24"
     },
     {
-      "path": "root.news[45]",
+      "path": "root.news[12]",
       "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
       "score": 10,
@@ -325,50 +202,141 @@
         "VIX",
         "Oil",
         "Defense Equities",
-        "Safe-haven FX",
-        "High Yield Credit",
-        "Banks",
-        "Treasuries",
-        "Dollar Funding",
-        "Equities"
+        "Safe-haven FX"
       ],
       "matchedKeywords": [
         "war",
-        "spread"
+        "iran"
       ],
-      "otherCategories": [
-        "Credit Stress"
-      ],
-      "text": "Could the war in Sudan spread beyond its borders? | Al Jazeera",
-      "explanation": "Geopolitical Escalation match based on keywords: war. Signal: Could the war in Sudan spread beyond its borders? | Al Jazeera"
+      "otherCategories": [],
+      "text": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
+      "explanation": "Geopolitical Escalation match based on keywords: war, iran. Signal: Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran"
     },
     {
-      "path": "root.chokepoints[5]",
-      "sourcePriority": "High",
+      "path": "root.news[14]",
+      "sourcePriority": "Medium",
       "category": "Geopolitical Escalation",
-      "score": 9,
+      "score": 10,
       "confidence": "Medium",
       "channels": [
         "Gold",
         "VIX",
         "Oil",
         "Defense Equities",
-        "Safe-haven FX",
-        "Industrials",
-        "Semiconductors",
-        "Shipping",
-        "Commodities",
-        "Margins"
+        "Safe-haven FX"
       ],
       "matchedKeywords": [
-        "taiwan",
-        "container"
+        "iran",
+        "israel"
       ],
-      "otherCategories": [
-        "Supply Chain Disruption"
+      "otherCategories": [],
+      "text": "US and Israel launch strikes on Iran, Tehran responds with missiles | France 24",
+      "explanation": "Geopolitical Escalation match based on keywords: iran, israel. Signal: US and Israel launch strikes on Iran, Tehran responds with missiles | France 24"
+    },
+    {
+      "path": "root.news[21]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
       ],
-      "text": "Taiwan Strait | 88% of largest container ships",
-      "explanation": "Geopolitical Escalation match based on keywords: taiwan. Signal: Taiwan Strait | 88% of largest container ships"
+      "matchedKeywords": [
+        "missile",
+        "iran"
+      ],
+      "otherCategories": [],
+      "text": "Kuwait says it is intercepting missile attacks from Iran.",
+      "explanation": "Geopolitical Escalation match based on keywords: missile, iran. Signal: Kuwait says it is intercepting missile attacks from Iran."
+    },
+    {
+      "path": "root.news[27]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "escalation",
+        "iran"
+      ],
+      "otherCategories": [],
+      "text": "Coons calls the Iran strikes a ‘reckless escalation.’",
+      "explanation": "Geopolitical Escalation match based on keywords: escalation, iran. Signal: Coons calls the Iran strikes a ‘reckless escalation.’"
+    },
+    {
+      "path": "root.news[28]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "iran",
+        "israel"
+      ],
+      "otherCategories": [],
+      "text": "US Media reports Israel tried to assassinate Iran’s Supreme Leader | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: iran, israel. Signal: US Media reports Israel tried to assassinate Iran’s Supreme Leader | Al Jazeera"
+    },
+    {
+      "path": "root.news[29]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "iran",
+        "israel"
+      ],
+      "otherCategories": [],
+      "text": "Iran fires missiles at Israel in retaliation to US-Israeli strikes | Al Jazeera",
+      "explanation": "Geopolitical Escalation match based on keywords: iran, israel. Signal: Iran fires missiles at Israel in retaliation to US-Israeli strikes | Al Jazeera"
+    },
+    {
+      "path": "root.news[31]",
+      "sourcePriority": "Medium",
+      "category": "Geopolitical Escalation",
+      "score": 10,
+      "confidence": "Medium",
+      "channels": [
+        "Gold",
+        "VIX",
+        "Oil",
+        "Defense Equities",
+        "Safe-haven FX"
+      ],
+      "matchedKeywords": [
+        "military",
+        "iran"
+      ],
+      "otherCategories": [],
+      "text": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
+      "explanation": "Geopolitical Escalation match based on keywords: military, iran. Signal: Iraq’s military command reports attacks on sites belonging to a militia linked to Iran."
     }
   ]
 }
